@@ -1,1 +1,583 @@
-{}
+{
+  "extensionDescription": {
+    "message": "Dzhiani khungedzelo ya mushumo ine na khou i lavhelesa, ni i vhulunge kha burausa yaṋu, ni i rumele kha Postulo yaṋu uri i sedzuluswe musi ni tshi ralo. A hu na tshine tsha ya huṅwe."
+  },
+  "actionTitle": {
+    "message": "Dzhia khungedzelo iyi kha Postulo"
+  },
+  "postuloUnreachable": {
+    "message": "Postulo a i swikelelei: zwine na rumela zwi lindela kha burausa iyi u swika i tshi fhindula."
+  },
+  "footerSlow": {
+    "message": "Postulo i khou lenga u fhindula"
+  },
+  "waitingInPostulo": {
+    "message": "I khou lindela u sedzuluswa kha Postulo"
+  },
+  "nothingWaiting": {
+    "message": "A hu na tsho lindelaho u sedzuluswa."
+  },
+  "lastListed": {
+    "message": "Nga nḓila ye Postulo ya zwi sumbedza ngayo lwa u fhedzisela, nga $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "capturesOfPosting": {
+    "message": "Khungedzelo iyi yo dzhiiwa lwa: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "waitingForReview": {
+    "message": "Zwi lindelaho u sedzuluswa: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureHint": {
+    "message": "Siaṱari ḽi vhalwa hafha, kha burausa yaṋu. Postulo yaṋu, musi yo no dzudzanywa, i vhudziswa fhedzi arali i no vha na khungedzelo dza siaṱari iḽi, nga ḓiresi yadzo, ṱhoho na khamphani; siaṱari ḽi ya musi ni tshi ḽi rumela."
+  },
+  "allowing": {
+    "message": "I khou tendela ekisithensheni u swikelela Postulo yaṋu…"
+  },
+  "noPermission": {
+    "message": "Hu si na thendelo ya u swikelela Postulo yaṋu, a hu na tshine tsha nga rumelwa."
+  },
+  "captured": {
+    "message": "Yo dzhiiwa. I sedzuluseni i sa athu u vha tshikhala."
+  },
+  "instanceHint": {
+    "message": "Ḓiresi ine na i vula khayo. https, nga nnḓa ha musi i tshi shuma kha khomphyutha iyi."
+  },
+  "tokenHint": {
+    "message": "I sikwa kha $PATH$ kha Postulo, i na mukano wa thendelo wa $SCOPE$ fhedzi. I vhulungwa kha tshishumiswa itshi fhedzi, a i linganyiswi na luthihi nga akhaunthu ya burausa.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "scope": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenPath": {
+    "message": "Nzudzanyo → Dzithoukheni dza API"
+  },
+  "shortcutHint": {
+    "message": "U putedza bathene, kana $SHORTCUT$, zwi vhala siaṱari ḽine na khou ḽi lavhelesa, hafha kha burausa. A hu na siaṱari ḽine ḽa vhalwa ni sa athu u humbela, nahone a hu na tshine tsha ya huṅwe nga nnḓa ha Postulo yaṋu: i vhudziswa arali i no vha na khungedzelo, nga ḓiresi yayo, ṱhoho na khamphani, ya rumelwa siaṱari musi ni tshi ralo.",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenMissing": {
+    "message": "Nambatedzani thoukheni ye Postulo ya ni sumbedza yone."
+  },
+  "saved": {
+    "message": "Zwo vhulungwa. Zwino bathene i ḓo rumela masiaṱari kha $HOST$.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedNoPermission": {
+    "message": "Zwo vhulungwa, fhedzi burausa yo hana thendelo ya u i swikelela; i tendeleni kha thendelo dza ekisithensheni."
+  },
+  "asking": {
+    "message": "I khou vhudzisa Postulo uri thoukheni iyi ndi ya nnyi…"
+  },
+  "addressRefused": {
+    "message": "Thendelo ya u swikelela ḓiresi iyo yo haniwa."
+  },
+  "tokenIs": {
+    "message": "Thoukheni “$NAME$” ya $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Thoukheni “$NAME$” ya $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "lacksCaptures": {
+    "message": "A i na mukano wa thendelo wa captures, ngauralo i nga si kone u dzhia khungedzelo."
+  },
+  "noCredentialsInAddress": {
+    "message": "Ni songo dzhenisa dzina ḽa mushumisi na phasiwede kha ḓiresi: a i nga ḓo ṱumana na luthihi, nahone phasiwede i ḓo sumbedzwa kha fasiṱere ḽiṱuku."
+  },
+  "tokenTooWide": {
+    "message": "Thoukheni iyi i dovha ya kona: $SCOPES$. Ekisithensheni i ṱoḓa mukano wa thendelo wa captures fhedzi: sikani thoukheni i re na mukano uyo fhedzi ni fhelise iyi.",
+    "placeholders": {
+      "scopes": {
+        "content": "$1"
+      }
+    }
+  },
+  "permissionRefused": {
+    "message": "Ḓiresi ya Postulo a yo ngo tendelwa, ngauralo a hu na tsho rumelwaho. Khungedzelo yo dzhiiwaho yo vhulungwa nahone i khou lindela: tendelani ḓiresi ni putedze Rumela hafhu."
+  },
+  "enterAddress": {
+    "message": "Ṅwalani ḓiresi ya Postulo yaṋu."
+  },
+  "notAnAddress": {
+    "message": "Izwo a zwi vhonali sa ḓiresi ya webusaithi."
+  },
+  "httpsOnly": {
+    "message": "Shumisani https kha zwoṱhe zwi si ho kha khomphyutha yaṋu: thoukheni i tshimbila na khumbelo ya seva iṅwe na iṅwe."
+  },
+  "tokenRefused": {
+    "message": "Postulo a i ṱanganedzi thoukheni iyi. I ṱoleni kha $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Thoukheni iyi a yo ngo tendelwa u dzhia khungedzelo."
+  },
+  "tooMany": {
+    "message": "Ho dzhiiwa khungedzelo nnzhi nga maanḓa nga tshifhinga tshipfufhi. Lindelani minithi nthihi ni lingedze hafhu."
+  },
+  "noTab": {
+    "message": "A hu na thebu ya u vhala."
+  },
+  "notWebPage": {
+    "message": "Hu nga dzhiiwa masiaṱari a webusaithi fhedzi."
+  },
+  "unreadable": {
+    "message": "Siaṱari ḽo kundelwa u vhalwa. Maṅwe masiaṱari a thivhela dziekisithensheni."
+  },
+  "notPostulo": {
+    "message": "Ḓiresi iyo yo fhindula, fhedzi hu si sa Postulo. Ṱolani ḓiresi, na siaṱari ḽiṅwe na ḽiṅwe ḽa u dzhena ḽi re phanḓa hayo."
+  },
+  "addressTooLong": {
+    "message": "Ḓiresi ya siaṱari iḽi ndi ndapfu u fhira ine Postulo ya i ṱanganedza, na musi hu si na tshipiḓa tshi re nga murahu ha “#”, ngauralo khungedzelo yo dzhiiwaho a yo ngo rumelwa. Nṱhani hazwo, engedzani khungedzelo nga tshanḓa kha Postulo."
+  },
+  "reviewHint": {
+    "message": "Hezwi ndi zwo vhalwaho kha siaṱari. Lulamisani zwoṱhe zwo khakheaho. Postulo yaṋu i vhudziswa fhedzi arali i no vha na khungedzelo iyi, nga ḓiresi, ṱhoho na khamphani zwo vhalwaho; siaṱari na zwe na lulamisa zwi ya musi ni tshi zwi rumela."
+  },
+  "notConnected": {
+    "message": "A i athu u ṱumanywa na Postulo: zwine na dzhia zwi vhulungwa kha burausa iyi."
+  },
+  "keep": {
+    "message": "Vhulunga kha burausa iyi"
+  },
+  "kept": {
+    "message": "Yo vhulungwa kha burausa iyi. I rumeleni kha Postulo tshifhinga tshiṅwe na tshiṅwe musi no lugela."
+  },
+  "storageFull": {
+    "message": "Vhuvhulungo ha Postulo kha burausa iyi ho ḓala. Rumelani kana ni phumule dziṅwe khungedzelo dzo dzhiiwaho, ni kone u lingedza hafhu."
+  },
+  "alreadyKept": {
+    "message": "No no vhulunga siaṱari iḽi nahone a ni athu u ḽi rumela: iyi ndi vesheni yaṋu."
+  },
+  "nothingRead": {
+    "message": "A hu na tsho vhalwaho kha siaṱari iḽi. Ḓadzani zwine na zwi ḓivha. Postulo yaṋu i vhudziswa fhedzi arali i no vha na ḓiresi ya siaṱari; zwine na ḓadza zwi ya musi ni tshi zwi rumela."
+  },
+  "waiting": {
+    "message": "Postulo a i swikelelei zwino. Yo vhulungwa kha burausa iyi nahone i ḓo rumelwa musi Postulo i tshi tou fhindula."
+  },
+  "waitingOffline": {
+    "message": "Switshi ya u linga yo fungwa, ngauralo i lindela kha burausa iyi. I ḓo rumelwa musi switshi yo no dzimwa."
+  },
+  "waitingAccount": {
+    "message": "Yo vhulungwa kha burausa iyi nahone i ḓo rumelwa musi izwo zwo no lulamiswa."
+  },
+  "sendNeedsSetup": {
+    "message": "Yo vhulungwa kha burausa iyi, i ḓo rumelwa musi Postulo yaṋu yo no dzudzanywa."
+  },
+  "capturesTitle": {
+    "message": "Khungedzelo dzo dzhiiwaho kha burausa iyi"
+  },
+  "capturesIntro": {
+    "message": "Khungedzelo dze na dzhia, dzo vhulungwaho hafha u swika dzi tshi swika kha Postulo yaṋu. Zwine na rumela zwi ya musi Postulo i tshi tou swikelelea."
+  },
+  "nothingKept": {
+    "message": "A hu na tsho vhulungwaho kha burausa iyi."
+  },
+  "sendAll": {
+    "message": "Rumela zwoṱhe zwi songo rumelwaho"
+  },
+  "clearSent": {
+    "message": "Ṱusa dzo rumelwaho"
+  },
+  "holdBack": {
+    "message": "I vhulunge hafha nṱhani hazwo"
+  },
+  "deleteConfirm": {
+    "message": "Naa ni ṱoḓa u phumula khungedzelo iyi yo dzhiiwaho? A i athu u swika kha Postulo, ngauralo i hafha fhedzi."
+  },
+  "offlineLabel": {
+    "message": "Ita u nga Postulo a i swikelelei"
+  },
+  "offlineHint": {
+    "message": "Ndi zwa u linga. Musi yo fungwa, a hu na tshine tsha rumelwa: khungedzelo dzo dzhiiwaho dzi lindela kha burausa iyi nga nḓila ine dza nga lindela ngayo musi Postulo i sa shumi, dza rumelwa musi yo no dzimwa."
+  },
+  "offlineOn": {
+    "message": "Switshi ya u linga yo fungwa: a hu na tshine tsha rumelwa kha Postulo."
+  },
+  "offlineOff": {
+    "message": "Switshi ya u linga yo dzimwa: zwi lindelaho zwi ya kha Postulo zwino."
+  },
+  "logCleared": {
+    "message": "Log a i na tshithu."
+  },
+  "logHint": {
+    "message": "Zwe ekisithensheni ya ita, u itela u wana uri ndi ngani tshiṅwe tshithu tshi songo shuma. A i na thoukheni nahone a i na tshithu tshi bvaho kha masiaṱari."
+  },
+  "postingsFound": {
+    "message": "Siaṱari iḽi ḽi sumbedza khungedzelo dza $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "tickHint": {
+    "message": "Swayani dzine dza fanela u vhulungwa. Iṅwe na iṅwe i vha khungedzelo yo dzhiiwaho yayo iṋe, ya vhalwa hafhu nga Postulo."
+  },
+  "keptMany": {
+    "message": "Khungedzelo dza $COUNT$ dzo dzhiiwaho dzo vhulungwa kha burausa iyi.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentMany": {
+    "message": "Khungedzelo dza $COUNT$ dzo dzhiiwaho dzo rumelwa uri dzi sedzuluswe.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refusedSome": {
+    "message": "Dza $COUNT$ dzo haniwa; mutevhe wa khungedzelo dzo dzhiiwaho u amba tshiitisi.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownListing": {
+    "message": "Yo no dzhiiwa: i kha zwikhala zwaṋu u bva nga $WHEN$ sa $TITLE$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      },
+      "title": {
+        "content": "$2"
+      }
+    }
+  },
+  "knownCapture": {
+    "message": "I no vha i tshi khou lindela u sedzuluswa kha Postulo, u bva nga $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownSimilar": {
+    "message": "Tshikhala tshi re na ṱhoho iyi kha khamphani iyi tshi hone: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownOpen": {
+    "message": "I vule kha Postulo"
+  },
+  "pictureOffer": {
+    "message": "Postulo i nga vhulunga tshifanyiso tsha siaṱari ḽoṱhe nga nḓila ine na ḽi vhona ngayo, no dzhena kana ni songo dzhena. Naa ni ṱoḓa u tshi rumela?"
+  },
+  "pictureSent": {
+    "message": "Tshifanyiso tsho rumelwa."
+  },
+  "pictureNotKept": {
+    "message": "Postulo a yo ngo vhulunga tshifanyiso. Khungedzelo yo dzhiiwaho yone iṋe a yo ngo kwamea."
+  },
+  "pictureTooBig": {
+    "message": "Siaṱari ndi ḽihulwane nga maanḓa lune ḽa nga si rumelwe sa tshifanyiso."
+  },
+  "pictureFailed": {
+    "message": "Siaṱari ḽo kundelwa u olwa. Naa ndi ḽone ḽe na ḽi dzhia?"
+  },
+  "languageHint": {
+    "message": "Luambo luṅwe na luṅwe nga nnḓa ha Luisimane ndi mvetamveto ine a hu athu u vha na muambi o i sedzulusaho. Zwi shuma henefho, hu si na Vhulunga."
+  },
+  "savedOtherAddress": {
+    "message": "Zwo vhulungwa. Khungedzelo dza $COUNT$ dzo dzhiiwaho dzo vha dzo lindela iṅwe ḓiresi: dzi rumeleni hafhu ni tshi bva kha Khungedzelo dzo dzhiiwaho kha burausa iyi.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "forgotten": {
+    "message": "Zwo hangwiwa. Burausa iyi a i tsha vha na ḓiresi kana thoukheni. Khungedzelo dzo dzhiiwaho dzo vhulungwa, nahone a hu na ine ya ḓo rumelwa."
+  },
+  "fillTokenLabel": {
+    "message": "Thoukheni ya u ḓadza dzifomo (a zwi kombetshedzwi)"
+  },
+  "fillTokenHint": {
+    "message": "Thoukheni ya vhuvhili ine ya nga vhala zwidodombedzwa zwaṋu, u ḓadza fomo kha siaṱari ḽine na khou ḽi lavhelesa. Arali na litsha hu si na tshithu, ekisithensheni i nga si kone u ḓadza dzifomo. I shumiswa fhedzi musi ni tshi putedza bathene, nahone i vhulungwa kha tshishumiswa itshi fhedzi."
+  },
+  "fillHint": {
+    "message": "I vhea dzina na imeiḽi yaṋu kha dzifiḽidi dzi si na tshithu dzine ya dzi ḓivha, ya dzi swaya. A hu na tshine tsha rumelwa: ni a zwi vhala na zwi rumela inwi muṋe."
+  },
+  "filled": {
+    "message": "Ho ḓadzwa dzifiḽidi dza $COUNT$, dzo swaiwaho nga mutalo wa buluu. Dzi vhaleni, ni kone u rumela fomo inwi muṋe.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filledNothing": {
+    "message": "A hu na tsho ḓivheaho hafha sa fiḽidi ya u ḓadzwa, kana fiḽidi iṅwe na iṅwe yo vha i no vha na tshithu."
+  },
+  "fillLeft": {
+    "message": "Zwe na sielwa zwone: $FIELDS$",
+    "placeholders": {
+      "fields": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerOnline": {
+    "message": "Postulo i a fhindula"
+  },
+  "reviewHeading": {
+    "message": "I ṱoḓa u sedzuluswa"
+  },
+  "settings": {
+    "message": "Nzudzanyo"
+  },
+  "setUp": {
+    "message": "Dzudzanya"
+  },
+  "capture": {
+    "message": "Dzhia khungedzelo iyi"
+  },
+  "addListing": {
+    "message": "Engedza tshikhala"
+  },
+  "review": {
+    "message": "Sedzulusa kha Postulo"
+  },
+  "reading": {
+    "message": "I khou vhala siaṱari…"
+  },
+  "sending": {
+    "message": "I khou rumela kha Postulo…"
+  },
+  "readBy": {
+    "message": "Yo vhalwa nga $SOURCE$",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "Khungedzelo i si na ṱhoho"
+  },
+  "optionsTitle": {
+    "message": "Nzudzanyo dza Postulo"
+  },
+  "instanceLabel": {
+    "message": "Postulo yaṋu"
+  },
+  "tokenLabel": {
+    "message": "Thoukheni ya API"
+  },
+  "save": {
+    "message": "Vhulunga"
+  },
+  "test": {
+    "message": "Linga"
+  },
+  "answered": {
+    "message": "Postulo yo fhindula $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "Rumela uri i sedzuluswe"
+  },
+  "stateKept": {
+    "message": "A yo ngo rumelwa"
+  },
+  "stateWaiting": {
+    "message": "I khou lindela Postulo"
+  },
+  "stateSent": {
+    "message": "Yo rumelwa"
+  },
+  "stateRefused": {
+    "message": "Yo haniwa"
+  },
+  "tryNow": {
+    "message": "Lingedza zwino"
+  },
+  "troubleshooting": {
+    "message": "U linga na u tandulula thaidzo"
+  },
+  "downloadLog": {
+    "message": "Dauniḽouda log"
+  },
+  "clearLog": {
+    "message": "Ṱusa log"
+  },
+  "delete": {
+    "message": "Phumula"
+  },
+  "edit": {
+    "message": "Lulamisa"
+  },
+  "fieldTitle": {
+    "message": "Dzina ḽa mushumo"
+  },
+  "fieldCompany": {
+    "message": "Khamphani"
+  },
+  "fieldLocation": {
+    "message": "Fhethu"
+  },
+  "fieldRemote": {
+    "message": "Kushumele"
+  },
+  "fieldEmployment": {
+    "message": "Lushaka lwa mutholo"
+  },
+  "fieldSalaryFrom": {
+    "message": "Muholo u bva kha"
+  },
+  "fieldSalaryTo": {
+    "message": "Muholo u swika kha"
+  },
+  "fieldCurrency": {
+    "message": "Lushaka lwa tshelede"
+  },
+  "fieldPeriod": {
+    "message": "Tshifhinga"
+  },
+  "fieldCloses": {
+    "message": "Ḓuvha ḽa u vala"
+  },
+  "fieldDescription": {
+    "message": "Ṱhalutshedzo"
+  },
+  "remoteOnsite": {
+    "message": "Mushumoni"
+  },
+  "remoteHybrid": {
+    "message": "Zwo ṱanganyiswaho"
+  },
+  "remoteRemote": {
+    "message": "U shumela kule"
+  },
+  "employmentFullTime": {
+    "message": "Tshifhinga tshoṱhe"
+  },
+  "employmentPartTime": {
+    "message": "Tshipiḓa tsha tshifhinga"
+  },
+  "employmentContract": {
+    "message": "Khonthiraka"
+  },
+  "employmentFreelance": {
+    "message": "U ḓishumela"
+  },
+  "employmentInternship": {
+    "message": "Inthanishipi"
+  },
+  "employmentApprenticeship": {
+    "message": "Vhugudiswa ha mushumo wa zwanḓa"
+  },
+  "periodYear": {
+    "message": "Nga ṅwaha"
+  },
+  "periodMonth": {
+    "message": "Nga ṅwedzi"
+  },
+  "periodDay": {
+    "message": "Nga ḓuvha"
+  },
+  "periodHour": {
+    "message": "Nga awara"
+  },
+  "tickAll": {
+    "message": "Zwoṱhe"
+  },
+  "tickNone": {
+    "message": "A hu na"
+  },
+  "nothingTicked": {
+    "message": "A hu na tshithu tsho swaiwaho."
+  },
+  "knownTag": {
+    "message": "yo no dzhiiwa"
+  },
+  "pictureSend": {
+    "message": "Rumela tshifanyiso"
+  },
+  "pictureSkip": {
+    "message": "Hu si na tshifanyiso"
+  },
+  "pictureDrawing": {
+    "message": "I khou bveledza siaṱari…"
+  },
+  "pictureSending": {
+    "message": "I khou rumela tshifanyiso…"
+  },
+  "languageLabel": {
+    "message": "Luambo"
+  },
+  "languageFollow": {
+    "message": "Tevhela burausa"
+  },
+  "reviewPageTitle": {
+    "message": "Sedzulusa khungedzelo yo dzhiiwaho"
+  },
+  "forgetPostulo": {
+    "message": "Hangwa Postulo iyi"
+  },
+  "fillForm": {
+    "message": "Ḓadza fomo iyi"
+  },
+  "filling": {
+    "message": "I khou ḓadza fomo…"
+  }
+}

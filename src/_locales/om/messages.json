@@ -1,1 +1,583 @@
-{}
+{
+  "extensionDescription": {
+    "message": "Beeksisa hojii ilaalaa jirtu waraabi, biraawzarii kee keessatti tursi, yeroo ati jettu immoo gamaaggamaaf gara Postulo mataa keetiitti ergi. Wanti bakka biraa deemu hin jiru."
+  },
+  "actionTitle": {
+    "message": "Beeksisa hojii kana Postulo keessatti waraabi"
+  },
+  "postuloUnreachable": {
+    "message": "Postulo qunnamuun hin danda’amu: wanti ati ergitu hanga inni deebisutti biraawzarii kana keessatti eega."
+  },
+  "footerSlow": {
+    "message": "Postulo deebii kennuuf suutaa jira"
+  },
+  "waitingInPostulo": {
+    "message": "Postulo keessatti gamaaggama eegaa jira"
+  },
+  "nothingWaiting": {
+    "message": "Wanti gamaaggama eegu hin jiru."
+  },
+  "lastListed": {
+    "message": "Akkuma Postulo yeroo dhumaaf tarreessetti, gaafa $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "capturesOfPosting": {
+    "message": "Waraabbiiwwan beeksisa hojii kanaa: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "waitingForReview": {
+    "message": "Kan gamaaggama eegaa jiran: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureHint": {
+    "message": "Fuulichi asitti, biraawzarii kee keessatti dubbifama. Postulon kee, erga qindaa’ee booda, kan gaafatamu beeksisoota hojii fuulichaa duraan qabaachuu isaa qofa, teessoo, mata duree fi dhaabbata isaaniitiin; fuulichi kan deemu yeroo ati ergitu dha."
+  },
+  "allowing": {
+    "message": "Ekisteenshinichi Postulo kee akka qunnamu hayyamaa jira…"
+  },
+  "noPermission": {
+    "message": "Hayyama Postulo kee qunnamuu malee homaa erguun hin danda’amu."
+  },
+  "captured": {
+    "message": "Waraabameera. Utuu beeksisa hojii kee hin ta’in dura gamaaggami."
+  },
+  "instanceHint": {
+    "message": "Teessoo ati ittiin bantu. Maashinii kana irratti yoo hojjechuu baate, https."
+  },
+  "tokenHint": {
+    "message": "Postulo keessatti $PATH$ jalatti uumama, daangaa hayyamaa $SCOPE$ qofaan, kan biraa malee. Meeshaa kana irratti qofa olkaa’ama; akkaawuntii biraawzarii tokkoonuu hin walsimsiifamu.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "scope": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenPath": {
+    "message": "Qindaa’inoota → Tookiniiwwan API"
+  },
+  "shortcutHint": {
+    "message": "Qabduu cuqaasuun ykn $SHORTCUT$ fuula ati ilaalaa jirtu asitti, biraawzarii keessatti dubbisa. Hanga ati gaafattutti fuulli dubbifamu hin jiru, Postulo mataa keetii malees wanti bakka biraa deemu hin jiru: beeksisa hojii sana duraan qabaachuu isaa teessoo, mata duree fi dhaabbataan gaafatama, fuulichis yeroo ati jettu itti ergama.",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenMissing": {
+    "message": "Tookinii Postulo sitti agarsiise maxxansi."
+  },
+  "saved": {
+    "message": "Olkaa’ameera. Qabduun kun amma booda fuulawwan gara $HOST$ erga.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedNoPermission": {
+    "message": "Olkaa’ameera; garuu biraawzariin hayyama isa qunnamuu dideera. Hayyamoota ekisteenshinichaa keessatti hayyami."
+  },
+  "asking": {
+    "message": "Tookiniin kun kan eenyuu akka ta’e Postulo gaafachaa jira…"
+  },
+  "addressRefused": {
+    "message": "Hayyamni teessoo sana qunnamuu didameera."
+  },
+  "tokenIs": {
+    "message": "Tookinii “$NAME$” kan $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Tookinii “$NAME$” kan $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "lacksCaptures": {
+    "message": "Daangaa hayyamaa captures hin qabu; kanaaf waraabuu hin danda’u."
+  },
+  "noCredentialsInAddress": {
+    "message": "Maqaa fayyadamaa fi jecha darbii teessoo keessaa dhiisi: gonkumaa hin walqabatu, jechi darbiis foddaa xiqqaa keessatti mul’ata ture."
+  },
+  "tokenTooWide": {
+    "message": "Tookiniin kun kanas gochuu danda’a: $SCOPES$. Ekisteenshinichi daangaa hayyamaa captures qofa barbaada: tookinii daangaa sana qofa qabu uumi, isa kana immoo mulqi.",
+    "placeholders": {
+      "scopes": {
+        "content": "$1"
+      }
+    }
+  },
+  "permissionRefused": {
+    "message": "Teessoon Postulo hin hayyamamne; kanaaf homaa hin ergamne. Waraabbichi tursiifameera, ni eegas: teessicha hayyamiitii irra deebi’ii ergi."
+  },
+  "enterAddress": {
+    "message": "Teessoo Postulo keetii galchi."
+  },
+  "notAnAddress": {
+    "message": "Kun teessoo marsariitii hin fakkaatu."
+  },
+  "httpsOnly": {
+    "message": "Wanta maashinii kee irra hin jirre hundaaf https fayyadami: tookinichi gaaffii hunda waliin deema."
+  },
+  "tokenRefused": {
+    "message": "Postulo tookinii kana hin fudhatu. $PATH$ jalatti sakatta’i.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Tookiniin kun waraabuuf hin hayyamamne."
+  },
+  "tooMany": {
+    "message": "Yeroo gabaabaa keessatti waraabbii garmalee baay’ee. Daqiiqaa tokko eegiitii irra deebi’ii yaali."
+  },
+  "noTab": {
+    "message": "Taabiin dubbifamu hin jiru."
+  },
+  "notWebPage": {
+    "message": "Kan waraabamuu danda’an fuulawwan marsariitii qofa."
+  },
+  "unreadable": {
+    "message": "Fuulicha dubbisuun hin danda’amne. Fuulawwan tokko tokko ekisteenshinii ni dhorku."
+  },
+  "notPostulo": {
+    "message": "Teessoon sun deebii kenneera, garuu akka Postulotti miti. Teessicha, akkasumas fuula seensaa isa dura jiraachuu danda’u sakatta’i."
+  },
+  "addressTooLong": {
+    "message": "Teessoon fuula kanaa, kutaa “#” booda jiru malee illee, kan Postulo fudhatu caalaa dheeraa dha; kanaaf waraabbichi hin ergamne. Bakka sanaa beeksisa hojii kana Postulo keessatti harkaan dabali."
+  },
+  "reviewHint": {
+    "message": "Kun wanta fuulicha irraa dubbifame dha. Kan dogoggora ta’e sirreessi. Postulon kee kan gaafatamu beeksisa hojii kana duraan qabaachuu isaa qofa, teessoo, mata duree fi dhaabbata dubbifameen; fuulichi fi sirreeffamni kee kan deeman yeroo ati ergitu dha."
+  },
+  "notConnected": {
+    "message": "Hanga ammaatti Postulotti hin walqabanne: wanti ati waraabdu biraawzarii kana keessatti tursiifama."
+  },
+  "keep": {
+    "message": "Biraawzarii kana keessatti tursi"
+  },
+  "kept": {
+    "message": "Biraawzarii kana keessatti tursiifameera. Yeroo qophii taatetti gara Postulo ergi."
+  },
+  "storageFull": {
+    "message": "Bakki kuusaa biraawzarii kanaa kan Postulo guuteera. Waraabbiiwwan muraasa ergi ykn haqi, sana booda irra deebi’ii yaali."
+  },
+  "alreadyKept": {
+    "message": "Fuula kana duraan tursiiftee, garuu hin ergine: kun veershinii kee ti."
+  },
+  "nothingRead": {
+    "message": "Fuula kana irraa homaa dubbisuun hin danda’amne. Wanta beektu guuti. Postulon kee kan gaafatamu teessoo fuulichaa duraan qabaachuu isaa qofa; wanti ati guuttu kan deemu yeroo ati ergitu dha."
+  },
+  "waiting": {
+    "message": "Amma Postulo qunnamuun hin danda’amu. Biraawzarii kana keessatti tursiifameera; akkuma Postulo deebiseen ni ergama."
+  },
+  "waitingOffline": {
+    "message": "Filannoon yaalii dandeessifameera; kanaaf biraawzarii kana keessatti eega. Filannichi yommuu dhaamsamu ni ergama."
+  },
+  "waitingAccount": {
+    "message": "Biraawzarii kana keessatti tursiifameera; erga sun sirreeffamee booda ni ergama."
+  },
+  "sendNeedsSetup": {
+    "message": "Biraawzarii kana keessatti tursiifameera; erga Postulon kee qindaa’ee booda ni ergama."
+  },
+  "capturesTitle": {
+    "message": "Waraabbiiwwan biraawzarii kana keessa jiran"
+  },
+  "capturesIntro": {
+    "message": "Beeksisoota hojii ati waraabde, kan hanga Postulo kee ga’anitti as turan. Wanti ati ergitu akkuma Postulo qunnamuun danda’ameen deema."
+  },
+  "nothingKept": {
+    "message": "Biraawzarii kana keessatti wanti tursiifame hin jiru."
+  },
+  "sendAll": {
+    "message": "Kan hin ergamne hunda ergi"
+  },
+  "clearSent": {
+    "message": "Kan ergaman qulqulleessi"
+  },
+  "holdBack": {
+    "message": "Bakka sanaa asitti tursi"
+  },
+  "deleteConfirm": {
+    "message": "Waraabbii kana haqtaa? Postulo waan hin geenyeef, kan jiru asitti qofa."
+  },
+  "offlineLabel": {
+    "message": "Akka waan Postulo qunnamuun hin danda’amneetti hojjedhu"
+  },
+  "offlineHint": {
+    "message": "Yaaliif. Yeroo kun dandeessifametti homaa hin ergamu: waraabbiiwwan akkuma yeroo Postulo hin hojjenneetti biraawzarii kana keessatti eegu, yommuu dhaamsamu immoo deemu."
+  },
+  "offlineOn": {
+    "message": "Filannoon yaalii dandeessifameera: gara Postulo homaa hin ergamu."
+  },
+  "offlineOff": {
+    "message": "Filannoon yaalii dhaamsameera: wanti eegaa ture amma gara Postulo deema."
+  },
+  "logCleared": {
+    "message": "Galmeen sochii duwwaa dha."
+  },
+  "logHint": {
+    "message": "Wanta ekisteenshinichi hojjete, wanti tokko maaliif akka hin hojjenne baruuf. Tookinii of keessaa hin qabu, fuulawwan irraas homaa hin qabu."
+  },
+  "postingsFound": {
+    "message": "Fuulli kun beeksisa hojii $COUNT$ tarreessa.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "tickHint": {
+    "message": "Kan tursuun barbaachisu mallatteessi. Tokkoon tokkoon isaa waraabbii mataa isaa ta’a, Postulonis irra deebi’amee dubbifama."
+  },
+  "keptMany": {
+    "message": "Waraabbiin $COUNT$ biraawzarii kana keessatti tursiifamaniiru.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentMany": {
+    "message": "Waraabbiin $COUNT$ gamaaggamaaf ergamaniiru.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refusedSome": {
+    "message": "$COUNT$ didamaniiru; sababa isaa tarreeffamni waraabbiiwwanii ni ibsa.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownListing": {
+    "message": "Duraan waraabameera: $WHEN$ irraa eegalee beeksisoota hojii kee keessa jira, mata duree $TITLE$ jedhuun.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      },
+      "title": {
+        "content": "$2"
+      }
+    }
+  },
+  "knownCapture": {
+    "message": "Duraanuu Postulo keessatti gamaaggama eegaa jira, $WHEN$ irraa eegalee.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownSimilar": {
+    "message": "Beeksisni hojii mata duree kana qabu dhaabbata kana keessatti jira: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownOpen": {
+    "message": "Postulo keessatti bani"
+  },
+  "pictureOffer": {
+    "message": "Postulo suuraa fuula guutuu, seenteettas ta’u baatus, akkuma ati argitutti tursuu danda’a. Tokko erguu barbaaddaa?"
+  },
+  "pictureSent": {
+    "message": "Suurichi ergameera."
+  },
+  "pictureNotKept": {
+    "message": "Postulo suuricha hin tursiifne. Waraabbichi mataan isaa homaa hin taane."
+  },
+  "pictureTooBig": {
+    "message": "Fuulichi akka suuraatti erguuf garmalee guddaa dha."
+  },
+  "pictureFailed": {
+    "message": "Fakkii fuulichaa uumuun hin danda’amne. Ammas isuma ati waraabdee dhaa?"
+  },
+  "languageHint": {
+    "message": "Afaan Ingiliffaa malee afaanonni hundi wixinee dubbataan tokkollee hanga ammaatti hin gamaaggamnee dha. Olkaa’i malee battaluma hojiirra oola."
+  },
+  "savedOtherAddress": {
+    "message": "Olkaa’ameera. Waraabbiin $COUNT$ teessoo isa kaan eegaa turan: Waraabbiiwwan biraawzarii kana keessa jiran irraa irra deebi’ii ergi.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "forgotten": {
+    "message": "Irraanfatameera. Biraawzariin kun kana booda teessoo ykn tookinii hin qabu. Waraabbiiwwan tursiifamaniiru, tokkollee garuu hin ergamu."
+  },
+  "fillTokenLabel": {
+    "message": "Tookinii unka guutuuf (filannoo)"
+  },
+  "fillTokenHint": {
+    "message": "Tookinii lammaffaa odeeffannoo kee dubbisuu danda’u, unka fuula ati ilaalaa jirtu irra jiru guutuuf. Yoo duwwaa dhiifte ekisteenshinichi unka guutuu hin danda’u. Kan fayyadamu yeroo ati qabduu cuqaastu qofa, meeshaa kana irrattis qofa olkaa’ama."
+  },
+  "fillHint": {
+    "message": "Maqaa fi imeelii kee dirreewwan duwwaa inni beeku keessa galcha, ni mallatteessas. Homaa hin galchamu: atuu dubbiftee ofii keetii ergita."
+  },
+  "filled": {
+    "message": "Dirree $COUNT$ guutameera, sarara cuquliisaatiinis mallatteeffameera. Dubbisii, sana booda unkicha ofii keetii ergi.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filledNothing": {
+    "message": "Asitti dirreen guutamuuf beekame hin jiru, ykn dirreen hundi duraanuu waan ta’e of keessaa qaba ture."
+  },
+  "fillLeft": {
+    "message": "Siif kan dhiifaman: $FIELDS$",
+    "placeholders": {
+      "fields": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerOnline": {
+    "message": "Postulo deebii kennaa jira"
+  },
+  "reviewHeading": {
+    "message": "Gamaaggama barbaada"
+  },
+  "settings": {
+    "message": "Qindaa’inoota"
+  },
+  "setUp": {
+    "message": "Qindeessi"
+  },
+  "capture": {
+    "message": "Beeksisa hojii kana waraabi"
+  },
+  "addListing": {
+    "message": "Beeksisa hojii dabali"
+  },
+  "review": {
+    "message": "Postulo keessatti gamaaggami"
+  },
+  "reading": {
+    "message": "Fuulicha dubbisaa jira…"
+  },
+  "sending": {
+    "message": "Gara Postulo ergaa jira…"
+  },
+  "readBy": {
+    "message": "Kan dubbise: $SOURCE$",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "Beeksisa hojii mata duree hin qabne"
+  },
+  "optionsTitle": {
+    "message": "Qindaa’inoota Postulo"
+  },
+  "instanceLabel": {
+    "message": "Postulo kee"
+  },
+  "tokenLabel": {
+    "message": "Tookinii API"
+  },
+  "save": {
+    "message": "Olkaa’i"
+  },
+  "test": {
+    "message": "Yaali"
+  },
+  "answered": {
+    "message": "Postulo $STATUS$ deebiseera.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "Gamaaggamaaf ergi"
+  },
+  "stateKept": {
+    "message": "Hin ergamne"
+  },
+  "stateWaiting": {
+    "message": "Postulo eegaa jira"
+  },
+  "stateSent": {
+    "message": "Ergame"
+  },
+  "stateRefused": {
+    "message": "Hin fudhatamne"
+  },
+  "tryNow": {
+    "message": "Amma yaali"
+  },
+  "troubleshooting": {
+    "message": "Yaalii fi rakkoo furuu"
+  },
+  "downloadLog": {
+    "message": "Galmee sochii buufadhu"
+  },
+  "clearLog": {
+    "message": "Galmee sochii qulqulleessi"
+  },
+  "delete": {
+    "message": "Haqi"
+  },
+  "edit": {
+    "message": "Gulaali"
+  },
+  "fieldTitle": {
+    "message": "Maqaa hojii"
+  },
+  "fieldCompany": {
+    "message": "Dhaabbata"
+  },
+  "fieldLocation": {
+    "message": "Bakka"
+  },
+  "fieldRemote": {
+    "message": "Akkaataa hojii"
+  },
+  "fieldEmployment": {
+    "message": "Gosa qacarrii"
+  },
+  "fieldSalaryFrom": {
+    "message": "Mindaa irraa"
+  },
+  "fieldSalaryTo": {
+    "message": "Mindaa hanga"
+  },
+  "fieldCurrency": {
+    "message": "Gosa maallaqaa"
+  },
+  "fieldPeriod": {
+    "message": "Yeroo"
+  },
+  "fieldCloses": {
+    "message": "Guyyaa itti cufamu"
+  },
+  "fieldDescription": {
+    "message": "Ibsa"
+  },
+  "remoteOnsite": {
+    "message": "Bakka hojiitti"
+  },
+  "remoteHybrid": {
+    "message": "Makaa"
+  },
+  "remoteRemote": {
+    "message": "Fagoo irraa"
+  },
+  "employmentFullTime": {
+    "message": "Yeroo guutuu"
+  },
+  "employmentPartTime": {
+    "message": "Yeroo gartokkee"
+  },
+  "employmentContract": {
+    "message": "Kontiraata"
+  },
+  "employmentFreelance": {
+    "message": "Hojii walabaa"
+  },
+  "employmentInternship": {
+    "message": "Inteernshiippii"
+  },
+  "employmentApprenticeship": {
+    "message": "Leenjii ogummaa hojii irraa"
+  },
+  "periodYear": {
+    "message": "Waggaatti"
+  },
+  "periodMonth": {
+    "message": "Ji’atti"
+  },
+  "periodDay": {
+    "message": "Guyyaatti"
+  },
+  "periodHour": {
+    "message": "Sa’aatiitti"
+  },
+  "tickAll": {
+    "message": "Hunda"
+  },
+  "tickNone": {
+    "message": "Homaa"
+  },
+  "nothingTicked": {
+    "message": "Wanti mallatteeffame hin jiru."
+  },
+  "knownTag": {
+    "message": "kanaan dura waraabame"
+  },
+  "pictureSend": {
+    "message": "Fakkii fuulaa ergi"
+  },
+  "pictureSkip": {
+    "message": "Fakkii malee"
+  },
+  "pictureDrawing": {
+    "message": "Fakkii fuulaa uumaa jira…"
+  },
+  "pictureSending": {
+    "message": "Fakkii fuulaa ergaa jira…"
+  },
+  "languageLabel": {
+    "message": "Afaan"
+  },
+  "languageFollow": {
+    "message": "Afaan biraawzarii hordofi"
+  },
+  "reviewPageTitle": {
+    "message": "Waraabbii gamaaggami"
+  },
+  "forgetPostulo": {
+    "message": "Postulo kana irraanfadhu"
+  },
+  "fillForm": {
+    "message": "Unka kana guuti"
+  },
+  "filling": {
+    "message": "Unka guutaa jira…"
+  }
+}

@@ -1,1 +1,583 @@
-{}
+{
+  "extensionDescription": {
+    "message": "ነቲ እትርእዩዎ ዘለኹም መወዓውዒ ስራሕ ሓዙዎ፣ ኣብ ብራውዘርኩም ኣቐምጡዎ፣ ምስ ወሰንኩም ድማ ንግምገማ ናብ ናትኩም Postulo ልኣኹዎ። ናብ ካልእ ቦታ ዝለኣኽ የለን።"
+  },
+  "actionTitle": {
+    "message": "ነዚ መወዓውዒ ስራሕ ኣብ Postulo ሓዙዎ"
+  },
+  "postuloUnreachable": {
+    "message": "Postulo ክርከብ ኣይተኻእለን: እትልእኹዎ ክሳብ ዝምልስ ኣብዚ ብራውዘር ይጽበ።"
+  },
+  "footerSlow": {
+    "message": "Postulo መልሲ ንምሃብ ይድንጒ ኣሎ"
+  },
+  "waitingInPostulo": {
+    "message": "ኣብ Postulo ግምገማ ዝጽበ"
+  },
+  "nothingWaiting": {
+    "message": "ግምገማ ዝጽበ ነገር የለን።"
+  },
+  "lastListed": {
+    "message": "ከምቲ Postulo ንመወዳእታ ግዜ ኣብ $WHEN$ ዝዘርዘሮም።",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "capturesOfPosting": {
+    "message": "ናይዚ መወዓውዒ ዝተታሕዙ ገጻት: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "waitingForReview": {
+    "message": "ግምገማ ዝጽበ: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureHint": {
+    "message": "እቲ ገጽ ኣብዚ፣ ኣብ ብራውዘርኩም ይንበብ። Postulo ምስ ተዳለወ፣ ነቶም ኣብቲ ገጽ ዘለዉ መወዓውዒታት ድሮ ሒዙዎም እንተሎ ጥራይ ይሕተት፣ ብኣድራሻኦም፣ ኣርእስቶምን ኩባንያኦምን፤ እቲ ገጽ ዝኸይድ ምስ ለኣኽኩምዎ እዩ።"
+  },
+  "allowing": {
+    "message": "ነቲ ኤክስተንሽን ናብ ናትኩም Postulo ክበጽሕ ይፍቀደሉ ኣሎ…"
+  },
+  "noPermission": {
+    "message": "ናብ ናትኩም Postulo ንምብጻሕ ፍቓድ እንተ ዘየልዩ፣ ዋላ ሓንቲ ክለኣኽ ኣይክእልን።"
+  },
+  "captured": {
+    "message": "ተታሒዙ። ናብ መወዓውዒታትኩም ቅድሚ ምእታዉ ገምግሙዎ።"
+  },
+  "instanceHint": {
+    "message": "እቲ እትኸፍቱሉ ኣድራሻ። ኣብዚ ማሽን ዝሰርሕ እንተ ዘይኮይኑ፣ https።"
+  },
+  "tokenHint": {
+    "message": "ኣብ Postulo ኣብ ትሕቲ $PATH$ ዝፍጠር፣ ብደረት ፍቓድ $SCOPE$ ጥራይ። ኣብዚ መሳርሒ ጥራይ ይቕመጥ፣ ብኣካውንት ብራውዘር ፈጺሙ ኣይወሃሃድን።",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "scope": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenPath": {
+    "message": "ቅንብራት → ቶከናት API"
+  },
+  "shortcutHint": {
+    "message": "ነቲ መልጎም ወይ $SHORTCUT$ ምስ ጠወቕኩም፣ እቲ እትርእዩዎ ዘለኹም ገጽ ኣብዚ ኣብቲ ብራውዘር ይንበብ። ክሳብ እትሓትቱ ዝንበብ ገጽ የለን፣ ናብ ካልእ ካብ ናትኩም Postulo ወጻኢ ዝኸይድ እውን የለን: ነቲ መወዓውዒ ድሮ ሒዙዎ እንተሎ ብኣድራሻኡ፣ ኣርእስቱን ኩባንያኡን ይሕተት፣ እቲ ገጽ ድማ ምስ ኣዘዝኩም ይለኣኾ።",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenMissing": {
+    "message": "ነቲ Postulo ዘርኣየኩም ቶከን ለጥፉዎ።"
+  },
+  "saved": {
+    "message": "ተዓቂቡ። እቲ መልጎም ካብ ሕጂ ንገጻት ናብ $HOST$ ክልእኾም እዩ።",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedNoPermission": {
+    "message": "ተዓቂቡ፣ እቲ ብራውዘር ግን ናብኡ ንምብጻሕ ፍቓድ ከልኪሉ፤ ኣብ ፍቓዳት እቲ ኤክስተንሽን ፍቐዱዎ።"
+  },
+  "asking": {
+    "message": "እዚ ቶከን ናይ መን ምዃኑ ንPostulo ይሕተት ኣሎ…"
+  },
+  "addressRefused": {
+    "message": "ናብቲ ኣድራሻ ንምብጻሕ ፍቓድ ተኸልኪሉ።"
+  },
+  "tokenIs": {
+    "message": "ቶከን “$NAME$” ን$OWNER$።",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "ቶከን “$NAME$” ን$OWNER$ ($SCOPES$)።",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "lacksCaptures": {
+    "message": "እቲ ደረት ፍቓድ captures ስለ ዘይብሉ፣ ክሕዝ ኣይክእልን።"
+  },
+  "noCredentialsInAddress": {
+    "message": "ስም ተጠቃሚን መሕለፊ ቃልን ካብቲ ኣድራሻ ኣውጽኡዎም: ፈጺሙ ኣይምተኣሳሰረን፣ እቲ መሕለፊ ቃል ድማ ኣብታ ንእሽቶ መስኮት ምተራእየ።"
+  },
+  "tokenTooWide": {
+    "message": "እዚ ቶከን እዚ እውን ይኽእል እዩ: $SCOPES$። እቲ ኤክስተንሽን ደረት ፍቓድ captures ጥራይ የድልዮ: እቲ ደረት ጥራይ ዘለዎ ቶከን ፍጠሩ፣ ነዚ ድማ ስሓቡዎ።",
+    "placeholders": {
+      "scopes": {
+        "content": "$1"
+      }
+    }
+  },
+  "permissionRefused": {
+    "message": "ኣድራሻ Postulo ኣይተፈቕደን፣ ስለዚ ዝተላእከ የለን። እቲ ዝተታሕዘ ገጽ ተቐሚጡ ይጽበ ኣሎ: ነቲ ኣድራሻ ፍቐዱዎ፣ “ልኣኹ” ድማ ደጊምኩም ጠውቑ።"
+  },
+  "enterAddress": {
+    "message": "ኣድራሻ ናትኩም Postulo ኣእትዉ።"
+  },
+  "notAnAddress": {
+    "message": "እዚ ኣድራሻ መርበብ ኣይመስልን።"
+  },
+  "httpsOnly": {
+    "message": "ኣብ ናትኩም ማሽን ንዘይኮነ ዝኾነ ነገር ብhttps ተጠቐሙ: እቲ ቶከን ምስ ነፍሲ ወከፍ ጠለብ ይለኣኽ።"
+  },
+  "tokenRefused": {
+    "message": "Postulo ነዚ ቶከን ኣይቅበሎን። ኣብ ትሕቲ $PATH$ ፈትሹዎ።",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "እዚ ቶከን ንምሓዝ ኣይተፈቕደሉን።"
+  },
+  "tooMany": {
+    "message": "ኣብ ሓጺር ግዜ ኣዝዮም ብዙሓት ገጻት ተታሒዞም። ሓደ ደቒቕ ተጸቢኹም ደጊምኩም ፈትኑ።"
+  },
+  "noTab": {
+    "message": "ዝንበብ ታብ የለን።"
+  },
+  "notWebPage": {
+    "message": "ገጻት መርበብ ጥራይ ክትሓዙ ትኽእሉ ኢኹም።"
+  },
+  "unreadable": {
+    "message": "እቲ ገጽ ክንበብ ኣይተኻእለን። ገሊኦም ገጻት ንኤክስተንሽናት ይዓግቱ።"
+  },
+  "notPostulo": {
+    "message": "እቲ ኣድራሻ መሊሱ፣ ግን ከም Postulo ኣይኮነን። ነቲ ኣድራሻን ኣብ ቅድሚኡ ዝኾነ ገጽ መእተዊ እንተሎን ፈትሹ።"
+  },
+  "addressTooLong": {
+    "message": "ኣድራሻ እዚ ገጽ፣ ብዘይ እቲ ድሕሪ “#” ዘሎ ክፋል እኳ፣ Postulo ካብ ዝቕበሎ ንላዕሊ ነዊሕ ስለ ዝኾነ፣ እቲ ዝተታሕዘ ገጽ ኣይተላእከን። ኣብ ክንድኡ ነቲ መወዓውዒ ኣብ Postulo ብኢድ ወስኹዎ።"
+  },
+  "reviewHint": {
+    "message": "እዚ ካብቲ ገጽ ዝተነበበ እዩ። ጌጋ እንተሎ ኣርሙዎ። Postulo ነዚ መወዓውዒ ድሮ ሒዙዎ እንተሎ ጥራይ ይሕተት፣ በቲ ዝተነበበ ኣድራሻ፣ ኣርእስትን ኩባንያን፤ እቲ ገጽን ዝገበርኩምዎ ምእራማትን ምስ ለኣኽኩምዎ ይኸዱ።"
+  },
+  "notConnected": {
+    "message": "ገና ምስ Postulo ኣይተኣሳሰረን: እትሕዙዎ ኣብዚ ብራውዘር ይቕመጥ።"
+  },
+  "keep": {
+    "message": "ኣብዚ ብራውዘር ኣቐምጡዎ"
+  },
+  "kept": {
+    "message": "ኣብዚ ብራውዘር ተቐሚጡ። ድሉዋት ምስ ኮንኩም ናብ Postulo ልኣኹዎ።"
+  },
+  "storageFull": {
+    "message": "ኣብዚ ብራውዘር ንPostulo ዝተሓዝአ መኽዘን መሊኡ። ገለ ዝተታሕዙ ገጻት ልኣኹ ወይ ደምስሱ፣ ድሕሪኡ ደጊምኩም ፈትኑ።"
+  },
+  "alreadyKept": {
+    "message": "ነዚ ገጽ ድሮ ኣቐሚጥኩምዎ፣ ግን ኣይለኣኽኩምዎን: እዚ ናትኩም ቅዳሕ እዩ።"
+  },
+  "nothingRead": {
+    "message": "ካብዚ ገጽ ክንበብ ዝተኻእለ የለን። እትፈልጡዎ ምልኡ። Postulo ኣድራሻ እዚ ገጽ ድሮ ሒዙዎ እንተሎ ጥራይ ይሕተት፤ እትመልኡዎ ምስ ለኣኽኩምዎ ይኸይድ።"
+  },
+  "waiting": {
+    "message": "Postulo ሕጂ ክርከብ ኣይተኻእለን። ኣብዚ ብራውዘር ተቐሚጡ ኣሎ፣ Postulo ከምዝመለሰ ድማ ክለኣኽ እዩ።"
+  },
+  "waitingOffline": {
+    "message": "እቲ መወልዒ ፈተነ ተወሊዑ ስለ ዘሎ፣ ኣብዚ ብራውዘር ይጽበ። እቲ መወልዒ ምስ ጠፍአ ይኸይድ።"
+  },
+  "waitingAccount": {
+    "message": "ኣብዚ ብራውዘር ተቐሚጡ ኣሎ፣ እቲ ጸገም ምስ ተፈትሐ ድማ ክለኣኽ እዩ።"
+  },
+  "sendNeedsSetup": {
+    "message": "ኣብዚ ብራውዘር ተቐሚጡ፣ Postulo ምስ ተዳለወ ክለኣኽ እዩ።"
+  },
+  "capturesTitle": {
+    "message": "ኣብዚ ብራውዘር ዝተታሕዙ ገጻት"
+  },
+  "capturesIntro": {
+    "message": "ዝሓዝኩምዎም መወዓውዒታት፣ ናብ ናትኩም Postulo ክሳብ ዝበጽሑ ኣብዚ ይቕመጡ። እትልእኹዎ፣ Postulo ክርከብ ምስ ከኣለ ብኡንብኡ ይኸይድ።"
+  },
+  "nothingKept": {
+    "message": "ኣብዚ ብራውዘር ዝተቐመጠ የለን።"
+  },
+  "sendAll": {
+    "message": "ንኹሉ ዘይተላእከ ልኣኹ"
+  },
+  "clearSent": {
+    "message": "ነቶም ዝተላእኩ ኣጽርዩ"
+  },
+  "holdBack": {
+    "message": "ኣብ ክንድኡ ኣብዚ ኣቐምጡዎ"
+  },
+  "deleteConfirm": {
+    "message": "ነዚ ዝተታሕዘ ገጽ ደምስሱዎ? ናብ Postulo ስለ ዘይበጽሐ፣ ኣብዚ ጥራይ እዩ ዘሎ።"
+  },
+  "offlineLabel": {
+    "message": "Postulo ክርከብ ከም ዘይክእል ጌርኩም ስርሑ"
+  },
+  "offlineHint": {
+    "message": "ንፈተነ። እዚ ተወሊዑ ክሳብ ዘሎ ዝለኣኽ የለን: ዝተታሕዙ ገጻት ልክዕ ከምቲ Postulo ምስ ዘይሰርሕ ኣብዚ ብራውዘር ይጽበዩ፣ ምስ ጠፍአ ድማ ይኸዱ።"
+  },
+  "offlineOn": {
+    "message": "እቲ መወልዒ ፈተነ ተወሊዑ ኣሎ: ናብ Postulo ዝለኣኽ የለን።"
+  },
+  "offlineOff": {
+    "message": "እቲ መወልዒ ፈተነ ጠፊኡ ኣሎ: ዝጽበ ዘሎ ሕጂ ናብ Postulo ይኸይድ።"
+  },
+  "logCleared": {
+    "message": "እቲ ሎግ ባዶ እዩ።"
+  },
+  "logHint": {
+    "message": "ሓደ ነገር ስለምንታይ ከም ዘይሰርሐ ንምፍላጥ፣ እቲ ኤክስተንሽን ዝገበሮ። ቶከን ወይ ካብቶም ገጻት ዝኾነ ነገር ኣይሕዝን።"
+  },
+  "postingsFound": {
+    "message": "እዚ ገጽ $COUNT$ መወዓውዒታት ይዝርዝር።",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "tickHint": {
+    "message": "ኣብቶም ክቕመጡ ዝግብኦም ምልክት ግበሩ። ነፍሲ ወከፎም ናይ ገዛእ ርእሶም ዝተታሕዘ ገጽ ይኾኑ፣ Postulo ድማ መሊሱ የንብቦም።"
+  },
+  "keptMany": {
+    "message": "$COUNT$ ዝተታሕዙ ገጻት ኣብዚ ብራውዘር ተቐሚጦም።",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentMany": {
+    "message": "$COUNT$ ዝተታሕዙ ገጻት ንግምገማ ተላኢኾም።",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refusedSome": {
+    "message": "$COUNT$ ተነጺጎም፤ ምኽንያቱ ኣበቲ ዝርዝር ዝተታሕዙ ገጻት ኣሎ።",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownListing": {
+    "message": "ቅድሚ ሕጂ ተታሒዙ: ካብ $WHEN$ ጀሚሩ ኣብ መወዓውዒታትኩም ከም $TITLE$ ኣሎ።",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      },
+      "title": {
+        "content": "$2"
+      }
+    }
+  },
+  "knownCapture": {
+    "message": "ካብ $WHEN$ ጀሚሩ ድሮ ኣብ Postulo ግምገማ ይጽበ ኣሎ።",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownSimilar": {
+    "message": "ኣብዚ ኩባንያ እዚ ኣርእስቲ ዘለዎ መወዓውዒ ስራሕ ኣሎ: $TITLE$።",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownOpen": {
+    "message": "ኣብ Postulo ክፈቱዎ"
+  },
+  "pictureOffer": {
+    "message": "Postulo ስእሊ ናይቲ ምሉእ ገጽ ከምቲ እትርእዩዎ ከቐምጥ ይኽእል እዩ፣ ኣቲኹም ኮይንኩም ወይ ከይኣተኹም። ክትልእኹ ትደልዩ ዲኹም?"
+  },
+  "pictureSent": {
+    "message": "እቲ ስእሊ ተላኢኹ።"
+  },
+  "pictureNotKept": {
+    "message": "Postulo ነቲ ስእሊ ኣየቐመጦን። እቲ ዝተታሕዘ ገጽ ንባዕሉ ግን ኣይተተንከፈን።"
+  },
+  "pictureTooBig": {
+    "message": "እቲ ገጽ ከም ስእሊ ንምልኣኽ ኣዝዩ ዓቢ እዩ።"
+  },
+  "pictureFailed": {
+    "message": "ናይቲ ገጽ ስእሊ ክዳሎ ኣይተኻእለን። ክሳብ ሕጂ እቲ ዝሓዝኩምዎ ገጽ ድዩ?"
+  },
+  "languageHint": {
+    "message": "ብዘይካ እንግሊዝኛ፣ ነፍሲ ወከፍ ቋንቋ ተዛራቢኡ ገና ዘይገምገሞ ንድፊ እዩ። ብዘይ “ዓቅቡ” ብኡንብኡ ይሰርሕ።"
+  },
+  "savedOtherAddress": {
+    "message": "ተዓቂቡ። $COUNT$ ዝተታሕዙ ገጻት ነቲ ካልእ ኣድራሻ ይጽበዩ ነይሮም: ካብ “ኣብዚ ብራውዘር ዝተታሕዙ ገጻት” ደጊምኩም ልኣኹዎም።",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "forgotten": {
+    "message": "ተረሲዑ። እዚ ብራውዘር ድሕሪ ሕጂ ኣድራሻ ወይ ቶከን ኣይሕዝን። እቶም ዝተታሕዙ ገጻት ተቐሚጦም ኣለዉ፣ ዝለኣኽ ግን የለን።"
+  },
+  "fillTokenLabel": {
+    "message": "ቶከን ንምምላእ ቅጥዕታት (ግድን ኣይኮነን)"
+  },
+  "fillTokenHint": {
+    "message": "ነቲ ኣብ እትርእዩዎ ዘለኹም ገጽ ዘሎ ቅጥዒ ንምምላእ፣ ዝርዝር ሓበሬታኹም ከንብብ ዝኽእል ካልኣይ ቶከን። ባዶ እንተ ሓዲግኩምዎ እቲ ኤክስተንሽን ቅጥዕታት ክመልእ ኣይክእልን። ነቲ መልጎም ምስ ጠወቕኩም ጥራይ ኣብ ጥቕሚ ይውዕል፣ ኣብዚ መሳርሒ ጥራይ ድማ ይቕመጥ።"
+  },
+  "fillHint": {
+    "message": "ስምኩምን ኢመይልኩምን ኣብቶም ዘለልዮም ባዶ ዓውድታት የእትዎም፣ ምልክት ድማ ይገብረሎም። ዝለኣኽ የለን: ባዕልኹም ኣንቢብኩም ባዕልኹም ትልእኹዎ።"
+  },
+  "filled": {
+    "message": "$COUNT$ ዓውድታት ተመሊኦም፣ ብሰማያዊ መስመር ምልክት ተገይሩሎም። ኣንብቡዎም፣ ድሕሪኡ ነቲ ቅጥዒ ባዕልኹም ልኣኹዎ።",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filledNothing": {
+    "message": "ኣብዚ ከም ዝምላእ ዓውዲ ዝተለለየ የለን፣ ወይ ኩሎም ዓውድታት ድሮ ዝተመልኡ ነይሮም።"
+  },
+  "fillLeft": {
+    "message": "ንዓኹም ዝተሓደጉ: $FIELDS$",
+    "placeholders": {
+      "fields": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerOnline": {
+    "message": "Postulo መልሲ ይህብ ኣሎ"
+  },
+  "reviewHeading": {
+    "message": "ግምገማ ዘድልዮ"
+  },
+  "settings": {
+    "message": "ቅንብራት"
+  },
+  "setUp": {
+    "message": "ቅንብራት ኣዳልዉ"
+  },
+  "capture": {
+    "message": "ነዚ መወዓውዒ ስራሕ ሓዙ"
+  },
+  "addListing": {
+    "message": "መወዓውዒ ስራሕ ወስኹ"
+  },
+  "review": {
+    "message": "ኣብ Postulo ገምግሙ"
+  },
+  "reading": {
+    "message": "እቲ ገጽ ይንበብ ኣሎ…"
+  },
+  "sending": {
+    "message": "ናብ Postulo ይለኣኽ ኣሎ…"
+  },
+  "readBy": {
+    "message": "ብ$SOURCE$ ተነቢቡ",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "ኣርእስቲ ዘይብሉ መወዓውዒ ስራሕ"
+  },
+  "optionsTitle": {
+    "message": "ቅንብራት Postulo"
+  },
+  "instanceLabel": {
+    "message": "ናትኩም Postulo"
+  },
+  "tokenLabel": {
+    "message": "ቶከን API"
+  },
+  "save": {
+    "message": "ዓቅቡ"
+  },
+  "test": {
+    "message": "ፈትኑ"
+  },
+  "answered": {
+    "message": "Postulo ብ$STATUS$ መልሲ ሂቡ።",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "ንግምገማ ልኣኹ"
+  },
+  "stateKept": {
+    "message": "ኣይተላእከን"
+  },
+  "stateWaiting": {
+    "message": "ንPostulo ዝጽበ"
+  },
+  "stateSent": {
+    "message": "ተላኢኹ"
+  },
+  "stateRefused": {
+    "message": "ተቐባልነት ኣይረኸበን"
+  },
+  "tryNow": {
+    "message": "ሕጂ ፈትኑ"
+  },
+  "troubleshooting": {
+    "message": "ፈተነን ምፍታሕ ጸገምን"
+  },
+  "downloadLog": {
+    "message": "ነቲ ሎግ ኣውርዱ"
+  },
+  "clearLog": {
+    "message": "ነቲ ሎግ ኣጽርዩ"
+  },
+  "delete": {
+    "message": "ደምስሱ"
+  },
+  "edit": {
+    "message": "ኣርትዑ"
+  },
+  "fieldTitle": {
+    "message": "መጸውዒ ስራሕ"
+  },
+  "fieldCompany": {
+    "message": "ኩባንያ"
+  },
+  "fieldLocation": {
+    "message": "ቦታ"
+  },
+  "fieldRemote": {
+    "message": "ኣገባብ ስራሕ"
+  },
+  "fieldEmployment": {
+    "message": "ዓይነት ቆጸራ ስራሕ"
+  },
+  "fieldSalaryFrom": {
+    "message": "ደሞዝ ካብ"
+  },
+  "fieldSalaryTo": {
+    "message": "ደሞዝ ክሳብ"
+  },
+  "fieldCurrency": {
+    "message": "ባጤራ"
+  },
+  "fieldPeriod": {
+    "message": "እዋን"
+  },
+  "fieldCloses": {
+    "message": "ዕለት ምዕጻው"
+  },
+  "fieldDescription": {
+    "message": "መግለጺ"
+  },
+  "remoteOnsite": {
+    "message": "ኣብ ቦታ ስራሕ"
+  },
+  "remoteHybrid": {
+    "message": "ሕዉስ"
+  },
+  "remoteRemote": {
+    "message": "ካብ ርሑቕ"
+  },
+  "employmentFullTime": {
+    "message": "ምሉእ ግዜ"
+  },
+  "employmentPartTime": {
+    "message": "ክፋል ግዜ"
+  },
+  "employmentContract": {
+    "message": "ውዕል"
+  },
+  "employmentFreelance": {
+    "message": "ፍሪላንስ"
+  },
+  "employmentInternship": {
+    "message": "ልምምድ ስራሕ"
+  },
+  "employmentApprenticeship": {
+    "message": "ስልጠና ሞያ"
+  },
+  "periodYear": {
+    "message": "ንዓመት"
+  },
+  "periodMonth": {
+    "message": "ንወርሒ"
+  },
+  "periodDay": {
+    "message": "ንመዓልቲ"
+  },
+  "periodHour": {
+    "message": "ንሰዓት"
+  },
+  "tickAll": {
+    "message": "ኩሎም"
+  },
+  "tickNone": {
+    "message": "ዋላ ሓደ"
+  },
+  "nothingTicked": {
+    "message": "ዋላ ሓደ ምልክት ኣይተገብረሉን።"
+  },
+  "knownTag": {
+    "message": "ቅድሚ ሕጂ ዝተታሕዘ"
+  },
+  "pictureSend": {
+    "message": "ነቲ ስእሊ ልኣኹ"
+  },
+  "pictureSkip": {
+    "message": "ብዘይ ስእሊ"
+  },
+  "pictureDrawing": {
+    "message": "ስእሊ ናይቲ ገጽ ይዳሎ ኣሎ…"
+  },
+  "pictureSending": {
+    "message": "እቲ ስእሊ ይለኣኽ ኣሎ…"
+  },
+  "languageLabel": {
+    "message": "ቋንቋ"
+  },
+  "languageFollow": {
+    "message": "ቋንቋ ናይቲ ብራውዘር ተኸተሉ"
+  },
+  "reviewPageTitle": {
+    "message": "ዝተታሕዘ ገጽ ገምግሙ"
+  },
+  "forgetPostulo": {
+    "message": "ነዚ Postulo ረስዑ"
+  },
+  "fillForm": {
+    "message": "ነዚ ፎርም ምልኡ"
+  },
+  "filling": {
+    "message": "እቲ ፎርም ይምላእ ኣሎ…"
+  }
+}

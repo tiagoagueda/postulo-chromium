@@ -1,1 +1,583 @@
-{}
+{
+  "extensionDescription": {
+    "message": "Nanngu jeeyngal golle ngal ƴeewataa, mooftu ngal e wanngorde maa, neldaa ngal e Postulo maa ngam ƴeewtiteede nde njiɗ-ɗaa. Hay huunde yahataa to woɗnde."
+  },
+  "actionTitle": {
+    "message": "Nanngu ngal jeeyngal e Postulo"
+  },
+  "postuloUnreachable": {
+    "message": "Jokkondiral e Postulo gasataa: ko neldataa ina fada e ndee wanngorde haa nde jaabii."
+  },
+  "footerSlow": {
+    "message": "Postulo ina ɓooya hade mum jaabaade"
+  },
+  "waitingInPostulo": {
+    "message": "Ina fada ƴeewtiteede e Postulo"
+  },
+  "nothingWaiting": {
+    "message": "Hay huunde fadaani ƴeewtiteede."
+  },
+  "lastListed": {
+    "message": "No Postulo winndirnoo ɗum en nih cakkitol, ñalnde $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "capturesOfPosting": {
+    "message": "Nanngaaɗe ngal jeeyngal: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "waitingForReview": {
+    "message": "Ina fada ƴeewtiteede: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureHint": {
+    "message": "Hello ngoo ina janngee ɗoo, e nder wanngorde maa. Postulo maa, so heblaama, ina naamnee tan so ina jogii jeeyle golle hello ngoo ko adii ɗoo, e ñiiɓirde, tiitoonde e sosiyetee majje; hello ngoo ina yaha so a neldii ngo."
+  },
+  "allowing": {
+    "message": "Ina yamira ɓeyditere ndee jokkondirde e Postulo maa…"
+  },
+  "noPermission": {
+    "message": "So alaa yamiroore jokkondirde e Postulo maa, hay huunde waawaa neldeede."
+  },
+  "captured": {
+    "message": "Nanngaama. Ƴeewtito ɗum hade mum wontude fartaŋŋe golle."
+  },
+  "instanceHint": {
+    "message": "Ñiiɓirde ɗo udditirtaa mo ɗoo. https, so wonaa o dognata ko e oo ordinateer."
+  },
+  "tokenHint": {
+    "message": "Sosetee ko e $PATH$ e nder Postulo, e keerol yamiroore $SCOPE$ tan. Ina mooftee e ngal kaɓirgal tan, sinkoroniseetaake abada rewrude e konte wanngorde.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "scope": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenPath": {
+    "message": "Teelte → Jetoŋuuji API"
+  },
+  "shortcutHint": {
+    "message": "Dobde butoŋ oo, walla $SHORTCUT$, ina jannga hello ngo ƴeewataa ngoo, ɗoo e nder wanngorde ndee. Hay hello wooto janngetaake haa a ɗaɓɓa ɗum, tee hay huunde yahataa to woɗnde so wonaa Postulo maa: ina naamnee so ina jogii jeeyngal ngal ko adii ɗoo, e ñiiɓirde, tiitoonde e sosiyetee maggal, ina neldee hello ngoo so a yamirii ɗum.",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenMissing": {
+    "message": "Ɗakku jetoŋ mo Postulo holli maa oo."
+  },
+  "saved": {
+    "message": "Danndaama. Butoŋ oo neldat jooni kelle ɗee to $HOST$.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedNoPermission": {
+    "message": "Danndaama, kono wanngorde ndee salii yamirde jokkondirde e mum; yamir ɗum e jamirooje ɓeyditere ndee."
+  },
+  "asking": {
+    "message": "Ina naamnoo Postulo hol mo jeyi oo jetoŋ…"
+  },
+  "addressRefused": {
+    "message": "Yamiroore jokkondirde e ndeen ñiiɓirde salaama."
+  },
+  "tokenIs": {
+    "message": "Jetoŋ “$NAME$” ngam $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Jetoŋ “$NAME$” ngam $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "lacksCaptures": {
+    "message": "Alaa keerol yamiroore captures, ɗuum waɗi waawaa nanngude."
+  },
+  "noCredentialsInAddress": {
+    "message": "Hoto waɗ innde kuutoro e finnde e nder ñiiɓirde ndee: jokkondiral ngal gasataa abada, tee finnde ndee hollirte e henorde tokosere ndee."
+  },
+  "tokenTooWide": {
+    "message": "Oo jetoŋ ina waawi kadi: $SCOPES$. Ɓeyditere ndee sokli ko keerol yamiroore captures tan: sos jetoŋ jogiiɗo ngool keerol tan, ittaa yamiroore oo.",
+    "placeholders": {
+      "scopes": {
+        "content": "$1"
+      }
+    }
+  },
+  "permissionRefused": {
+    "message": "Ñiiɓirde Postulo yamiraaka, ɗuum waɗi hay huunde neldaaka. Nanngannde ndee ina mooftaa, ina fada: yamir ñiiɓirde ndee, doboɗaa Neldu kadi."
+  },
+  "enterAddress": {
+    "message": "Winndu ñiiɓirde Postulo maa."
+  },
+  "notAnAddress": {
+    "message": "Ɗuum nanndaani e ñiiɓirde geese."
+  },
+  "httpsOnly": {
+    "message": "Huutoro https ngam kala ko wonaani e ordinateer maa hoore mum: jetoŋ oo ina yahda e ɗaɓɓaande sarworde kala."
+  },
+  "tokenRefused": {
+    "message": "Postulo jaɓataa oo jetoŋ. Ƴeewto mo e $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Oo jetoŋ yamiraaka nanngude."
+  },
+  "tooMany": {
+    "message": "Nanngaaɗe keewɗe haa ɓurti e dumunna daɓɓo. Fad hoƴom gooto, etoɗaa goɗngol."
+  },
+  "noTab": {
+    "message": "Alaa tabbere janngeteende."
+  },
+  "notWebPage": {
+    "message": "Ko kelle geese tan mbaawi nanngeede."
+  },
+  "unreadable": {
+    "message": "Hello ngoo waawaani janngeede. Won kelle kaɗooje ɓeyditte."
+  },
+  "notPostulo": {
+    "message": "Ndeen ñiiɓirde jaabiima, kono wonaa hono Postulo. Ƴeewto ñiiɓirde ndee, e hello ceŋagol kala gonngo yeeso mum."
+  },
+  "addressTooLong": {
+    "message": "Ñiiɓirde ngoo hello ɓuri juutde ko Postulo jaɓata, hay so feccere caggal “#” ndee ittaama, ɗuum waɗi nanngannde ndee neldaaka. Ɓeydu jeeyngal ngal e junngo maa e nder Postulo."
+  },
+  "reviewHint": {
+    "message": "Ko ɗoo woni ko janngaa e hello ngoo. Feewnit kala ko wonaa goonga. Postulo maa ina naamnee tan so ina jogii ngal jeeyngal ko adii ɗoo, e ñiiɓirde, tiitoonde e sosiyetee janngaaɗi ɗii; hello ngoo e peewnite maa ina njaha so a neldii ɗum."
+  },
+  "notConnected": {
+    "message": "Jokkondiraaka tawo e Postulo: ko nanngataa ina mooftee e ndee wanngorde."
+  },
+  "keep": {
+    "message": "Mooftu e ndee wanngorde"
+  },
+  "kept": {
+    "message": "Mooftaama e ndee wanngorde. Neldu ɗum Postulo nde keblii-ɗaa."
+  },
+  "storageFull": {
+    "message": "Mooftirde ndee wanngorde ngam Postulo heewii. Neldu walla momtu won e nanngaaɗe, caggal ɗuum eto goɗngol."
+  },
+  "alreadyKept": {
+    "message": "A mooftiino ngoo hello ko adii ɗoo, a neldaani ngo tawo: ko ndee woni yamre maa."
+  },
+  "nothingRead": {
+    "message": "Hay huunde waawaani janngeede e ngoo hello. Hebbin ko anndu-ɗaa. Postulo maa ina naamnee tan so ina jogii ñiiɓirde hello ngoo ko adii ɗoo; ko kebbin-ɗaa ina yaha so a neldii ɗum."
+  },
+  "waiting": {
+    "message": "Jokkondiral e Postulo gasataa jooni. Ina mooftee e ndee wanngorde, neldee tan so Postulo jaabiima."
+  },
+  "waitingOffline": {
+    "message": "Hurmingol etagol ngol ina hurminaa, ɗuum waɗi ina fada e ndee wanngorde. Ina yaha so hurmingol ngol ñifaama."
+  },
+  "waitingAccount": {
+    "message": "Ina mooftee e ndee wanngorde, neldee so ɗuum feewnitaama."
+  },
+  "sendNeedsSetup": {
+    "message": "Mooftaama e ndee wanngorde, ngam neldeede so Postulo maa heblaama."
+  },
+  "capturesTitle": {
+    "message": "Nanngaaɗe gonɗe e ndee wanngorde"
+  },
+  "capturesIntro": {
+    "message": "Jeeyle golle ɗe nanngu-ɗaa, mooftaaɗe ɗoo haa njettoo Postulo maa. Ko neldataa ina yaha tan so jokkondiral e Postulo gasii."
+  },
+  "nothingKept": {
+    "message": "Hay huunde mooftaaka e ndee wanngorde."
+  },
+  "sendAll": {
+    "message": "Neldu kala ko neldaaka"
+  },
+  "clearSent": {
+    "message": "Laɓɓin neldaaɗe ɗee"
+  },
+  "holdBack": {
+    "message": "Mooftu ɗum ɗoo e nokku neldude ɗum"
+  },
+  "deleteConfirm": {
+    "message": "Mbele aɗa yiɗi momtude ndee nanngannde? Nde yettaaki Postulo, ɗuum waɗi nde woni ko ɗoo tan."
+  },
+  "offlineLabel": {
+    "message": "Waɗ hono so tawii jokkondiral e Postulo gasataa"
+  },
+  "offlineHint": {
+    "message": "Ngam etaade. So ɗum ina hurminaa, hay huunde neldetaake: nanngaaɗe ɗee ina pada e ndee wanngorde hono no padirtannoo so Postulo gollataano nih, ɗe njaha so ɗum ñifaama."
+  },
+  "offlineOn": {
+    "message": "Hurmingol etagol ngol ina hurminaa: hay huunde neldetaake Postulo."
+  },
+  "offlineOff": {
+    "message": "Hurmingol etagol ngol ina ñifaa: ko fadnoo koo ina yaha to Postulo jooni."
+  },
+  "logCleared": {
+    "message": "Log oo ko ɓolɗo."
+  },
+  "logHint": {
+    "message": "Ko ɓeyditere ndee waɗi, ngam yiytude ko haɗi huunde gollude. Jogaaki jetoŋ, jogaaki hay huunde iwde e kelle ɗee."
+  },
+  "postingsFound": {
+    "message": "Ngoo hello ina winndi jeeyle golle $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "tickHint": {
+    "message": "Maantu ɗe poti mooftude ɗee. Kala e majje ina wona nanngannde keeriinde, Postulo ina jannga nde kadi."
+  },
+  "keptMany": {
+    "message": "Nanngaaɗe $COUNT$ mooftaama e ndee wanngorde.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentMany": {
+    "message": "Nanngaaɗe $COUNT$ neldaama ngam ƴeewtiteede.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refusedSome": {
+    "message": "$COUNT$ njaɓaaka; doggol nanngaaɗe ngol ina haala ko waɗi.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownListing": {
+    "message": "Nanngaama ko adii ɗoo: ina woni e fartaŋŋeeji maa gila $WHEN$ e innde $TITLE$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      },
+      "title": {
+        "content": "$2"
+      }
+    }
+  },
+  "knownCapture": {
+    "message": "Ina fada ƴeewtiteede e Postulo ko adii ɗoo, gila $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownSimilar": {
+    "message": "Fartaŋŋe golle jogiiɗo ndee tiitoonde e oo sosiyetee ina woodi: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownOpen": {
+    "message": "Uddit ɗum e Postulo"
+  },
+  "pictureOffer": {
+    "message": "Postulo ina waawi mooftude natal hello ngoo fof no njiyrataa ngo nih, a seŋiima walla a seŋaaki. Mbele aɗa yiɗi neldude ngal?"
+  },
+  "pictureSent": {
+    "message": "Natal ngal neldaama."
+  },
+  "pictureNotKept": {
+    "message": "Postulo mooftaani natal ngal. Nanngannde ndee e hoore mum memaaka."
+  },
+  "pictureTooBig": {
+    "message": "Hello ngoo ina mawni haa ɓurti ngam neldeede e mbaydi natal."
+  },
+  "pictureFailed": {
+    "message": "Natal hello ngoo waawaani feewneede. Mbele ko ngoo woni haa jooni hello ngo nanngu-ɗaa ngoo?"
+  },
+  "languageHint": {
+    "message": "Ɗemngal kala so wonaa Engeleere ko buruyoŋ mo hay kaalɗo ɗemngal gooto ƴeewtitaani tawo. Ina huutoree ɗoon e ɗoon, tawa a dobaani Danndu."
+  },
+  "savedOtherAddress": {
+    "message": "Danndaama. Nanngaaɗe $COUNT$ ina padnoo ñiiɓirde woɗnde ndee: neldu ɗe kadi iwde e “Nanngaaɗe gonɗe e ndee wanngorde”.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "forgotten": {
+    "message": "Yejjitaama. Ndee wanngorde jogaaki hankadi ñiiɓirde walla jetoŋ. Nanngaaɗe ɗee ina mooftaa, tee hay wootere neldetaake."
+  },
+  "fillTokenLabel": {
+    "message": "Jetoŋ hebbingol formileeruuji (wonaa waɗɗiiɗum)"
+  },
+  "fillTokenHint": {
+    "message": "Jetoŋ ɗimmo baawɗo janngude humpitooji maa, ngam hebbinde formileer gonɗo e hello ngo ƴeewataa ngoo. So a accii ɗum ɓolɗum, ɓeyditere ndee waawaa hebbinde formileeruuji. Ina huutoree tan so a dobii butoŋ oo, ina mooftee e ngal kaɓirgal tan."
+  },
+  "fillHint": {
+    "message": "Ina waɗa innde maa e iimeel maa e nokkuuji winndugol ɓolɗi ɗi heɓtini, maantina ɗi. Hay huunde neldetaake: ko aan janngata ɗum, neldaa ɗum aan e hoore maa."
+  },
+  "filled": {
+    "message": "Nokkuuji winndugol $COUNT$ kebbinaama, maantinaama e diidol bulaawol. Janngu ɗi, caggal ɗuum neldu formileer oo aan e hoore maa.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filledNothing": {
+    "message": "Hay huunde heɓtinaaka ɗoo wona nokku winndugol kebbinteeɗo, walla nokku winndugol kala ina jogiinoo huunde ko adii ɗoo."
+  },
+  "fillLeft": {
+    "message": "Ko accanaa maa: $FIELDS$",
+    "placeholders": {
+      "fields": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerOnline": {
+    "message": "Postulo ina jaaboo"
+  },
+  "reviewHeading": {
+    "message": "Ina sokli ƴeewtiteede"
+  },
+  "settings": {
+    "message": "Teelte"
+  },
+  "setUp": {
+    "message": "Heblu ɗum"
+  },
+  "capture": {
+    "message": "Nanngu ngal jeeyngal"
+  },
+  "addListing": {
+    "message": "Ɓeydu fartaŋŋe golle"
+  },
+  "review": {
+    "message": "Ƴeewtito e Postulo"
+  },
+  "reading": {
+    "message": "Hello ngoo ina janngee…"
+  },
+  "sending": {
+    "message": "Ina neldee e Postulo…"
+  },
+  "readBy": {
+    "message": "Janngaama ko $SOURCE$",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "Jeeyngal golle ngal alaa tiitoonde"
+  },
+  "optionsTitle": {
+    "message": "Teelte Postulo"
+  },
+  "instanceLabel": {
+    "message": "Postulo maa"
+  },
+  "tokenLabel": {
+    "message": "Jetoŋ API"
+  },
+  "save": {
+    "message": "Danndu"
+  },
+  "test": {
+    "message": "Eto"
+  },
+  "answered": {
+    "message": "Postulo jaabiima $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "Neldu ngam ƴeewtiteede"
+  },
+  "stateKept": {
+    "message": "Neldaaka"
+  },
+  "stateWaiting": {
+    "message": "Ina fada Postulo"
+  },
+  "stateSent": {
+    "message": "Neldaama"
+  },
+  "stateRefused": {
+    "message": "Jaɓaaka"
+  },
+  "tryNow": {
+    "message": "Eto jooni"
+  },
+  "troubleshooting": {
+    "message": "Etagol e safrugol caɗeele"
+  },
+  "downloadLog": {
+    "message": "Aawto log oo"
+  },
+  "clearLog": {
+    "message": "Laɓɓin log oo"
+  },
+  "delete": {
+    "message": "Momtu"
+  },
+  "edit": {
+    "message": "Taƴto"
+  },
+  "fieldTitle": {
+    "message": "Innde posto"
+  },
+  "fieldCompany": {
+    "message": "Sosiyetee"
+  },
+  "fieldLocation": {
+    "message": "Nokku"
+  },
+  "fieldRemote": {
+    "message": "No golle ngollirtee"
+  },
+  "fieldEmployment": {
+    "message": "Noone kontara"
+  },
+  "fieldSalaryFrom": {
+    "message": "Njoɓdi gila"
+  },
+  "fieldSalaryTo": {
+    "message": "Njoɓdi haa"
+  },
+  "fieldCurrency": {
+    "message": "Noone kaalis"
+  },
+  "fieldPeriod": {
+    "message": "Dumunna"
+  },
+  "fieldCloses": {
+    "message": "Ñalngu uddugol"
+  },
+  "fieldDescription": {
+    "message": "Sifaa"
+  },
+  "remoteOnsite": {
+    "message": "E nokku golle"
+  },
+  "remoteHybrid": {
+    "message": "Jillondirɗum"
+  },
+  "remoteRemote": {
+    "message": "Golle gaawalle"
+  },
+  "employmentFullTime": {
+    "message": "Waktuuji timmuɗi"
+  },
+  "employmentPartTime": {
+    "message": "Feccere waktuuji"
+  },
+  "employmentContract": {
+    "message": "Kontara"
+  },
+  "employmentFreelance": {
+    "message": "Gollanaade hoore mum"
+  },
+  "employmentInternship": {
+    "message": "Staas"
+  },
+  "employmentApprenticeship": {
+    "message": "Ekkagol golle"
+  },
+  "periodYear": {
+    "message": "Hitaande kala"
+  },
+  "periodMonth": {
+    "message": "Lewru kala"
+  },
+  "periodDay": {
+    "message": "Ñalnde kala"
+  },
+  "periodHour": {
+    "message": "Waktu kala"
+  },
+  "tickAll": {
+    "message": "Fof"
+  },
+  "tickNone": {
+    "message": "Alaa"
+  },
+  "nothingTicked": {
+    "message": "Hay huunde maantaaka."
+  },
+  "knownTag": {
+    "message": "nanngaama ko adii ɗoo"
+  },
+  "pictureSend": {
+    "message": "Neldu natal ngal"
+  },
+  "pictureSkip": {
+    "message": "Natal alaa"
+  },
+  "pictureDrawing": {
+    "message": "Hello ngoo ina natee…"
+  },
+  "pictureSending": {
+    "message": "Natal ngal ina neldee…"
+  },
+  "languageLabel": {
+    "message": "Ɗemngal"
+  },
+  "languageFollow": {
+    "message": "Rew wanngorde ndee"
+  },
+  "reviewPageTitle": {
+    "message": "Ƴeewtito nanngannde"
+  },
+  "forgetPostulo": {
+    "message": "Yejjit oo Postulo"
+  },
+  "fillForm": {
+    "message": "Hebbin oo formileer"
+  },
+  "filling": {
+    "message": "Formileer oo ina hebbinee…"
+  }
+}

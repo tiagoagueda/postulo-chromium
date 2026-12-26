@@ -1,1 +1,583 @@
-{}
+{
+  "extensionDescription": {
+    "message": "I bɛ baara laseli min lajɛ, o minɛ, k'a mara i ka nawigatɛri kɔnɔ, k'a ci i yɛrɛ ka Postulo ma lajɛli kama ni i y'a fɔ. Foyi tɛ taa yɔrɔ wɛrɛ la."
+  },
+  "actionTitle": {
+    "message": "Laseli in minɛ Postulo kɔnɔ"
+  },
+  "postuloUnreachable": {
+    "message": "Postulo tɛ se ka sɔrɔ: i bɛ min ci, o bɛ kɔnɔni kɛ nawigatɛri in kɔnɔ fo a ka jaabi."
+  },
+  "footerSlow": {
+    "message": "Postulo ka jaabi bɛ ka mɛɛn"
+  },
+  "waitingInPostulo": {
+    "message": "A bɛ lajɛli kɔnɔ Postulo kɔnɔ"
+  },
+  "nothingWaiting": {
+    "message": "Foyi tɛ lajɛli kɔnɔ."
+  },
+  "lastListed": {
+    "message": "Postulo y'u lisi cogo min na a laban na, $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "capturesOfPosting": {
+    "message": "Laseli in minɛniw: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "waitingForReview": {
+    "message": "Minnu bɛ lajɛli kɔnɔ: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureHint": {
+    "message": "Paji bɛ kalan yan, i ka nawigatɛri kɔnɔ. Ni i ka Postulo sigira sen kan, a bɛ ɲininka dɔrɔn ni paji laseliw bɛ a kɔnɔ ka ban, ka kɛɲɛ n'u adɛrɛsi, u titiri ani u sosiyete ye; paji yɛrɛ bɛ taa ni i y'a ci."
+  },
+  "allowing": {
+    "message": "Yamaruya bɛ ka di ɛkisitansiyɔn ma ka i ka Postulo sɔrɔ…"
+  },
+  "noPermission": {
+    "message": "Ni yamaruya ma di ka i ka Postulo sɔrɔ, foyi tɛ se ka ci."
+  },
+  "captured": {
+    "message": "A minɛna. A lajɛ kosɛbɛ sanni a ka kɛ baara kɔlɔsilen ye."
+  },
+  "instanceHint": {
+    "message": "I b'a dayɛlɛ adɛrɛsi min na. https, fo n'a bɛ baara kɛ minɛn in yɛrɛ kan."
+  },
+  "tokenHint": {
+    "message": "A bɛ dilan $PATH$ kɔnɔ Postulo kɔnɔ, ni yamaruya dan $SCOPE$ dɔrɔn ye. A bɛ mara minɛn in dɔrɔn kan, a tɛ sinkɔronize abada nawigatɛri kɔnti sira fɛ.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "scope": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenPath": {
+    "message": "Paramɛtiriw → API jetɔnw"
+  },
+  "shortcutHint": {
+    "message": "Ni i ye butɔn digi, walima $SHORTCUT$, i bɛ paji min lajɛ o bɛ kalan yan nawigatɛri kɔnɔ. Paji si tɛ kalan fo i k'a ɲini, wa foyi tɛ taa yɔrɔ wɛrɛ la ni i yɛrɛ ka Postulo tɛ: a bɛ ɲininka ni laseli bɛ a kɔnɔ ka ban, ka kɛɲɛ n'a adɛrɛsi, a titiri ani a sosiyete ye, ka paji ci a ma ni i y'a fɔ.",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenMissing": {
+    "message": "Postulo ye jetɔn min jira i la, o nɔrɔ yan."
+  },
+  "saved": {
+    "message": "A marala. Sisan butɔn bɛna pajiw ci $HOST$ ma.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedNoPermission": {
+    "message": "A marala, nka nawigatɛri banna yamaruya di la k'a sɔrɔ; yamaruya di ɛkisitansiyɔn ka yamaruyaw kɔnɔ."
+  },
+  "asking": {
+    "message": "Postulo bɛ ka ɲininka jetɔn in ye jɔn ta ye…"
+  },
+  "addressRefused": {
+    "message": "Yamaruya ma di ka o adɛrɛsi sɔrɔ."
+  },
+  "tokenIs": {
+    "message": "Jetɔn “$NAME$” $OWNER$ ye.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Jetɔn “$NAME$” $OWNER$ ye ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "lacksCaptures": {
+    "message": "Yamaruya dan “captures” tɛ a la, o la a tɛ se ka foyi minɛ."
+  },
+  "noCredentialsInAddress": {
+    "message": "Labaarabaga tɔgɔ ni gundodaɲɛ kana sɛbɛn adɛrɛsi kɔnɔ: a tɛna kɔnɛkite abada, wa gundodaɲɛ bɛna jira finɛtiri fitinin kɔnɔ."
+  },
+  "tokenTooWide": {
+    "message": "Jetɔn in bɛ se ka nin fana kɛ: $SCOPES$. Ɛkisitansiyɔn mago bɛ yamaruya dan “captures” dɔrɔn na: jetɔn dɔ dilan ni o yamaruya dan kelenpe ye, ka nin yamaruya bɔsi.",
+    "placeholders": {
+      "scopes": {
+        "content": "$1"
+      }
+    }
+  },
+  "permissionRefused": {
+    "message": "Yamaruya ma di Postulo adɛrɛsi la, o la foyi ma ci. Minɛni marala, a bɛ kɔnɔni na: yamaruya di adɛrɛsi la, ka “Ci” digi kokura."
+  },
+  "enterAddress": {
+    "message": "I ka Postulo adɛrɛsi sɛbɛn."
+  },
+  "notAnAddress": {
+    "message": "Nin tɛ i n'a fɔ web adɛrɛsi."
+  },
+  "httpsOnly": {
+    "message": "Baara kɛ ni https ye fɛn o fɛn tɛ i yɛrɛ ka minɛn kan: jetɔn bɛ taa ni delili bɛɛ ye."
+  },
+  "tokenRefused": {
+    "message": "Postulo tɛ sɔn jetɔn in ma. A sɛgɛsɛgɛ $PATH$ kɔnɔ.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Yamaruya tɛ jetɔn in na ka minɛni kɛ."
+  },
+  "tooMany": {
+    "message": "Minɛni ka ca kojugu waati surun kɔnɔ. Miniti kelen kɔnɔ, o kɔ a lajɛ kokura."
+  },
+  "noTab": {
+    "message": "Ongilɛ si tɛ yen ka kalan."
+  },
+  "notWebPage": {
+    "message": "Web pajiw dɔrɔn bɛ se ka minɛ."
+  },
+  "unreadable": {
+    "message": "Paji ma se ka kalan. Paji dɔw bɛ ɛkisitansiyɔnw bali."
+  },
+  "notPostulo": {
+    "message": "O adɛrɛsi ye jaabi di, nka Postulo tɛ. Adɛrɛsi sɛgɛsɛgɛ, ani donni paji min bɛ se ka kɛ a ɲɛ."
+  },
+  "addressTooLong": {
+    "message": "Paji in adɛrɛsi ka jan ka tɛmɛ Postulo ka dan kan, hali ni “#” kɔfɛ yɔrɔ bɔra a la, o la minɛni ma ci. O nɔ na, laseli sɛbɛn Postulo kɔnɔ i yɛrɛ ma."
+  },
+  "reviewHint": {
+    "message": "Min kalanna ka bɔ paji la, o filɛ. Fili o fili bɛ a la, o latilen. I ka Postulo bɛ ɲininka dɔrɔn ni laseli in bɛ a kɔnɔ ka ban, ka kɛɲɛ ni adɛrɛsi, titiri ani sosiyete kalannen ye; paji ni i ka latilenniw bɛ taa ni i y'a ci."
+  },
+  "notConnected": {
+    "message": "A ma kɔnɛkite Postulo si la fɔlɔ: i bɛ min minɛ, o bɛ mara nawigatɛri in kɔnɔ."
+  },
+  "keep": {
+    "message": "A mara nawigatɛri in kɔnɔ"
+  },
+  "kept": {
+    "message": "A marala nawigatɛri in kɔnɔ. A ci Postulo ma ni i labɛnna."
+  },
+  "storageFull": {
+    "message": "Nawigatɛri in ka marayɔrɔ Postulo kama fara. Minɛni dɔw ci walima k'u jɔsi, o kɔ a lajɛ kokura."
+  },
+  "alreadyKept": {
+    "message": "I ye paji in mara ka ban, i m'a ci fɔlɔ: i ka wɛrisiyɔn filɛ."
+  },
+  "nothingRead": {
+    "message": "Foyi ma se ka kalan paji in kan. I bɛ min dɔn, o sɛbɛn. I ka Postulo bɛ ɲininka dɔrɔn ni paji adɛrɛsi bɛ a kɔnɔ ka ban; i ye min sɛbɛn, o bɛ taa ni i y'a ci."
+  },
+  "waiting": {
+    "message": "Postulo tɛ se ka sɔrɔ sisan. A marala nawigatɛri in kɔnɔ, a bɛna ci ni Postulo ye jaabi di dɔrɔn."
+  },
+  "waitingOffline": {
+    "message": "Kɔrɔbɔli mɛnɛnen don, o la a bɛ kɔnɔni na nawigatɛri in kɔnɔ. A bɛna taa ni kɔrɔbɔli fagara."
+  },
+  "waitingAccount": {
+    "message": "A marala nawigatɛri in kɔnɔ, a bɛna ci ni o latilenna."
+  },
+  "sendNeedsSetup": {
+    "message": "A marala nawigatɛri in kɔnɔ, a bɛna ci ni i ka Postulo sigira sen kan."
+  },
+  "capturesTitle": {
+    "message": "Minɛniw nawigatɛri in kɔnɔ"
+  },
+  "capturesIntro": {
+    "message": "I ye laseli minnu minɛ, u marala yan fo u ka se i ka Postulo ma. I bɛ min ci, o bɛ taa ni Postulo sɔrɔla dɔrɔn."
+  },
+  "nothingKept": {
+    "message": "Foyi ma mara nawigatɛri in kɔnɔ."
+  },
+  "sendAll": {
+    "message": "Minnu ma ci, olu bɛɛ ci"
+  },
+  "clearSent": {
+    "message": "Minnu cira, olu bɔ yen"
+  },
+  "holdBack": {
+    "message": "A mara yan o nɔ na"
+  },
+  "deleteConfirm": {
+    "message": "I b'a fɛ ka minɛni in jɔsi wa? A ma se Postulo ma, o la a bɛ yan dɔrɔn."
+  },
+  "offlineLabel": {
+    "message": "A kɛ i n'a fɔ Postulo tɛ se ka sɔrɔ"
+  },
+  "offlineHint": {
+    "message": "Kɔrɔbɔli kama. Ni nin mɛnɛnen don, foyi tɛ ci: minɛniw bɛ kɔnɔni kɛ nawigatɛri in kɔnɔ i n'a fɔ Postulo jɔlen don, u bɛ taa n'a fagara."
+  },
+  "offlineOn": {
+    "message": "Kɔrɔbɔli mɛnɛnen don: foyi tɛ ci Postulo ma."
+  },
+  "offlineOff": {
+    "message": "Kɔrɔbɔli fagalen don: min tun bɛ kɔnɔni na, o bɛ taa Postulo ma sisan."
+  },
+  "logCleared": {
+    "message": "Foyi tɛ log kɔnɔ."
+  },
+  "logHint": {
+    "message": "Ɛkisitansiyɔn ye min kɛ, walasa k'a dɔn mun na fɛn dɔ ma ɲɛ. Jetɔn si tɛ a kɔnɔ, foyi ma bɔ pajiw la fana."
+  },
+  "postingsFound": {
+    "message": "Laseli $COUNT$ bɛ paji in kan.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "tickHint": {
+    "message": "Minnu ka kan ka mara, olu taamasiyɛn. U kelen-kelen bɛɛ bɛ kɛ minɛni ye a yɛrɛ ma, Postulo b'a kalan kokura."
+  },
+  "keptMany": {
+    "message": "Minɛni $COUNT$ marala nawigatɛri in kɔnɔ.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentMany": {
+    "message": "Minɛni $COUNT$ cira lajɛli kama.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refusedSome": {
+    "message": "$COUNT$ ma minɛ; minɛniw lisi b'a sababu fɔ.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownListing": {
+    "message": "A minɛna ka kɔrɔ: a bɛ i ka baara kɔlɔsilenw kɔnɔ kabini $WHEN$, $TITLE$ tɔgɔ la.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      },
+      "title": {
+        "content": "$2"
+      }
+    }
+  },
+  "knownCapture": {
+    "message": "A bɛ lajɛli kɔnɔ Postulo kɔnɔ ka ban, kabini $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownSimilar": {
+    "message": "Baara kɔlɔsilen dɔ bɛ yen ni titiri in ye sosiyete in fɛ: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownOpen": {
+    "message": "A dayɛlɛ Postulo kɔnɔ"
+  },
+  "pictureOffer": {
+    "message": "Postulo bɛ se ka paji bɛɛ ja mara i b'a ye cogo min na, i donnen don o, i donnen tɛ o. I b'a fɛ ka ja dɔ ci wa?"
+  },
+  "pictureSent": {
+    "message": "Ja cira."
+  },
+  "pictureNotKept": {
+    "message": "Postulo ma ja mara. Foyi ma kɛ minɛni yɛrɛ la."
+  },
+  "pictureTooBig": {
+    "message": "Paji ka bon kojugu, a tɛ se ka ci ja ye."
+  },
+  "pictureFailed": {
+    "message": "Paji ja ma se ka ta. I ye paji min minɛ, yala o de bɛ yen hali bi wa?"
+  },
+  "languageHint": {
+    "message": "Ni angilɛkan bɔra a la, kan bɛɛ ye buruyɔn ye, kan in fɔbaga si m'u lajɛ kosɛbɛ fɔlɔ. A bɛ daminɛ o yɔrɔnin bɛɛ, “Mara” tɛ."
+  },
+  "savedOtherAddress": {
+    "message": "A marala. Minɛni $COUNT$ tun bɛ adɛrɛsi tɔ kɔnɔ: u ci kokura ka bɔ “Minɛniw nawigatɛri in kɔnɔ” la.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "forgotten": {
+    "message": "A ɲinɛna a kɔ. Adɛrɛsi walima jetɔn tɛ nawigatɛri in kɔnɔ tugun. Minɛniw marala, u si tɛna ci."
+  },
+  "fillTokenLabel": {
+    "message": "Jetɔn forumulɛriw dafali kama (wajibi tɛ)"
+  },
+  "fillTokenHint": {
+    "message": "Jetɔn filanan min bɛ se ka i yɛrɛ kunnafoniw kalan, walasa ka forumulɛri dafa i bɛ paji min lajɛ o kan. N'a tora lankolon, ɛkisitansiyɔn tɛ se ka forumulɛriw dafa. Baara bɛ kɛ n'a ye dɔrɔn ni i ye butɔn digi, a bɛ mara minɛn in dɔrɔn kan."
+  },
+  "fillHint": {
+    "message": "A bɛ i tɔgɔ ni i ka imɛli bila kazi lankolonw kɔnɔ a bɛ minnu dɔn, ka u taamasiyɛn. Foyi tɛ ci: i yɛrɛ b'a kalan k'a ci."
+  },
+  "filled": {
+    "message": "Kazi $COUNT$ dafara, u lamininen don ni bula ye. U kalan, o kɔ forumulɛri ci i yɛrɛ ma.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filledNothing": {
+    "message": "Kazi si ma dɔn yan ka dafa, walima fɛn dɔ tun bɛ kazi bɛɛ kɔnɔ ka ban."
+  },
+  "fillLeft": {
+    "message": "Minnu tora i ye: $FIELDS$",
+    "placeholders": {
+      "fields": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerOnline": {
+    "message": "Postulo bɛ jaabi"
+  },
+  "reviewHeading": {
+    "message": "A ka kan ka lajɛ kosɛbɛ"
+  },
+  "settings": {
+    "message": "Paramɛtiriw"
+  },
+  "setUp": {
+    "message": "A sigi sen kan"
+  },
+  "capture": {
+    "message": "Laseli in minɛ"
+  },
+  "addListing": {
+    "message": "Baara kɔlɔsilen dɔ fara a kan"
+  },
+  "review": {
+    "message": "A lajɛ kosɛbɛ Postulo kɔnɔ"
+  },
+  "reading": {
+    "message": "Paji bɛ ka kalan…"
+  },
+  "sending": {
+    "message": "A bɛ ka ci Postulo ma…"
+  },
+  "readBy": {
+    "message": "A kalanna $SOURCE$ fɛ",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "Laseli min titiri tɛ yen"
+  },
+  "optionsTitle": {
+    "message": "Postulo paramɛtiriw"
+  },
+  "instanceLabel": {
+    "message": "I ka Postulo"
+  },
+  "tokenLabel": {
+    "message": "API jetɔn"
+  },
+  "save": {
+    "message": "Mara"
+  },
+  "test": {
+    "message": "Kɔrɔbɔ"
+  },
+  "answered": {
+    "message": "Postulo ye $STATUS$ jaabi.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "A ci walasa ka lajɛ kosɛbɛ"
+  },
+  "stateKept": {
+    "message": "A ma ci"
+  },
+  "stateWaiting": {
+    "message": "Postulo bɛ ka makɔnɔ"
+  },
+  "stateSent": {
+    "message": "A cira"
+  },
+  "stateRefused": {
+    "message": "A ma minɛ"
+  },
+  "tryNow": {
+    "message": "A lajɛ sisan"
+  },
+  "troubleshooting": {
+    "message": "Kɔrɔbɔli ni gɛlɛyaw ɲɛnabɔli"
+  },
+  "downloadLog": {
+    "message": "Log lajigin"
+  },
+  "clearLog": {
+    "message": "Log jɔsi"
+  },
+  "delete": {
+    "message": "Jɔsi"
+  },
+  "edit": {
+    "message": "Yɛlɛma"
+  },
+  "fieldTitle": {
+    "message": "Jɔyɔrɔ tɔgɔ"
+  },
+  "fieldCompany": {
+    "message": "Sosiyete"
+  },
+  "fieldLocation": {
+    "message": "Yɔrɔ"
+  },
+  "fieldRemote": {
+    "message": "Baarakɛcogo"
+  },
+  "fieldEmployment": {
+    "message": "Kontara suguya"
+  },
+  "fieldSalaryFrom": {
+    "message": "Sara: k'a ta"
+  },
+  "fieldSalaryTo": {
+    "message": "Sara: ka se"
+  },
+  "fieldCurrency": {
+    "message": "Wari suguya"
+  },
+  "fieldPeriod": {
+    "message": "Kuntaala"
+  },
+  "fieldCloses": {
+    "message": "Datuguli don"
+  },
+  "fieldDescription": {
+    "message": "Ɲɛfɔli"
+  },
+  "remoteOnsite": {
+    "message": "Baarakɛyɔrɔ la"
+  },
+  "remoteHybrid": {
+    "message": "Ɲagaminen"
+  },
+  "remoteRemote": {
+    "message": "Yɔrɔjan baara"
+  },
+  "employmentFullTime": {
+    "message": "Waati dafalen"
+  },
+  "employmentPartTime": {
+    "message": "Waati tilalen"
+  },
+  "employmentContract": {
+    "message": "Kontara"
+  },
+  "employmentFreelance": {
+    "message": "Yɛrɛ ye baara"
+  },
+  "employmentInternship": {
+    "message": "Sitazi"
+  },
+  "employmentApprenticeship": {
+    "message": "Baara dege"
+  },
+  "periodYear": {
+    "message": "San o san"
+  },
+  "periodMonth": {
+    "message": "Kalo o kalo"
+  },
+  "periodDay": {
+    "message": "Don o don"
+  },
+  "periodHour": {
+    "message": "Lɛrɛ o lɛrɛ"
+  },
+  "tickAll": {
+    "message": "Bɛɛ"
+  },
+  "tickNone": {
+    "message": "Foyi"
+  },
+  "nothingTicked": {
+    "message": "Foyi ma taamasiyɛn."
+  },
+  "knownTag": {
+    "message": "a minɛna ka ban"
+  },
+  "pictureSend": {
+    "message": "Ja ci"
+  },
+  "pictureSkip": {
+    "message": "Ja si"
+  },
+  "pictureDrawing": {
+    "message": "Paji ja bɛ ka dilan…"
+  },
+  "pictureSending": {
+    "message": "Ja bɛ ka ci…"
+  },
+  "languageLabel": {
+    "message": "Kan"
+  },
+  "languageFollow": {
+    "message": "Ka tugu nawigatɛri kan na"
+  },
+  "reviewPageTitle": {
+    "message": "Laseli minɛnen dɔ lajɛ kosɛbɛ"
+  },
+  "forgetPostulo": {
+    "message": "Ɲinɛ Postulo in kɔ"
+  },
+  "fillForm": {
+    "message": "Forumulɛri in dafa"
+  },
+  "filling": {
+    "message": "Forumulɛri bɛ ka dafa…"
+  }
+}

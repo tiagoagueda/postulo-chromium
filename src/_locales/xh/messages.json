@@ -1,1 +1,583 @@
-{}
+{
+  "extensionDescription": {
+    "message": "Bamba isibhengezo somsebenzi osijongileyo, usigcine kwibhrawuza yakho, uze usithumele kwiPostulo yakho ukuze siphononongwe xa usitsho. Akukho nto iya kwenye indawo."
+  },
+  "actionTitle": {
+    "message": "Bamba esi sibhengezo kwiPostulo"
+  },
+  "postuloUnreachable": {
+    "message": "Akufikeleleki kwiPostulo: oko ukuthumelayo kulinda kule bhrawuza de iphendule."
+  },
+  "footerSlow": {
+    "message": "IPostulo iphendula kade"
+  },
+  "waitingInPostulo": {
+    "message": "Kulindele uphononongo kwiPostulo"
+  },
+  "nothingWaiting": {
+    "message": "Akukho nto ilindele uphononongo."
+  },
+  "lastListed": {
+    "message": "Njengoko iPostulo yagqibela ukuzidwelisa, ngo-$WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "capturesOfPosting": {
+    "message": "Okubanjiweyo kwesi sibhengezo: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "waitingForReview": {
+    "message": "Kulindele uphononongo: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureHint": {
+    "message": "Iphepha lifundwa apha, kwibhrawuza yakho. IPostulo yakho, xa sele isetiwe, ibuzwa kuphela ukuba sele inazo na izibhengezo zeli phepha, ngedilesi, isihloko nenkampani yazo; iphepha liya xa ulithumela."
+  },
+  "allowing": {
+    "message": "Ivumela isandiso ukuba sifikelele kwiPostulo yakho…"
+  },
+  "noPermission": {
+    "message": "Ngaphandle kwemvume yokufikelela kwiPostulo yakho, akukho nto inokuthunyelwa."
+  },
+  "captured": {
+    "message": "Kubanjiwe. Siphonononge phambi kokuba sibe sisithuba."
+  },
+  "instanceHint": {
+    "message": "Idilesi oyivula ngayo. https, ngaphandle kokuba isebenza kule khompyutha."
+  },
+  "tokenHint": {
+    "message": "Yenziwa ku-$PATH$ kwiPostulo, nomda wemvume othi $SCOPE$ kwaye akukho nto ngaphezulu. Igcinwa kwesi sixhobo kuphela, ayingqanyaniswa nanini na nge-akhawunti yebhrawuza.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "scope": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenPath": {
+    "message": "Iisethingi → Iithokheni ze-API"
+  },
+  "shortcutHint": {
+    "message": "Ukucofa iqhosha, okanye $SHORTCUT$, kufunda iphepha olijongileyo, apha kwibhrawuza. Akukho phepha lifundwayo ude ucele, kwaye akukho nto iya naphi na ngaphandle kwePostulo yakho: ibuzwa ukuba sele inaso na isibhengezo, ngedilesi, isihloko nenkampani yaso, ize ithunyelwe iphepha xa usitsho.",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenMissing": {
+    "message": "Ncamathisela ithokheni oyiboniswe yiPostulo."
+  },
+  "saved": {
+    "message": "Kugciniwe. Iqhosha ngoku liza kuthumela amaphepha ku-$HOST$.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedNoPermission": {
+    "message": "Kugciniwe, kodwa ibhrawuza iyalile imvume yokufikelela kuyo; yivumele kwiimvume zesandiso."
+  },
+  "asking": {
+    "message": "Ibuza iPostulo ukuba le thokheni ingubani…"
+  },
+  "addressRefused": {
+    "message": "Imvume yokufikelela kuloo dilesi iyaliwe."
+  },
+  "tokenIs": {
+    "message": "Ithokheni ethi “$NAME$” ka-$OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Ithokheni ethi “$NAME$” ka-$OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "lacksCaptures": {
+    "message": "Ayinawo umda wemvume othi captures, ngoko ke ayinakubamba."
+  },
+  "noCredentialsInAddress": {
+    "message": "Sukufaka igama lomsebenzisi nephaswedi kwidilesi: ayisoze iqhagamshele, kwaye iphaswedi ingaboniswa kwifestile evelayo."
+  },
+  "tokenTooWide": {
+    "message": "Le thokheni inakho nokwenza oku: $SCOPES$. Isandiso sidinga umda wemvume othi captures kuphela: khupha ithokheni enaloo mda wodwa uze ubhangise le.",
+    "placeholders": {
+      "scopes": {
+        "content": "$1"
+      }
+    }
+  },
+  "permissionRefused": {
+    "message": "Idilesi yePostulo ayivunyelwanga, ngoko ke akukho nto ithunyelweyo. Isibhengezo esibanjiweyo sigciniwe kwaye silindile: vumela idilesi uze ucofe “Thumela” kwakhona."
+  },
+  "enterAddress": {
+    "message": "Faka idilesi yePostulo yakho."
+  },
+  "notAnAddress": {
+    "message": "Oko akukhangeleki njengedilesi yewebhu."
+  },
+  "httpsOnly": {
+    "message": "Sebenzisa i-https kuyo nantoni na engekho kwikhompyutha yakho: ithokheni ihamba nesicelo ngasinye."
+  },
+  "tokenRefused": {
+    "message": "IPostulo ayiyamkeli le thokheni. Yihlole ku-$PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Le thokheni ayivunyelwanga ukuba ibambe."
+  },
+  "tooMany": {
+    "message": "Zininzi kakhulu izibhengezo ezibanjwe ngexesha elifutshane. Linda umzuzu uze uzame kwakhona."
+  },
+  "noTab": {
+    "message": "Akukho thebhu yokufundwa."
+  },
+  "notWebPage": {
+    "message": "Ngamaphepha ewebhu kuphela anokubanjwa."
+  },
+  "unreadable": {
+    "message": "Iphepha alikwazanga ukufundwa. Amanye amaphepha avimba izandiso."
+  },
+  "notPostulo": {
+    "message": "Loo dilesi iphendulile, kodwa hayi njengePostulo. Hlola idilesi, nalo naliphi na iphepha lokungena eliphambi kwayo."
+  },
+  "addressTooLong": {
+    "message": "Idilesi yeli phepha inde kunaleyo yamkelwa yiPostulo, nangaphandle kwenxalenye emva ko-“#”, ngoko ke okubanjiweyo akuthunyelwanga. Endaweni yoko, zongezele ngokwakho isibhengezo kwiPostulo."
+  },
+  "reviewHint": {
+    "message": "Oku koko kufundwe kwiphepha. Lungisa nantoni na engachanekanga. IPostulo yakho ibuzwa kuphela ukuba sele inaso na esi sibhengezo, ngedilesi, isihloko nenkampani ezifundiweyo; iphepha nezilungiso zakho ziya xa uzithumela."
+  },
+  "notConnected": {
+    "message": "Akukaqhagamshelwa kwiPostulo: oko ukubambayo kugcinwa kule bhrawuza."
+  },
+  "keep": {
+    "message": "Gcina kule bhrawuza"
+  },
+  "kept": {
+    "message": "Kugcinwe kule bhrawuza. Kuthumele kwiPostulo nanini na xa sele ulungile."
+  },
+  "storageFull": {
+    "message": "Indawo yokugcina yePostulo kule bhrawuza izele. Thumela okanye ucime ezinye izibhengezo ezibanjiweyo, uze uzame kwakhona."
+  },
+  "alreadyKept": {
+    "message": "Sele uligcinile eli phepha kwaye awukalithumeli: le yinguqulelo yakho."
+  },
+  "nothingRead": {
+    "message": "Akukho nto ikwazileyo ukufundwa kweli phepha. Zalisa oko ukwaziyo. IPostulo yakho ibuzwa kuphela ukuba sele inayo na idilesi yeli phepha; oko ukuzalisayo kuya xa ukuthumela."
+  },
+  "waiting": {
+    "message": "Akufikeleleki kwiPostulo okwangoku. Kugcinwe kule bhrawuza kwaye kuza kuthunyelwa kamsinya nje ukuba iPostulo iphendule."
+  },
+  "waitingOffline": {
+    "message": "Iswitshi yokuvavanya ivuliwe, ngoko ke kulinda kule bhrawuza. Kuya kuhamba xa iswitshi ivaliwe."
+  },
+  "waitingAccount": {
+    "message": "Kugcinwe kule bhrawuza kwaye kuza kuthunyelwa xa oko kulungisiwe."
+  },
+  "sendNeedsSetup": {
+    "message": "Kugcinwe kule bhrawuza, kuza kuthunyelwa xa iPostulo yakho isetiwe."
+  },
+  "capturesTitle": {
+    "message": "Izibhengezo ezibanjiweyo kule bhrawuza"
+  },
+  "capturesIntro": {
+    "message": "Izibhengezo ozibambileyo, ezigcinwe apha de zifike kwiPostulo yakho. Oko ukuthumelayo kuhamba kamsinya nje ukuba kufikeleleke kwiPostulo."
+  },
+  "nothingKept": {
+    "message": "Akukho nto igciniweyo kule bhrawuza."
+  },
+  "sendAll": {
+    "message": "Thumela konke okungathunyelwanga"
+  },
+  "clearSent": {
+    "message": "Sula ezo zithunyelweyo"
+  },
+  "holdBack": {
+    "message": "Yigcine apha endaweni yoko"
+  },
+  "deleteConfirm": {
+    "message": "Uyafuna ukucima esi sibhengezo sibanjiweyo? Asifikanga kwiPostulo, ngoko ke sikho apha kuphela."
+  },
+  "offlineLabel": {
+    "message": "Yenza ngathi akufikeleleki kwiPostulo"
+  },
+  "offlineHint": {
+    "message": "Yeyokuvavanya. Ngelixa oku kuvuliwe, akukho nto ithunyelwayo: izibhengezo ezibanjiweyo zilinda kule bhrawuza kanye njengokuba bezinokulinda xa iPostulo ingasebenzi, kwaye zihamba xa kuvaliwe."
+  },
+  "offlineOn": {
+    "message": "Iswitshi yokuvavanya ivuliwe: akukho nto ithunyelwa kwiPostulo."
+  },
+  "offlineOff": {
+    "message": "Iswitshi yokuvavanya ivaliwe: oko kulindileyo kuya kwiPostulo ngoku."
+  },
+  "logCleared": {
+    "message": "Ilogi ayinanto."
+  },
+  "logHint": {
+    "message": "Oko kwenziwe sisandiso, ukuze kufunyaniswe ukuba kutheni into ingasebenzanga. Ayinathokheni kwaye ayinanto ivela kumaphepha."
+  },
+  "postingsFound": {
+    "message": "Eli phepha lidwelisa izibhengezo ezi-$COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "tickHint": {
+    "message": "Phawula ezo zifanele ukugcinwa. Nganye iba sisibhengezo esibanjiweyo esizimeleyo, siphinde sifundwe yiPostulo."
+  },
+  "keptMany": {
+    "message": "Izibhengezo ezibanjiweyo ezi-$COUNT$ zigcinwe kule bhrawuza.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentMany": {
+    "message": "Izibhengezo ezibanjiweyo ezi-$COUNT$ zithunyelwe ukuba ziphononongwe.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refusedSome": {
+    "message": "Ezi-$COUNT$ zaliwe; uluhlu lwezibhengezo ezibanjiweyo luchaza isizathu.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownListing": {
+    "message": "Sabanjwa ngaphambili: sikwizithuba zakho ukususela ngo-$WHEN$ njenge-$TITLE$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      },
+      "title": {
+        "content": "$2"
+      }
+    }
+  },
+  "knownCapture": {
+    "message": "Sele silindele uphononongo kwiPostulo, ukususela ngo-$WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownSimilar": {
+    "message": "Sele sikho isithuba esinesi sihloko kule nkampani: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownOpen": {
+    "message": "Yivule kwiPostulo"
+  },
+  "pictureOffer": {
+    "message": "IPostulo inokugcina umfanekiso wephepha lonke njengoko ulibona, nokuba ungenile okanye awungenanga. Uyafuna ukuwuthumela?"
+  },
+  "pictureSent": {
+    "message": "Umfanekiso uthunyelwe."
+  },
+  "pictureNotKept": {
+    "message": "IPostulo ayiwugcinanga umfanekiso. Isibhengezo esibanjiweyo ngokwaso asichaphazelekanga."
+  },
+  "pictureTooBig": {
+    "message": "Iphepha likhulu kakhulu ukuba lingathunyelwa njengomfanekiso."
+  },
+  "pictureFailed": {
+    "message": "Iphepha alikwazanga ukuzotywa. Ingaba iselilo elo ulibambileyo?"
+  },
+  "languageHint": {
+    "message": "Zonke iilwimi ngaphandle kwesiNgesi ziziidrafti ezingekaphononongwa ngumntu othetha olo lwimi. Kusebenza ngoko nangoko, ngaphandle kokugcina."
+  },
+  "savedOtherAddress": {
+    "message": "Kugciniwe. Izibhengezo ezibanjiweyo ezi-$COUNT$ bezilindele enye idilesi: zithumele kwakhona usuka ku-“Izibhengezo ezibanjiweyo kule bhrawuza”.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "forgotten": {
+    "message": "Kulityelwe. Le bhrawuza ayisenayo idilesi okanye ithokheni. Izibhengezo ezibanjiweyo zigciniwe, kwaye akukho nanye eza kuthunyelwa."
+  },
+  "fillTokenLabel": {
+    "message": "Ithokheni yokuzalisa iifomu (ukuba uyathanda)"
+  },
+  "fillTokenHint": {
+    "message": "Ithokheni yesibini enokufunda iinkcukacha zakho, ukuze kuzaliswe ifomu ekwiphepha olijongileyo. Yishiye ingenanto kwaye isandiso asisayi kukwazi ukuzalisa iifomu. Isetyenziswa kuphela xa ucofa iqhosha, kwaye igcinwa kwesi sixhobo kuphela."
+  },
+  "fillHint": {
+    "message": "Ifaka igama lakho ne-imeyile yakho kwiifildi ezingenanto izaziyo, ize iziphawule. Akukho nto ingeniswayo: uyayifunda uze uyithumele ngokwakho."
+  },
+  "filled": {
+    "message": "Kuzaliswe iifildi ezi-$COUNT$, eziphawulwe ngomda oluhlaza okwesibhakabhaka. Zifunde, uze uyithumele ngokwakho ifomu.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filledNothing": {
+    "message": "Akukho nto apha ibonwe njengefildi yokuzaliswa, okanye zonke iifildi bezisele zinento kuzo."
+  },
+  "fillLeft": {
+    "message": "Oku kushiyelwe wena: $FIELDS$",
+    "placeholders": {
+      "fields": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerOnline": {
+    "message": "IPostulo iyaphendula"
+  },
+  "reviewHeading": {
+    "message": "Kufuna uphononongo"
+  },
+  "settings": {
+    "message": "Iisethingi"
+  },
+  "setUp": {
+    "message": "Yisete"
+  },
+  "capture": {
+    "message": "Bamba esi sibhengezo"
+  },
+  "addListing": {
+    "message": "Yongeza isithuba"
+  },
+  "review": {
+    "message": "Phonononga kwiPostulo"
+  },
+  "reading": {
+    "message": "Ifunda iphepha…"
+  },
+  "sending": {
+    "message": "Ithumela kwiPostulo…"
+  },
+  "readBy": {
+    "message": "Kufundwe yi-$SOURCE$",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "Isibhengezo esingenasihloko"
+  },
+  "optionsTitle": {
+    "message": "Iisethingi zePostulo"
+  },
+  "instanceLabel": {
+    "message": "IPostulo yakho"
+  },
+  "tokenLabel": {
+    "message": "Ithokheni ye-API"
+  },
+  "save": {
+    "message": "Gcina"
+  },
+  "test": {
+    "message": "Vavanya"
+  },
+  "answered": {
+    "message": "IPostulo iphendule nge-$STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "Thumela ukuze kuphononongwe"
+  },
+  "stateKept": {
+    "message": "Akuthunyelwanga"
+  },
+  "stateWaiting": {
+    "message": "Kulindele iPostulo"
+  },
+  "stateSent": {
+    "message": "Kuthunyelwe"
+  },
+  "stateRefused": {
+    "message": "Kwaliwe"
+  },
+  "tryNow": {
+    "message": "Zama ngoku"
+  },
+  "troubleshooting": {
+    "message": "Ukuvavanya nokusombulula iingxaki"
+  },
+  "downloadLog": {
+    "message": "Khuphela ilogi"
+  },
+  "clearLog": {
+    "message": "Sula ilogi"
+  },
+  "delete": {
+    "message": "Cima"
+  },
+  "edit": {
+    "message": "Hlela"
+  },
+  "fieldTitle": {
+    "message": "Igama lesikhundla"
+  },
+  "fieldCompany": {
+    "message": "Inkampani"
+  },
+  "fieldLocation": {
+    "message": "Indawo"
+  },
+  "fieldRemote": {
+    "message": "Indlela yokusebenza"
+  },
+  "fieldEmployment": {
+    "message": "Uhlobo lwengqesho"
+  },
+  "fieldSalaryFrom": {
+    "message": "Umvuzo ukusuka ku-"
+  },
+  "fieldSalaryTo": {
+    "message": "Umvuzo ukuya ku-"
+  },
+  "fieldCurrency": {
+    "message": "Uhlobo lwemali"
+  },
+  "fieldPeriod": {
+    "message": "Ixesha"
+  },
+  "fieldCloses": {
+    "message": "Umhla wokuvala"
+  },
+  "fieldDescription": {
+    "message": "Inkcazelo"
+  },
+  "remoteOnsite": {
+    "message": "Emsebenzini"
+  },
+  "remoteHybrid": {
+    "message": "Okuxubeneyo"
+  },
+  "remoteRemote": {
+    "message": "Kude"
+  },
+  "employmentFullTime": {
+    "message": "Ixesha elipheleleyo"
+  },
+  "employmentPartTime": {
+    "message": "Inxalenye yexesha"
+  },
+  "employmentContract": {
+    "message": "Ikhontrakthi"
+  },
+  "employmentFreelance": {
+    "message": "Ukuzisebenzela"
+  },
+  "employmentInternship": {
+    "message": "Uqeqesho emsebenzini"
+  },
+  "employmentApprenticeship": {
+    "message": "Uqeqeshelo lomsebenzi wezandla"
+  },
+  "periodYear": {
+    "message": "Ngonyaka"
+  },
+  "periodMonth": {
+    "message": "Ngenyanga"
+  },
+  "periodDay": {
+    "message": "Ngosuku"
+  },
+  "periodHour": {
+    "message": "Ngeyure"
+  },
+  "tickAll": {
+    "message": "Zonke"
+  },
+  "tickNone": {
+    "message": "Akukho"
+  },
+  "nothingTicked": {
+    "message": "Akukho nto iphawuliweyo."
+  },
+  "knownTag": {
+    "message": "sibanjwe ngaphambili"
+  },
+  "pictureSend": {
+    "message": "Thumela umfanekiso"
+  },
+  "pictureSkip": {
+    "message": "Ngaphandle komfanekiso"
+  },
+  "pictureDrawing": {
+    "message": "Izoba iphepha…"
+  },
+  "pictureSending": {
+    "message": "Ithumela umfanekiso…"
+  },
+  "languageLabel": {
+    "message": "Ulwimi"
+  },
+  "languageFollow": {
+    "message": "Landela ibhrawuza"
+  },
+  "reviewPageTitle": {
+    "message": "Phonononga isibhengezo esibanjiweyo"
+  },
+  "forgetPostulo": {
+    "message": "Libala le Postulo"
+  },
+  "fillForm": {
+    "message": "Zalisa le fomu"
+  },
+  "filling": {
+    "message": "Izalisa ifomu…"
+  }
+}

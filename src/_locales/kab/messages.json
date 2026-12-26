@@ -1,1 +1,583 @@
-{}
+{
+  "extensionDescription": {
+    "message": "Ṭṭef adellel n uxeddim i tettwaliḍ, ḥrez-it deg yiminig-ik·im, tazneḍ-t i Postulo-inek·inem i usenqed ticki tenniḍ-d. Ulac acemma ara iruḥen anda-nniḍen."
+  },
+  "actionTitle": {
+    "message": "Ṭṭef adellel-agi deg Postulo"
+  },
+  "postuloUnreachable": {
+    "message": "Ulamek anekcum ɣer Postulo: ayen i tettazneḍ yettraǧu deg yiminig-agi alamma yerra-d."
+  },
+  "footerSlow": {
+    "message": "Postulo yettɛeṭṭil i wakken ad d-yerr"
+  },
+  "waitingInPostulo": {
+    "message": "Yettraǧu asenqed deg Postulo"
+  },
+  "nothingWaiting": {
+    "message": "Ulac acemma yettraǧun asenqed."
+  },
+  "lastListed": {
+    "message": "Akken i ten-id-yebder Postulo tikkelt taneggarut, ass n $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "capturesOfPosting": {
+    "message": "Tuṭṭfiwin n udellel-agi: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "waitingForReview": {
+    "message": "Ttraǧun asenqed: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureHint": {
+    "message": "Asebter yettwaɣra dagi, deg yiminig-ik·im. Postulo-inek·inem, ticki yettwaswel, yettwasteqsay kan ma yesɛa yakan idellilen n usebter, s tansa, s uzwel d tkebbanit; asebter ad iruḥ ticki t-tuzneḍ."
+  },
+  "allowing": {
+    "message": "Asireg n usiɣzef i wakken ad yekcem ɣer Postulo-inek·inem…"
+  },
+  "noPermission": {
+    "message": "War tasiregt n unekcum ɣer Postulo-inek·inem, ulac acemma i izemren ad yettwazen."
+  },
+  "captured": {
+    "message": "Tettwaṭṭef. Senqed-itt uqbel ad tuɣal d tagnit."
+  },
+  "instanceHint": {
+    "message": "Tansa seg i t-tettaldayeḍ. https, ala ma iteddu deg yibenk-agi."
+  },
+  "tokenHint": {
+    "message": "Yettwasnulfa deg $PATH$ deg Postulo, s tlisa n tsirag $SCOPE$ kan. Yettwaḥraz deg yibenk-agi kan, werǧin yemtawa s umiḍan n yiminig.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "scope": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenPath": {
+    "message": "Iɣewwaren → Ijuṭa API"
+  },
+  "shortcutHint": {
+    "message": "Ma tsiteḍ ɣef tqeffalt, neɣ ɣef $SHORTCUT$, ad yettwaɣeṛ usebter i tettwaliḍ, dagi deg yiminig. Ulac asebter ara yettwaɣṛen alamma tessutreḍ, yerna ulac acemma ara iruḥen anda-nniḍen ala Postulo-inek·inem: yettwasteqsay ma yesɛa yakan adellel, s tansa-s, s uzwel-is d tkebbanit, sakin yettwazen-as usebter ticki tenniḍ-d.",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenMissing": {
+    "message": "Senṭeḍ ajuṭu i ak·am-d-yesken Postulo."
+  },
+  "saved": {
+    "message": "Yettwasekles. Seg tura, taqeffalt ad tazen isebtar ɣer $HOST$.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedNoPermission": {
+    "message": "Yettwasekles, maca iminig yugi tasiregt n unekcum ɣur-s; sireg-it deg tsirag n usiɣzef."
+  },
+  "asking": {
+    "message": "Asteqsi n Postulo anwa-t ujuṭu-agi…"
+  },
+  "addressRefused": {
+    "message": "Tasiregt n unekcum ɣer tansa-agi tettwagi."
+  },
+  "tokenIs": {
+    "message": "Ajuṭu “$NAME$” i $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Ajuṭu “$NAME$” i $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "lacksCaptures": {
+    "message": "Xuṣṣent-as tlisa n tsirag captures, ihi ur yezmir ara ad yeṭṭef."
+  },
+  "noCredentialsInAddress": {
+    "message": "Ur ttarra ara isem n useqdac d wawal uffir deg tansa: werǧin ad teqqen, yerna awal uffir ad d-yettban deg usfaylu udhim."
+  },
+  "tokenTooWide": {
+    "message": "Ajuṭu-agi yezmer daɣen: $SCOPES$. Asiɣzef yesra kan tilisa n tsirag captures: snulfu-d ajuṭu s tlisa-nni kan, tḥwiḍ wagi.",
+    "placeholders": {
+      "scopes": {
+        "content": "$1"
+      }
+    }
+  },
+  "permissionRefused": {
+    "message": "Tansa n Postulo ur tettwasireg ara, ihi ulac acemma yettwaznen. Tuṭṭfa tettwaḥrez, tettraǧu: sireg tansa, tsiteḍ ɣef Azen tikkelt-nniḍen."
+  },
+  "enterAddress": {
+    "message": "Sekcem tansa n Postulo-inek·inem."
+  },
+  "notAnAddress": {
+    "message": "Aya ur yettban ara d tansa n web."
+  },
+  "httpsOnly": {
+    "message": "Seqdec https i wayen akk ur nelli ara deg yibenk-ik·im: ajuṭu yettwazen d yal tuttra."
+  },
+  "tokenRefused": {
+    "message": "Postulo ur iqebbel ara ajuṭu-agi. Senqed-it deg $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Ajuṭu-agi ur yesɛi ara tasiregt n tuṭṭfa."
+  },
+  "tooMany": {
+    "message": "Aṭas n tuṭṭfiwin deg kra n wakud. Rǧu yiwet n tesdat, tɛerḍeḍ tikkelt-nniḍen."
+  },
+  "noTab": {
+    "message": "Ulac iccer i tɣuri."
+  },
+  "notWebPage": {
+    "message": "Ala isebtar n web i izemren ad ttwaṭṭfen."
+  },
+  "unreadable": {
+    "message": "Ulamek ad yettwaɣeṛ usebter. Kra n yisebtar sweḥlen isiɣzaf."
+  },
+  "notPostulo": {
+    "message": "Tansa-agi terra-d, maca mačči am Postulo. Senqed tansa, akked usebter n unekcum i izemren ad yili sdat-s."
+  },
+  "addressTooLong": {
+    "message": "Tansa n usebter-agi ɣezzifet ɣef wayen i iqebbel Postulo, ula war aḥric yellan deffir n “#”, ihi tuṭṭfa ur tettwazen ara. Rnu adellel deg Postulo s ufus."
+  },
+  "reviewHint": {
+    "message": "D aya i yettwaɣran seg usebter. Seɣti ayen yellan d tuccḍa. Postulo-inek·inem yettwasteqsay kan ma yesɛa yakan adellel-agi, s tansa, s uzwel d tkebbanit i yettwaɣran; asebter d wayen i tesɣetteḍ ad ruḥen ticki t-tuzneḍ."
+  },
+  "notConnected": {
+    "message": "Mazal ur yeqqin ɣer Postulo: ayen i tṭeṭṭfeḍ yettwaḥraz deg yiminig-agi."
+  },
+  "keep": {
+    "message": "Ḥrez deg yiminig-agi"
+  },
+  "kept": {
+    "message": "Yettwaḥrez deg yiminig-agi. Azen-it i Postulo melmi i tebɣiḍ."
+  },
+  "storageFull": {
+    "message": "Asarag n Postulo deg yiminig-agi yeččur. Azen neɣ kkes kra n tuṭṭfiwin, sakin ɛreḍ tikkelt-nniḍen."
+  },
+  "alreadyKept": {
+    "message": "Tḥerzeḍ yakan asebter-agi, ur t-tuzneḍ ara: d wagi i d lqem-ik·im."
+  },
+  "nothingRead": {
+    "message": "Ulac acemma yettwaɣran seg usebter-agi. Ččar ayen i tessneḍ. Postulo-inek·inem yettwasteqsay kan ma yesɛa yakan tansa n usebter; ayen i tettačareḍ ad iruḥ ticki t-tuzneḍ."
+  },
+  "waiting": {
+    "message": "Ulamek anekcum ɣer Postulo tura. Yettwaḥrez deg yiminig-agi, ad yettwazen akken kan ara d-yerr Postulo."
+  },
+  "waitingOffline": {
+    "message": "Taqeffalt n usekyed termed, ihi yettraǧu deg yiminig-agi. Ad iruḥ ticki tensa tqeffalt."
+  },
+  "waitingAccount": {
+    "message": "Yettwaḥrez deg yiminig-agi, ad yettwazen ticki yettwaseɣti waya."
+  },
+  "sendNeedsSetup": {
+    "message": "Yettwaḥrez deg yiminig-agi, ad yettwazen ticki yettwaswel Postulo-inek·inem."
+  },
+  "capturesTitle": {
+    "message": "Tuṭṭfiwin deg yiminig-agi"
+  },
+  "capturesIntro": {
+    "message": "Idellilen i teṭṭfeḍ, ttwaḥerzen dagi alamma wwḍen ɣer Postulo-inek·inem. Ayen i tettazneḍ ad iruḥ akken kan ara yili unekcum ɣer Postulo."
+  },
+  "nothingKept": {
+    "message": "Ulac acemma yettwaḥerzen deg yiminig-agi."
+  },
+  "sendAll": {
+    "message": "Azen ayen akk ur nettwazen ara"
+  },
+  "clearSent": {
+    "message": "Sfeḍ tid yettwaznen"
+  },
+  "holdBack": {
+    "message": "Ḥrez-itt dagi deg umḍiq-is"
+  },
+  "deleteConfirm": {
+    "message": "Ad tekkseḍ tuṭṭfa-agi? Ur tewwiḍ ara ɣer Postulo, ihi tella dagi kan."
+  },
+  "offlineLabel": {
+    "message": "Eg am akken ulamek anekcum ɣer Postulo"
+  },
+  "offlineHint": {
+    "message": "I usekyed. Skud yermed waya, ulac acemma ara yettwaznen: tuṭṭfiwin ttraǧunt deg yiminig-agi am akken Postulo yeḥbes, sakin ad ruḥent ticki yensa."
+  },
+  "offlineOn": {
+    "message": "Taqeffalt n usekyed termed: ulac acemma i yettwaznen i Postulo."
+  },
+  "offlineOff": {
+    "message": "Taqeffalt n usekyed tensa: ayen yettraǧun ad iruḥ ɣer Postulo tura."
+  },
+  "logCleared": {
+    "message": "Aɣmis d ilem."
+  },
+  "logHint": {
+    "message": "Ayen yexdem usiɣzef, i wakken ad teẓreḍ acuɣer kra ur iteddu ara. Ulac deg-s ajuṭu, ulac deg-s acemma seg yisebtar."
+  },
+  "postingsFound": {
+    "message": "Asebter-agi yebder-d $COUNT$ n yidellilen.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "tickHint": {
+    "message": "Creḍ wid yuklalen ad ttwaḥerzen. Yal yiwen ad yuɣal d tuṭṭfa i yiman-is, ad t-yeɣeṛ Postulo tikkelt-nniḍen."
+  },
+  "keptMany": {
+    "message": "$COUNT$ n tuṭṭfiwin ttwaḥerzent deg yiminig-agi.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentMany": {
+    "message": "$COUNT$ n tuṭṭfiwin ttwaznent i usenqed.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refusedSome": {
+    "message": "$COUNT$ ur ttwaqeblent ara; tabdart n tuṭṭfiwin teqqar-d acuɣer.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownListing": {
+    "message": "Yettwaṭṭef yakan: yella deg tegnatin-ik·im seg $WHEN$ s yisem $TITLE$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      },
+      "title": {
+        "content": "$2"
+      }
+    }
+  },
+  "knownCapture": {
+    "message": "Yettraǧu yakan asenqed deg Postulo, seg $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownSimilar": {
+    "message": "Tella yakan tegnit s uzwel-agi deg tkebbanit-agi: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownOpen": {
+    "message": "Ldi-t deg Postulo"
+  },
+  "pictureOffer": {
+    "message": "Postulo yezmer ad yeḥrez tugna n usebter ummid akken i t-tettwaliḍ, ama tkecmeḍ ama ala. Ad tazneḍ yiwet?"
+  },
+  "pictureSent": {
+    "message": "Tugna tettwazen."
+  },
+  "pictureNotKept": {
+    "message": "Postulo ur yeḥriz ara tugna. Tuṭṭfa s timmad-is ur tbeddel ara."
+  },
+  "pictureTooBig": {
+    "message": "Asebter meqqer aṭas i wakken ad yettwazen d tugna."
+  },
+  "pictureFailed": {
+    "message": "Ulamek ad d-tettwaheggi tugna n usebter. Mazal-it d win i teṭṭfeḍ?"
+  },
+  "languageHint": {
+    "message": "Yal tutlayt ala Taglizit d arewway i mazal ur yettwasenqed sɣur win i tt-yettmeslayen. Yettwasnas imir-nni, war Sekles."
+  },
+  "savedOtherAddress": {
+    "message": "Yettwasekles. $COUNT$ n tuṭṭfiwin ttraǧunt tansa-nniḍen: azen-itent tikkelt-nniḍen seg Tuṭṭfiwin deg yiminig-agi.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "forgotten": {
+    "message": "Yettwattu. Iminig-agi ur yesɛi ara tura tansa neɣ ajuṭu. Tuṭṭfiwin ttwaḥerzent, ulac tin ara yettwaznen."
+  },
+  "fillTokenLabel": {
+    "message": "Ajuṭu i tuččra n tferkiyin (d afrayan)"
+  },
+  "fillTokenHint": {
+    "message": "Ajuṭu wis sin i izemren ad yeɣeṛ talqayin-ik·im, i wakken ad d-yeččar tiferkit n usebter i tettwaliḍ. Ma teǧǧiḍ-t d ilem, asiɣzef ur yezmir ara ad yeččar tiferkiyin. Yettwaseqdac kan ticki tsiteḍ ɣef tqeffalt, yettwaḥraz deg yibenk-agi kan."
+  },
+  "fillHint": {
+    "message": "Yettara isem-ik·im d yimayl-ik·im deg wurtan ilmawen i yeɛqel, yerna yettara-asen ticreḍt. Ulac acemma ara yettwaznen: d kečč neɣ d kemm ara t-iɣṛen, ara t-yaznen."
+  },
+  "filled": {
+    "message": "Ččuren $COUNT$ n wurtan, s yiri anili. Ɣeṛ-iten, sakin azen tiferkit s yiman-ik·im.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filledNothing": {
+    "message": "Ulac dagi urti i yettwaɛeqlen i tuččra, neɣ yal urti yesɛa yakan kra deg-s."
+  },
+  "fillLeft": {
+    "message": "Yeqqim-ak·am-d: $FIELDS$",
+    "placeholders": {
+      "fields": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerOnline": {
+    "message": "Postulo yettarra-d"
+  },
+  "reviewHeading": {
+    "message": "Yesra asenqed"
+  },
+  "settings": {
+    "message": "Iɣewwaren"
+  },
+  "setUp": {
+    "message": "Swel-it"
+  },
+  "capture": {
+    "message": "Ṭṭef adellel-agi"
+  },
+  "addListing": {
+    "message": "Rnu tagnit"
+  },
+  "review": {
+    "message": "Senqed deg Postulo"
+  },
+  "reading": {
+    "message": "Taɣuri n usebter…"
+  },
+  "sending": {
+    "message": "Tuzzna ɣer Postulo…"
+  },
+  "readBy": {
+    "message": "Yettwaɣra sɣur $SOURCE$",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "Adellel war azwel"
+  },
+  "optionsTitle": {
+    "message": "Iɣewwaren n Postulo"
+  },
+  "instanceLabel": {
+    "message": "Postulo-inek·inem"
+  },
+  "tokenLabel": {
+    "message": "Ajuṭu API"
+  },
+  "save": {
+    "message": "Sekles"
+  },
+  "test": {
+    "message": "Sekyed"
+  },
+  "answered": {
+    "message": "Postulo yerra-d s $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "Azen i usenqed"
+  },
+  "stateKept": {
+    "message": "Ur tettwazen ara"
+  },
+  "stateWaiting": {
+    "message": "Tettraǧu Postulo"
+  },
+  "stateSent": {
+    "message": "Tettwazen"
+  },
+  "stateRefused": {
+    "message": "Ur tettwaqbel ara"
+  },
+  "tryNow": {
+    "message": "Ɛreḍ tura"
+  },
+  "troubleshooting": {
+    "message": "Asekyed d useɣti n wuguren"
+  },
+  "downloadLog": {
+    "message": "Sader-d aɣmis"
+  },
+  "clearLog": {
+    "message": "Sfeḍ aɣmis"
+  },
+  "delete": {
+    "message": "Kkes"
+  },
+  "edit": {
+    "message": "Ẓreg"
+  },
+  "fieldTitle": {
+    "message": "Isem n umḍiq"
+  },
+  "fieldCompany": {
+    "message": "Takebbanit"
+  },
+  "fieldLocation": {
+    "message": "Adig"
+  },
+  "fieldRemote": {
+    "message": "Tarrayt n uxeddim"
+  },
+  "fieldEmployment": {
+    "message": "Anaw n lkuntṛa"
+  },
+  "fieldSalaryFrom": {
+    "message": "Lexlaṣ seg"
+  },
+  "fieldSalaryTo": {
+    "message": "Lexlaṣ ɣer"
+  },
+  "fieldCurrency": {
+    "message": "Tadrimt"
+  },
+  "fieldPeriod": {
+    "message": "Tallit"
+  },
+  "fieldCloses": {
+    "message": "Azemz n umdal"
+  },
+  "fieldDescription": {
+    "message": "Aglam"
+  },
+  "remoteOnsite": {
+    "message": "Deg umḍiq"
+  },
+  "remoteHybrid": {
+    "message": "Yexleḍ"
+  },
+  "remoteRemote": {
+    "message": "Seg lebɛid"
+  },
+  "employmentFullTime": {
+    "message": "Akud aččuran"
+  },
+  "employmentPartTime": {
+    "message": "Aḥric n wakud"
+  },
+  "employmentContract": {
+    "message": "Lkuntṛa"
+  },
+  "employmentFreelance": {
+    "message": "Freelance"
+  },
+  "employmentInternship": {
+    "message": "Astaj"
+  },
+  "employmentApprenticeship": {
+    "message": "Almad n uxeddim"
+  },
+  "periodYear": {
+    "message": "I useggas"
+  },
+  "periodMonth": {
+    "message": "I wayyur"
+  },
+  "periodDay": {
+    "message": "I wass"
+  },
+  "periodHour": {
+    "message": "I usrag"
+  },
+  "tickAll": {
+    "message": "Akk"
+  },
+  "tickNone": {
+    "message": "Ulac"
+  },
+  "nothingTicked": {
+    "message": "Ur tcerḍeḍ acemma."
+  },
+  "knownTag": {
+    "message": "yettwaṭṭef yakan"
+  },
+  "pictureSend": {
+    "message": "Azen tugna"
+  },
+  "pictureSkip": {
+    "message": "War tugna"
+  },
+  "pictureDrawing": {
+    "message": "Asuneɣ n usebter…"
+  },
+  "pictureSending": {
+    "message": "Tuzzna n tugna…"
+  },
+  "languageLabel": {
+    "message": "Tutlayt"
+  },
+  "languageFollow": {
+    "message": "Ḍfer iminig"
+  },
+  "reviewPageTitle": {
+    "message": "Senqed tuṭṭfa"
+  },
+  "forgetPostulo": {
+    "message": "Ttu Postulo-agi"
+  },
+  "fillForm": {
+    "message": "Ččar tiferkit-agi"
+  },
+  "filling": {
+    "message": "Taččart n tferkit…"
+  }
+}

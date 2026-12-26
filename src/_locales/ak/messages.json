@@ -1,1 +1,583 @@
-{}
+{
+  "extensionDescription": {
+    "message": "Fa adwuma dawurobɔ a worehwɛ no, kora wɔ wo browser mu, na sɛ wopene so a, mane kɔ wo ara wo Postulo so na woahwɛ mu. Hwee nkɔ baabi foforɔ biara."
+  },
+  "actionTitle": {
+    "message": "Fa dawurobɔ yi hyɛ Postulo mu"
+  },
+  "postuloUnreachable": {
+    "message": "Wɔntumi nnuru Postulo ho: deɛ womane no twɛn wɔ browser yi mu kɔsi sɛ ɛbɛbua."
+  },
+  "footerSlow": {
+    "message": "Postulo mmuaeɛ kyɛre"
+  },
+  "waitingInPostulo": {
+    "message": "Ɛretwɛn nhwɛmu wɔ Postulo mu"
+  },
+  "nothingWaiting": {
+    "message": "Hwee nni hɔ a ɛretwɛn nhwɛmu."
+  },
+  "lastListed": {
+    "message": "Sɛdeɛ na Postulo list no teɛ berɛ a ɛtwa toɔ, wɔ $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "capturesOfPosting": {
+    "message": "Dawurobɔ yi a wɔafa: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "waitingForReview": {
+    "message": "Ɛretwɛn nhwɛmu: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureHint": {
+    "message": "Wɔkenkan krataafa no wɔ ha, wɔ wo browser mu. Sɛ wohyehyɛ wo Postulo wie a, deɛ wɔbisa no ara ne sɛ ɛwɔ krataafa no dawurobɔ dada anaa, de wɔn address, asɛmti ne adwumakuo; krataafa no kɔ berɛ a womane."
+  },
+  "allowing": {
+    "message": "Ɛrema extension no kwan sɛ ɛnkɔ wo Postulo so…"
+  },
+  "noPermission": {
+    "message": "Sɛ woamma kwan sɛ wɔnkɔ wo Postulo so a, wɔntumi mmane hwee."
+  },
+  "captured": {
+    "message": "Wɔafa. Hwɛ mu ansa na abɛyɛ adwuma hokwan."
+  },
+  "instanceHint": {
+    "message": "Address a wode bue no. https, gye sɛ ɛreyɛ adwuma wɔ kɔmputa yi so."
+  },
+  "tokenHint": {
+    "message": "Wɔyɛ no wɔ $PATH$ wɔ Postulo mu, a ɛwɔ $SCOPE$ tumi nko ara. Wɔkora wɔ afidie yi nko ara so, na wɔmfa browser account nyɛ ho sync da.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "scope": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenPath": {
+    "message": "Nhyehyɛeɛ → API token ahodoɔ"
+  },
+  "shortcutHint": {
+    "message": "Sɛ womia button no anaa $SHORTCUT$ a, ɛkenkan krataafa a worehwɛ no, wɔ ha wɔ browser no mu. Wɔnkenkan krataafa biara kɔsi sɛ wobɛbisa, na hwee nkɔ baabiara gye wo ara wo Postulo so: wɔde dawurobɔ no address, asɛmti ne adwumakuo bisa no sɛ ɛwɔ bi dada anaa, na wɔde krataafa no mane no berɛ a wopene so.",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenMissing": {
+    "message": "Fa token a Postulo kyerɛɛ wo no tare hɔ."
+  },
+  "saved": {
+    "message": "Wɔakora. Seesei button no bɛmane nkrataafa akɔ $HOST$.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedNoPermission": {
+    "message": "Wɔakora, nanso browser no amma kwan sɛ wɔnkɔ hɔ; ma kwan wɔ extension no tumi ahodoɔ mu."
+  },
+  "asking": {
+    "message": "Ɛrebisa Postulo nea ɔwɔ token yi…"
+  },
+  "addressRefused": {
+    "message": "Wɔamma kwan sɛ wɔnkɔ saa address no so."
+  },
+  "tokenIs": {
+    "message": "Token “$NAME$” ma $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Token “$NAME$” ma $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "lacksCaptures": {
+    "message": "Ɛnni captures tumi no, enti ɛntumi mfa dawurobɔ."
+  },
+  "noCredentialsInAddress": {
+    "message": "Mfa username ne password nhyɛ address no mu: ɛrentumi ntoatoa mu da, na password no bɛda adi wɔ popup no mu."
+  },
+  "tokenTooWide": {
+    "message": "Token yi bɛtumi ayɛ yeinom nso: $SCOPES$. Captures tumi no nko ara na extension no hia: yɛ token a ɛwɔ saa tumi no nko ara, na gye yei tumi no.",
+    "placeholders": {
+      "scopes": {
+        "content": "$1"
+      }
+    }
+  },
+  "permissionRefused": {
+    "message": "Wɔamma Postulo address no kwan, enti wɔammane hwee. Wɔakora dawurobɔ a wɔafa no na ɛretwɛn: ma address no kwan na san mia Mane."
+  },
+  "enterAddress": {
+    "message": "Twerɛ wo Postulo address."
+  },
+  "notAnAddress": {
+    "message": "Saa asɛm no nte sɛ intanɛt address."
+  },
+  "httpsOnly": {
+    "message": "Fa https di dwuma ma biribiara a ɛnni wo ara wo kɔmputa so: token no ka server abisadeɛ biara ho kɔ."
+  },
+  "tokenRefused": {
+    "message": "Postulo nnye token yi ntom. Hwehwɛ mu wɔ $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Token yi nni kwan sɛ ɛfa dawurobɔ."
+  },
+  "tooMany": {
+    "message": "Woafa dawurobɔ pii dodo wɔ berɛ tiawa mu. Twɛn simma baako na san sɔ hwɛ."
+  },
+  "noTab": {
+    "message": "Tab biara nni hɔ a wɔbɛkenkan."
+  },
+  "notWebPage": {
+    "message": "Wɛb krataafa nko ara na wɔbɛtumi afa."
+  },
+  "unreadable": {
+    "message": "Wɔantumi ankenkan krataafa no. Nkrataafa bi si extension ahodoɔ kwan."
+  },
+  "notPostulo": {
+    "message": "Saa address no buaeɛ, nanso ɛnyɛ Postulo na ɛbuaeɛ. Hwehwɛ address no mu, ne krataafa biara a ɛdi anim a wɔde hyɛn mu."
+  },
+  "addressTooLong": {
+    "message": "Krataafa yi address ware sene deɛ Postulo gye, mpo sɛ wɔyi deɛ ɛdi “#” no akyire firi mu a, enti wɔammane dawurobɔ a wɔafa no. Mmom, wo ara fa dawurobɔ no ka ho wɔ Postulo mu."
+  },
+  "reviewHint": {
+    "message": "Deɛ wɔkenkan firii krataafa no mu nie. Siesie biribiara a ɛnyɛ nokorɛ. Deɛ wɔbisa wo Postulo ara ne sɛ ɛwɔ dawurobɔ yi dada anaa, de address, asɛmti ne adwumakuo a wɔkenkanee no; krataafa no ne deɛ woasiesie no kɔ berɛ a womane."
+  },
+  "notConnected": {
+    "message": "Wɔntoatoaa Postulo biara mu seesei: deɛ wofa no, wɔkora wɔ browser yi mu."
+  },
+  "keep": {
+    "message": "Kora wɔ browser yi mu"
+  },
+  "kept": {
+    "message": "Wɔakora wɔ browser yi mu. Berɛ biara a woasiesie wo ho no, mane kɔ Postulo."
+  },
+  "storageFull": {
+    "message": "Browser yi akoraeɛ a ɛwɔ hɔ ma Postulo ayɛ ma. Mane dawurobɔ a wɔafa no bi anaa popa bi, na san sɔ hwɛ."
+  },
+  "alreadyKept": {
+    "message": "Woakora krataafa yi dada na wommaneɛ: wo version no nie."
+  },
+  "nothingRead": {
+    "message": "Wɔantumi ankenkan hwee amfiri krataafa yi mu. Hyehyɛ deɛ wonim mu. Deɛ wɔbisa wo Postulo ara ne sɛ ɛwɔ krataafa no address dada anaa; deɛ wohyehyɛ mu no kɔ berɛ a womane."
+  },
+  "waiting": {
+    "message": "Wɔntumi nnuru Postulo ho seesei. Wɔakora wɔ browser yi mu, na sɛ Postulo bua pɛ a, wɔbɛmane."
+  },
+  "waitingOffline": {
+    "message": "Wɔasɔ sɔhwɛ switch no, enti ɛretwɛn wɔ browser yi mu. Sɛ wodum switch no a, ɛbɛkɔ."
+  },
+  "waitingAccount": {
+    "message": "Wɔakora wɔ browser yi mu, na sɛ wɔsiesie ɛno wie a, wɔbɛmane."
+  },
+  "sendNeedsSetup": {
+    "message": "Wɔakora wɔ browser yi mu, na sɛ wohyehyɛ wo Postulo wie a, wɔbɛmane."
+  },
+  "capturesTitle": {
+    "message": "Dawurobɔ a wɔafa wɔ browser yi mu"
+  },
+  "capturesIntro": {
+    "message": "Dawurobɔ a woafa, a wɔakora wɔ ha kɔsi sɛ ɛbɛduru wo Postulo nkyɛn. Deɛ womane no kɔ berɛ a wɔtumi duru Postulo ho pɛ."
+  },
+  "nothingKept": {
+    "message": "Wɔnkoraa hwee wɔ browser yi mu."
+  },
+  "sendAll": {
+    "message": "Mane biribiara a wɔmmaneɛ"
+  },
+  "clearSent": {
+    "message": "Yi deɛ wɔamane no firi hɔ"
+  },
+  "holdBack": {
+    "message": "Mmom kora wɔ ha"
+  },
+  "deleteConfirm": {
+    "message": "So wopɛ sɛ wopopa dawurobɔ a wɔafa yi? Ɛnnuruu Postulo nkyɛn, enti ɛwɔ ha nko ara."
+  },
+  "offlineLabel": {
+    "message": "Yɛ sɛdeɛ wɔntumi nnuru Postulo ho"
+  },
+  "offlineHint": {
+    "message": "Ɛyɛ sɔhwɛ. Sɛ wɔasɔ yei a, wɔmmane hwee: dawurobɔ a wɔafa twɛn wɔ browser yi mu sɛdeɛ anka ɛbɛyɛ sɛ Postulo nyɛ adwuma a, na sɛ wodum a, ɛkɔ."
+  },
+  "offlineOn": {
+    "message": "Wɔasɔ sɔhwɛ switch no: wɔmmane hwee nkɔ Postulo."
+  },
+  "offlineOff": {
+    "message": "Wɔadum sɔhwɛ switch no: deɛ ɛretwɛn no rekɔ Postulo seesei."
+  },
+  "logCleared": {
+    "message": "Hwee nni log no mu."
+  },
+  "logHint": {
+    "message": "Deɛ extension no yɛeɛ, na woahunu deɛ enti a biribi ankɔ yie. Token biara nni mu, na hwee a ɛfiri nkrataafa no mu nni mu."
+  },
+  "postingsFound": {
+    "message": "Dawurobɔ $COUNT$ na ɛwɔ krataafa yi so.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "tickHint": {
+    "message": "Hyɛ deɛ ɛfata sɛ wokora no nsodeɛ. Emu biara bɛyɛ dawurobɔ a wɔafa a ɛgyina hɔ ma ne ho, a Postulo bɛsan akenkan."
+  },
+  "keptMany": {
+    "message": "Wɔakora dawurobɔ a wɔafa $COUNT$ wɔ browser yi mu.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentMany": {
+    "message": "Wɔamane dawurobɔ a wɔafa $COUNT$ ama nhwɛmu.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refusedSome": {
+    "message": "Wɔapo $COUNT$; dawurobɔ a wɔafa no list no kyerɛ siantire.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownListing": {
+    "message": "Woafa yei dada: ɛwɔ w'adwuma nhokwan mu firi $WHEN$ sɛ $TITLE$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      },
+      "title": {
+        "content": "$2"
+      }
+    }
+  },
+  "knownCapture": {
+    "message": "Ɛretwɛn nhwɛmu wɔ Postulo mu dada, firi $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownSimilar": {
+    "message": "Adwuma hokwan a ɛwɔ asɛmti yi wɔ adwumakuo yi mu wɔ hɔ dada: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownOpen": {
+    "message": "Bue wɔ Postulo mu"
+  },
+  "pictureOffer": {
+    "message": "Postulo bɛtumi akora krataafa no nyinaa mfonin sɛdeɛ wohunu no, sɛ woahyɛn mu anaa wonhyɛnee mu. So wopɛ sɛ womane bi?"
+  },
+  "pictureSent": {
+    "message": "Wɔamane mfonin no."
+  },
+  "pictureNotKept": {
+    "message": "Postulo ankora mfonin no. Dawurobɔ a wɔafa no deɛ, hwee nyɛɛ no."
+  },
+  "pictureTooBig": {
+    "message": "Krataafa no so dodo sɛ wɔbɛmane no sɛ mfonin."
+  },
+  "pictureFailed": {
+    "message": "Wɔantumi anyɛ krataafa no mfonin. So ɛda so yɛ deɛ wofaeɛ no?"
+  },
+  "languageHint": {
+    "message": "Kasa biara a ɛnyɛ Borɔfo no yɛ draft a obiara a ɔka saa kasa no nhwɛɛ mu seesei. Ɛyɛ adwuma ntɛm ara, a ɛnhia sɛ wokora."
+  },
+  "savedOtherAddress": {
+    "message": "Wɔakora. Na dawurobɔ a wɔafa $COUNT$ retwɛn address baako no: san mane firi “Dawurobɔ a wɔafa wɔ browser yi mu”.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "forgotten": {
+    "message": "Wɔapopa. Browser yi nkura address anaa token biara bio. Wɔakora dawurobɔ a wɔafa no, na wɔremmane emu biara."
+  },
+  "fillTokenLabel": {
+    "message": "Token a wɔde hyehyɛ form mu (ɛnyɛ ɔhyɛ)"
+  },
+  "fillTokenHint": {
+    "message": "Token a ɛtɔ so mmienu a ɛbɛtumi akenkan wo ho nsɛm, de ahyehyɛ form a ɛwɔ krataafa a worehwɛ no so mu. Mfa hwee nhyɛ mu a, extension no ntumi nhyehyɛ form mu. Wɔde di dwuma berɛ a womia button no nko ara, na wɔkora wɔ afidie yi nko ara so."
+  },
+  "fillHint": {
+    "message": "Ɛde wo din ne wo email hyɛ nnaka a hwee nni mu a ɛhunu no mu, na ɛhyɛ no nsodeɛ. Wɔmmane hwee: wo ara na wokenkan na womane."
+  },
+  "filled": {
+    "message": "Wɔahyehyɛ nnaka $COUNT$ mu, na wɔde bruu ahyɛ ho nsodeɛ. Kenkan mu, na afei wo ara mane form no.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filledNothing": {
+    "message": "Wɔanhunu adaka biara wɔ ha a wɔbɛhyehyɛ mu, anaa na biribi wɔ adaka biara mu dada."
+  },
+  "fillLeft": {
+    "message": "Wɔagya ama wo: $FIELDS$",
+    "placeholders": {
+      "fields": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerOnline": {
+    "message": "Postulo bua"
+  },
+  "reviewHeading": {
+    "message": "Ɛhia sɛ wohwɛ mu"
+  },
+  "settings": {
+    "message": "Nhyehyɛeɛ"
+  },
+  "setUp": {
+    "message": "Hyehyɛ"
+  },
+  "capture": {
+    "message": "Fa dawurobɔ yi"
+  },
+  "addListing": {
+    "message": "Fa adwuma hokwan ka ho"
+  },
+  "review": {
+    "message": "Hwɛ mu wɔ Postulo mu"
+  },
+  "reading": {
+    "message": "Ɛrekenkan krataafa no…"
+  },
+  "sending": {
+    "message": "Ɛremane Postulo…"
+  },
+  "readBy": {
+    "message": "$SOURCE$ na ɛkenkaneɛ",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "Dawurobɔ a ɛnni asɛmti"
+  },
+  "optionsTitle": {
+    "message": "Postulo nhyehyɛeɛ"
+  },
+  "instanceLabel": {
+    "message": "Wo Postulo"
+  },
+  "tokenLabel": {
+    "message": "API token"
+  },
+  "save": {
+    "message": "Kora"
+  },
+  "test": {
+    "message": "Sɔ hwɛ"
+  },
+  "answered": {
+    "message": "Postulo buaa $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "Mane ma wɔnhwɛ mu"
+  },
+  "stateKept": {
+    "message": "Wɔmmaneɛ"
+  },
+  "stateWaiting": {
+    "message": "Ɛretwɛn Postulo"
+  },
+  "stateSent": {
+    "message": "Wɔamane"
+  },
+  "stateRefused": {
+    "message": "Wɔapo"
+  },
+  "tryNow": {
+    "message": "Sɔ hwɛ seesei"
+  },
+  "troubleshooting": {
+    "message": "Sɔhwɛ ne ɔhaw siesie"
+  },
+  "downloadLog": {
+    "message": "Twe log no"
+  },
+  "clearLog": {
+    "message": "Yi log no mu nsɛm nyinaa firi mu"
+  },
+  "delete": {
+    "message": "Popa"
+  },
+  "edit": {
+    "message": "Siesie"
+  },
+  "fieldTitle": {
+    "message": "Adwuma din"
+  },
+  "fieldCompany": {
+    "message": "Adwumakuo"
+  },
+  "fieldLocation": {
+    "message": "Beaeɛ"
+  },
+  "fieldRemote": {
+    "message": "Adwumayɛ kwan"
+  },
+  "fieldEmployment": {
+    "message": "Adwuma su"
+  },
+  "fieldSalaryFrom": {
+    "message": "Akatua firi"
+  },
+  "fieldSalaryTo": {
+    "message": "Akatua kɔsi"
+  },
+  "fieldCurrency": {
+    "message": "Currency"
+  },
+  "fieldPeriod": {
+    "message": "Berɛ"
+  },
+  "fieldCloses": {
+    "message": "Da a wɔto mu"
+  },
+  "fieldDescription": {
+    "message": "Nkyerɛkyerɛmu"
+  },
+  "remoteOnsite": {
+    "message": "Adwumayɛbea"
+  },
+  "remoteHybrid": {
+    "message": "Afrafra"
+  },
+  "remoteRemote": {
+    "message": "Akyirikyiri"
+  },
+  "employmentFullTime": {
+    "message": "Berɛ nyinaa adwuma"
+  },
+  "employmentPartTime": {
+    "message": "Berɛ fa adwuma"
+  },
+  "employmentContract": {
+    "message": "Contract"
+  },
+  "employmentFreelance": {
+    "message": "Freelance"
+  },
+  "employmentInternship": {
+    "message": "Internship"
+  },
+  "employmentApprenticeship": {
+    "message": "Adwumasua"
+  },
+  "periodYear": {
+    "message": "Afe biara"
+  },
+  "periodMonth": {
+    "message": "Bosome biara"
+  },
+  "periodDay": {
+    "message": "Da biara"
+  },
+  "periodHour": {
+    "message": "Dɔnhwere biara"
+  },
+  "tickAll": {
+    "message": "Ne nyinaa"
+  },
+  "tickNone": {
+    "message": "Hwee"
+  },
+  "nothingTicked": {
+    "message": "Hwee nni hɔ a wɔahyɛ no nsodeɛ."
+  },
+  "knownTag": {
+    "message": "wɔafa pɛn"
+  },
+  "pictureSend": {
+    "message": "Mane mfonin no"
+  },
+  "pictureSkip": {
+    "message": "Mmane mfonin"
+  },
+  "pictureDrawing": {
+    "message": "Ɛreyɛ krataafa no mfonin…"
+  },
+  "pictureSending": {
+    "message": "Ɛremane mfonin no…"
+  },
+  "languageLabel": {
+    "message": "Kasa"
+  },
+  "languageFollow": {
+    "message": "Di browser no akyire"
+  },
+  "reviewPageTitle": {
+    "message": "Hwɛ dawurobɔ a wɔafa mu"
+  },
+  "forgetPostulo": {
+    "message": "Popa Postulo yi"
+  },
+  "fillForm": {
+    "message": "Hyehyɛ form yi mu"
+  },
+  "filling": {
+    "message": "Ɛrehyehyɛ form no mu…"
+  }
+}

@@ -1,1 +1,583 @@
-{}
+{
+  "extensionDescription": {
+    "message": "Kamata annonce ya mosala oyo ozali kotala, bomba yango na navigateur na yo, mpe tinda yango na Postulo na yo moko mpɔ na botaleli ntango olingi. Eloko mosusu ekɛndaka epai mosusu te."
+  },
+  "actionTitle": {
+    "message": "Kamata annonce oyo na Postulo"
+  },
+  "postuloUnreachable": {
+    "message": "Postulo eyanoli te: oyo otindi ezali kozela na navigateur oyo kino ekoyanola."
+  },
+  "footerSlow": {
+    "message": "Postulo ezali koyanola malɛmbɛ"
+  },
+  "waitingInPostulo": {
+    "message": "Ezali kozela botaleli na Postulo"
+  },
+  "nothingWaiting": {
+    "message": "Eloko moko te ezali kozela botaleli."
+  },
+  "lastListed": {
+    "message": "Ndenge Postulo elakisaki yango mbala ya nsuka, na $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "capturesOfPosting": {
+    "message": "Mbala oyo annonce oyo ekamatami: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "waitingForReview": {
+    "message": "Ezali kozela botaleli: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureHint": {
+    "message": "Lokasa etangamaka awa, na navigateur na yo. Soki Postulo na yo esili kobongisama, etunamaka kaka soki esili kozala na ba-annonce ya lokasa, na adrɛsi, titre mpe kompani na yango; lokasa ekɛndaka ntango otindi yango."
+  },
+  "allowing": {
+    "message": "Ezali kopɛsa extension ndingisa ya kokutana na Postulo na yo…"
+  },
+  "noPermission": {
+    "message": "Soki ndingisa ya kokutana na Postulo na yo ezali te, eloko moko te ekoki kotindama."
+  },
+  "captured": {
+    "message": "Ekamatami. Talela yango malamu liboso ekoma libaku ya mosala."
+  },
+  "instanceHint": {
+    "message": "Adrɛsi oyo ofungolaka yango na yango. https, longola kaka soki ezali kosala na ordinateur oyo."
+  },
+  "tokenHint": {
+    "message": "Esalemaka na $PATH$ na Postulo, na ndelo ya ndingisa $SCOPE$ mpe eloko mosusu te. Ebombamaka kaka na appareil oyo, eyokanisamaka ata mokɔlɔ moko te na nzela ya compte ya navigateur.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "scope": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenPath": {
+    "message": "Ba-paramètre → Ba-token ya API"
+  },
+  "shortcutHint": {
+    "message": "Kofina bouton, to $SHORTCUT$, etangaka lokasa oyo ozali kotala, awa na navigateur. Lokasa moko te etangamaka liboso osɛnga, mpe eloko moko te ekɛndaka epai mosusu longola kaka Postulo na yo moko: etunamaka soki esili kozala na annonce yango, na adrɛsi, titre mpe kompani na yango, mpe lokasa etindamelaka yango ntango olobi.",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenMissing": {
+    "message": "Tya token oyo Postulo elakisaki yo."
+  },
+  "saved": {
+    "message": "Ebombami. Bouton ekotinda sikoyo nkasa na $HOST$.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedNoPermission": {
+    "message": "Ebombami, kasi navigateur eboyaki kopɛsa ndingisa ya kokutana na yango; pɛsa yango na ba-permission ya extension."
+  },
+  "asking": {
+    "message": "Ezali kotuna Postulo token oyo ezali ya nani…"
+  },
+  "addressRefused": {
+    "message": "Ndingisa ya kokutana na adrɛsi wana eboyami."
+  },
+  "tokenIs": {
+    "message": "Token “$NAME$” ya $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Token “$NAME$” ya $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "lacksCaptures": {
+    "message": "Ezangi ndelo ya ndingisa captures, yango wana ekoki kokamata te."
+  },
+  "noCredentialsInAddress": {
+    "message": "Tya nkombo ya mosaleli mpe mot de passe na adrɛsi te: ekokangisama ata mokɔlɔ moko te, mpe mot de passe ekomonana na popup."
+  },
+  "tokenTooWide": {
+    "message": "Token oyo ekoki mpe: $SCOPES$. Extension ezali na mposa ya ndelo ya ndingisa captures kaka: sala token oyo ezali kaka na ndelo wana mpe longola ndingisa ya oyo.",
+    "placeholders": {
+      "scopes": {
+        "content": "$1"
+      }
+    }
+  },
+  "permissionRefused": {
+    "message": "Adrɛsi ya Postulo ezwaki ndingisa te, yango wana eloko moko te etindamaki. Annonce ekamatami ebombami mpe ezali kozela: ndima adrɛsi yango mpe fina “Tinda” lisusu."
+  },
+  "enterAddress": {
+    "message": "Koma adrɛsi ya Postulo na yo."
+  },
+  "notAnAddress": {
+    "message": "Wana emonani te lokola adrɛsi ya Internet."
+  },
+  "httpsOnly": {
+    "message": "Salela https mpɔ na nyɔnsɔ oyo ezali te na ordinateur na yo moko: token ekɛndaka na requête nyɔnsɔ."
+  },
+  "tokenRefused": {
+    "message": "Postulo endimi token oyo te. Talela yango na $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Token oyo ezali na ndingisa ya kokamata te."
+  },
+  "tooMany": {
+    "message": "Ba-annonce ebele koleka ekamatami na ntango mokuse. Zela miniti mɔkɔ mpe meka lisusu."
+  },
+  "noTab": {
+    "message": "Onglet ya kotanga ezali te."
+  },
+  "notWebPage": {
+    "message": "Kaka nkasa ya Internet nde ekoki kokamatama."
+  },
+  "unreadable": {
+    "message": "Lokasa etangami te. Nkasa mosusu epekisaka ba-extension."
+  },
+  "notPostulo": {
+    "message": "Adrɛsi wana eyanoli, kasi lokola Postulo te. Talela adrɛsi, mpe lokasa ya kokɔta soki ezali liboso na yango."
+  },
+  "addressTooLong": {
+    "message": "Adrɛsi ya lokasa oyo ezali molai koleka oyo Postulo endimaka, ata soki eteni oyo ezali nsima ya “#” elongolami, yango wana annonce ekamatami etindamaki te. Bakisa annonce yango yo moko na Postulo."
+  },
+  "reviewHint": {
+    "message": "Oyo nde etangami na lokasa. Bongisa nyɔnsɔ oyo ezali na libunga. Postulo na yo etunamaka kaka soki esili kozala na annonce oyo, na adrɛsi, titre mpe kompani oyo etangami; lokasa mpe oyo obongisi ekɛndaka ntango otindi yango."
+  },
+  "notConnected": {
+    "message": "Ekangisami naino na Postulo te: oyo okamati ebombamaka na navigateur oyo."
+  },
+  "keep": {
+    "message": "Bomba na navigateur oyo"
+  },
+  "kept": {
+    "message": "Ebombami na navigateur oyo. Tinda yango na Postulo ntango nyɔnsɔ oyo olingi."
+  },
+  "storageFull": {
+    "message": "Esika oyo navigateur oyo ebombelaka Postulo biloko etondi. Tinda to limwisa mwa ba-annonce ekamatami, na nsima meka lisusu."
+  },
+  "alreadyKept": {
+    "message": "Esili obomba lokasa oyo mpe otindi yango naino te: oyo ezali version na yo."
+  },
+  "nothingRead": {
+    "message": "Eloko moko te etangami na lokasa oyo. Tondisa oyo oyebi. Postulo na yo etunamaka kaka soki esili kozala na adrɛsi ya lokasa; oyo otondisi ekɛndaka ntango otindi yango."
+  },
+  "waiting": {
+    "message": "Postulo eyanoli te sikoyo. Ebombami na navigateur oyo mpe ekotindama kaka ntango Postulo ekoyanola."
+  },
+  "waitingOffline": {
+    "message": "Bouton ya komeka epelisami, yango wana ezali kozela na navigateur oyo. Ekokɛnda ntango bouton ekozimisama."
+  },
+  "waitingAccount": {
+    "message": "Ebombami na navigateur oyo mpe ekotindama ntango likambo wana ekobongisama."
+  },
+  "sendNeedsSetup": {
+    "message": "Ebombami na navigateur oyo, mpɔ etindama ntango Postulo na yo ekobongisama."
+  },
+  "capturesTitle": {
+    "message": "Ba-annonce ekamatami na navigateur oyo"
+  },
+  "capturesIntro": {
+    "message": "Ba-annonce oyo okamataki, ebombami awa kino ekokoma na Postulo na yo. Oyo otindi ekɛndaka ntango kaka Postulo ekoyanola."
+  },
+  "nothingKept": {
+    "message": "Eloko moko te ebombami na navigateur oyo."
+  },
+  "sendAll": {
+    "message": "Tinda nyɔnsɔ oyo etindami te"
+  },
+  "clearSent": {
+    "message": "Longola oyo etindami"
+  },
+  "holdBack": {
+    "message": "Bomba yango nde awa"
+  },
+  "deleteConfirm": {
+    "message": "Olingi kolimwisa annonce ekamatami oyo? Ekomi na Postulo te, yango wana ezali kaka awa."
+  },
+  "offlineLabel": {
+    "message": "Sala lokola Postulo eyanoli te"
+  },
+  "offlineHint": {
+    "message": "Mpɔ na komeka. Ntango oyo epelisami, eloko moko te etindamaka: ba-annonce ekamatami ezelaka na navigateur oyo ndenge moko na ntango Postulo ezali kosala te, mpe ekɛndaka ntango ezimisami."
+  },
+  "offlineOn": {
+    "message": "Bouton ya komeka epelisami: eloko moko te etindamaka na Postulo."
+  },
+  "offlineOff": {
+    "message": "Bouton ya komeka ezimisami: oyo ezalaki kozela ezali kokɛnda na Postulo sikoyo."
+  },
+  "logCleared": {
+    "message": "Journal ezali mpamba."
+  },
+  "logHint": {
+    "message": "Oyo extension esalaki, mpɔ na koyeba ntina oyo likambo moko elongi te. Ezali na token te mpe na eloko te oyo euti na nkasa."
+  },
+  "postingsFound": {
+    "message": "Lokasa oyo ezali na ba-annonce $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "tickHint": {
+    "message": "Tya elembo na oyo ebongi kobombama. Mokomoko ekomaka annonce ekamatami na yango moko, oyo Postulo etangaka lisusu."
+  },
+  "keptMany": {
+    "message": "Ba-annonce ekamatami $COUNT$ ebombami na navigateur oyo.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentMany": {
+    "message": "Ba-annonce ekamatami $COUNT$ etindami mpɔ na botaleli.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refusedSome": {
+    "message": "$COUNT$ eboyami; liste ya ba-annonce ekamatami elobi ntina.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownListing": {
+    "message": "Esili kokamatama: ezali na mabaku ya mosala na yo banda $WHEN$ lokola $TITLE$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      },
+      "title": {
+        "content": "$2"
+      }
+    }
+  },
+  "knownCapture": {
+    "message": "Esili kozela botaleli na Postulo, banda $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownSimilar": {
+    "message": "Libaku ya mosala oyo ezali na titre oyo na kompani oyo ezali: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownOpen": {
+    "message": "Fungola yango na Postulo"
+  },
+  "pictureOffer": {
+    "message": "Postulo ekoki kobomba elilingi ya lokasa mobimba ndenge ozali komona yango, ata okɔti na compte to te. Olingi kotinda moko?"
+  },
+  "pictureSent": {
+    "message": "Elilingi etindami."
+  },
+  "pictureNotKept": {
+    "message": "Postulo ebombaki elilingi te. Annonce ekamatami yango moko ebongwani te."
+  },
+  "pictureTooBig": {
+    "message": "Lokasa ezali monene koleka mpɔ na kotindama lokola elilingi."
+  },
+  "pictureFailed": {
+    "message": "Elilingi ya lokasa elongi te kosalema. Ezali kaka lokasa oyo okamataki?"
+  },
+  "languageHint": {
+    "message": "Minɔkɔ nyɔnsɔ longola kaka anglais ezali brouillon oyo moto oyo alobaka yango atali naino te. Esalaka mbala moko, kozanga kofina “Bomba”."
+  },
+  "savedOtherAddress": {
+    "message": "Ebombami. Ba-annonce ekamatami $COUNT$ ezalaki kozela adrɛsi mosusu: tinda yango lisusu banda na “Ba-annonce ekamatami na navigateur oyo”.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "forgotten": {
+    "message": "Ebosanami. Navigateur oyo ezali lisusu na adrɛsi to token te. Ba-annonce ekamatami ebombami, mpe moko te ekotindama."
+  },
+  "fillTokenLabel": {
+    "message": "Token ya kotondisa ba-formulaire (soki olingi)"
+  },
+  "fillTokenHint": {
+    "message": "Token ya mibale oyo ekoki kotanga makambo na yo, mpɔ na kotondisa formulaire na lokasa oyo ozali kotala. Tika yango mpamba mpe extension ekoki kotondisa ba-formulaire te. Esalelamaka kaka ntango ofini bouton, mpe ebombamaka kaka na appareil oyo."
+  },
+  "fillHint": {
+    "message": "Etyaka nkombo mpe e-mail na yo na ba-champ ya mpamba oyo eyebi, mpe etyaka yango elembo. Eloko moko te etindamaka: yo moko otangaka yango mpe otindaka yango."
+  },
+  "filled": {
+    "message": "Ba-champ $COUNT$ etondisami, mpe ezali na molɔngɔ ya bleu zingazinga na yango. Tanga yango, na nsima tinda formulaire yo moko.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filledNothing": {
+    "message": "Eloko moko te awa eyebani lokola champ ya kotondisa, to champ nyɔnsɔ esilaki kozala na eloko."
+  },
+  "fillLeft": {
+    "message": "Etikali mpɔ na yo: $FIELDS$",
+    "placeholders": {
+      "fields": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerOnline": {
+    "message": "Postulo ezali koyanola"
+  },
+  "reviewHeading": {
+    "message": "Esengeli kotalelama malamu"
+  },
+  "settings": {
+    "message": "Ba-paramètre"
+  },
+  "setUp": {
+    "message": "Tya ba-paramètre na yango"
+  },
+  "capture": {
+    "message": "Kamata annonce oyo"
+  },
+  "addListing": {
+    "message": "Bakisa libaku ya mosala"
+  },
+  "review": {
+    "message": "Talela malamu na Postulo"
+  },
+  "reading": {
+    "message": "Ezali kotanga lokasa…"
+  },
+  "sending": {
+    "message": "Ezali kotinda na Postulo…"
+  },
+  "readBy": {
+    "message": "Etangami na $SOURCE$",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "Annonce ezangi titre"
+  },
+  "optionsTitle": {
+    "message": "Ba-paramètre ya Postulo"
+  },
+  "instanceLabel": {
+    "message": "Postulo na yo"
+  },
+  "tokenLabel": {
+    "message": "Token ya API"
+  },
+  "save": {
+    "message": "Bomba"
+  },
+  "test": {
+    "message": "Meka"
+  },
+  "answered": {
+    "message": "Postulo eyanolaki $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "Tinda mpɔ na botaleli"
+  },
+  "stateKept": {
+    "message": "Etindami te"
+  },
+  "stateWaiting": {
+    "message": "Ezali kozela Postulo"
+  },
+  "stateSent": {
+    "message": "Etindami"
+  },
+  "stateRefused": {
+    "message": "Eboyami"
+  },
+  "tryNow": {
+    "message": "Meka sikoyo"
+  },
+  "troubleshooting": {
+    "message": "Komeka mpe kosilisa mikakatano"
+  },
+  "downloadLog": {
+    "message": "Kitisa journal"
+  },
+  "clearLog": {
+    "message": "Pangusa journal"
+  },
+  "delete": {
+    "message": "Limwisa"
+  },
+  "edit": {
+    "message": "Bongisa"
+  },
+  "fieldTitle": {
+    "message": "Nkombo ya mosala"
+  },
+  "fieldCompany": {
+    "message": "Kompani"
+  },
+  "fieldLocation": {
+    "message": "Esika"
+  },
+  "fieldRemote": {
+    "message": "Ndenge ya kosala"
+  },
+  "fieldEmployment": {
+    "message": "Motindo ya mosala"
+  },
+  "fieldSalaryFrom": {
+    "message": "Lifuti banda"
+  },
+  "fieldSalaryTo": {
+    "message": "Lifuti kino"
+  },
+  "fieldCurrency": {
+    "message": "Motindo ya mbongo"
+  },
+  "fieldPeriod": {
+    "message": "Eleko"
+  },
+  "fieldCloses": {
+    "message": "Dati ya kokanga"
+  },
+  "fieldDescription": {
+    "message": "Ndimbola"
+  },
+  "remoteOnsite": {
+    "message": "Na esika ya mosala"
+  },
+  "remoteHybrid": {
+    "message": "Hybride"
+  },
+  "remoteRemote": {
+    "message": "Na mosika"
+  },
+  "employmentFullTime": {
+    "message": "Ntango mobimba"
+  },
+  "employmentPartTime": {
+    "message": "Ndambo ya ntango"
+  },
+  "employmentContract": {
+    "message": "Contrat"
+  },
+  "employmentFreelance": {
+    "message": "Freelance"
+  },
+  "employmentInternship": {
+    "message": "Stage"
+  },
+  "employmentApprenticeship": {
+    "message": "Apprentissage"
+  },
+  "periodYear": {
+    "message": "Na mbula"
+  },
+  "periodMonth": {
+    "message": "Na sanza"
+  },
+  "periodDay": {
+    "message": "Na mokɔlɔ"
+  },
+  "periodHour": {
+    "message": "Na ngonga"
+  },
+  "tickAll": {
+    "message": "Nyɔnsɔ"
+  },
+  "tickNone": {
+    "message": "Eloko te"
+  },
+  "nothingTicked": {
+    "message": "Eloko moko te ezali na elembo."
+  },
+  "knownTag": {
+    "message": "esili kokamatama"
+  },
+  "pictureSend": {
+    "message": "Tinda elilingi"
+  },
+  "pictureSkip": {
+    "message": "Elilingi te"
+  },
+  "pictureDrawing": {
+    "message": "Ezali kosala elilingi ya lokasa…"
+  },
+  "pictureSending": {
+    "message": "Ezali kotinda elilingi…"
+  },
+  "languageLabel": {
+    "message": "Monɔkɔ"
+  },
+  "languageFollow": {
+    "message": "Landa navigateur"
+  },
+  "reviewPageTitle": {
+    "message": "Talela malamu annonce ekamatami"
+  },
+  "forgetPostulo": {
+    "message": "Bosana Postulo oyo"
+  },
+  "fillForm": {
+    "message": "Tondisa formulaire oyo"
+  },
+  "filling": {
+    "message": "Ezali kotondisa formulaire…"
+  }
+}

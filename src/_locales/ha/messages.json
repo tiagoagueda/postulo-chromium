@@ -1,1 +1,583 @@
-{}
+{
+  "extensionDescription": {
+    "message": "Ɗauki tallan aikin da kuke dubawa, ku riƙe shi a burauzarku, sannan ku aika shi zuwa Postulo naku don dubawa a lokacin da kuka ce. Babu abin da ke zuwa wani wuri dabam."
+  },
+  "actionTitle": {
+    "message": "Ɗauki wannan tallan aiki a Postulo"
+  },
+  "postuloUnreachable": {
+    "message": "Ba a iya kaiwa ga Postulo ba: abin da kuka aika yana jira a wannan burauza har sai ya amsa."
+  },
+  "footerOnline": {
+    "message": "Postulo yana amsawa"
+  },
+  "footerSlow": {
+    "message": "Postulo yana jinkirin amsawa"
+  },
+  "reviewHeading": {
+    "message": "Yana buƙatar dubawa"
+  },
+  "waitingInPostulo": {
+    "message": "Yana jiran dubawa a Postulo"
+  },
+  "nothingWaiting": {
+    "message": "Babu abin da ke jiran dubawa."
+  },
+  "lastListed": {
+    "message": "Kamar yadda Postulo ya jera su na ƙarshe, a ranar $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "capturesOfPosting": {
+    "message": "Ɗaukar wannan tallan aiki: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "waitingForReview": {
+    "message": "Yana jiran dubawa: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings": {
+    "message": "Saituna"
+  },
+  "setUp": {
+    "message": "Saita shi"
+  },
+  "capture": {
+    "message": "Ɗauki wannan tallan aiki"
+  },
+  "addListing": {
+    "message": "Ƙara tallan aiki"
+  },
+  "captureHint": {
+    "message": "Ana karanta shafin a nan, a cikin burauzarku. Postulo naku, da zarar an saita shi, ana tambayarsa ne kawai ko yana da tallace-tallacen aikin shafin tuni, ta adireshinsu, take da kamfani; shafin yana tafiya ne lokacin da kuka aika shi."
+  },
+  "review": {
+    "message": "Duba a Postulo"
+  },
+  "reading": {
+    "message": "Ana karanta shafin…"
+  },
+  "allowing": {
+    "message": "Ana ba ƙarin burauza izinin kaiwa ga Postulo naku…"
+  },
+  "noPermission": {
+    "message": "Ba tare da izinin kaiwa ga Postulo naku ba, ba za a iya aika komai ba."
+  },
+  "sending": {
+    "message": "Ana aikawa zuwa Postulo…"
+  },
+  "captured": {
+    "message": "An ɗauka. Ku duba shi kafin ya zama tallan aiki."
+  },
+  "readBy": {
+    "message": "$SOURCE$ ne ya karanta",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "Tallan aiki marar take"
+  },
+  "optionsTitle": {
+    "message": "Saitunan Postulo"
+  },
+  "instanceLabel": {
+    "message": "Postulo naku"
+  },
+  "instanceHint": {
+    "message": "Adireshin da kuke buɗe shi da shi. https, sai dai idan yana aiki a wannan naʼura."
+  },
+  "tokenLabel": {
+    "message": "Token na API"
+  },
+  "tokenHint": {
+    "message": "An ƙirƙira a ƙarƙashin $PATH$ a Postulo, da iyakar izini $SCOPE$ kawai, ba ƙari. Ana ajiye shi a wannan naʼura kawai, ba a taɓa daidaita shi ta asusun burauza ba.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "scope": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenPath": {
+    "message": "Saituna → Token na API"
+  },
+  "save": {
+    "message": "Ajiye"
+  },
+  "test": {
+    "message": "Gwada"
+  },
+  "shortcutHint": {
+    "message": "Danna maɓallin, ko $SHORTCUT$, yana karanta shafin da kuke dubawa, a nan cikin burauza. Ba a karanta wani shafi sai kun nema, kuma babu abin da ke zuwa koʼina sai Postulo naku: ana tambayarsa ko yana da tallan aikin tuni, ta adireshinsa, take da kamfani, kuma ana aika masa shafin lokacin da kuka ce.",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenMissing": {
+    "message": "Liƙa token ɗin da Postulo ya nuna muku."
+  },
+  "saved": {
+    "message": "An ajiye. Yanzu maɓallin zai aika shafuka zuwa $HOST$.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedNoPermission": {
+    "message": "An ajiye, amma burauza ta ƙi ba da izinin kaiwa gare shi; ku ba da izinin a cikin izinan ƙarin burauza."
+  },
+  "asking": {
+    "message": "Ana tambayar Postulo wane ne wannan token ɗin…"
+  },
+  "addressRefused": {
+    "message": "An ƙi izinin kaiwa ga wannan adireshin."
+  },
+  "tokenIs": {
+    "message": "Token “$NAME$” na $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Token “$NAME$” na $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "lacksCaptures": {
+    "message": "Ba shi da iyakar izini captures, don haka ba zai iya ɗauka ba."
+  },
+  "noCredentialsInAddress": {
+    "message": "Ku cire sunan mai amfani da kalmar sirri daga adireshin: ba zai taɓa haɗuwa ba, kuma za a nuna kalmar sirrin a ƙaramar taga."
+  },
+  "tokenTooWide": {
+    "message": "Wannan token ɗin yana iya kuma: $SCOPES$. Ƙarin burauza yana buƙatar iyakar izini captures kawai: ku ƙirƙiri token mai wannan iyakar izini kaɗai, ku janye wannan.",
+    "placeholders": {
+      "scopes": {
+        "content": "$1"
+      }
+    }
+  },
+  "permissionRefused": {
+    "message": "Ba a ba da izini ga adireshin Postulo ba, don haka ba a aika komai ba. An riƙe ɗaukar shafin kuma yana jira: ku ba da izini ga adireshin, sannan ku sake danna Aika."
+  },
+  "enterAddress": {
+    "message": "Shigar da adireshin Postulo naku."
+  },
+  "notAnAddress": {
+    "message": "Wannan bai yi kama da adireshin yanar gizo ba."
+  },
+  "httpsOnly": {
+    "message": "Yi amfani da https ga duk abin da ba ya kan naʼurarku: token ɗin yana tafiya tare da kowace buƙata."
+  },
+  "tokenRefused": {
+    "message": "Postulo bai karɓi wannan token ɗin ba. Ku duba shi a ƙarƙashin $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Ba a ba wannan token ɗin izinin ɗauka ba."
+  },
+  "tooMany": {
+    "message": "Ɗaukar shafuka da yawa a ɗan lokaci. Ku jira minti ɗaya ku sake gwadawa."
+  },
+  "answered": {
+    "message": "Postulo ya amsa $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "noTab": {
+    "message": "Babu shafin burauza da za a karanta."
+  },
+  "notWebPage": {
+    "message": "Shafukan yanar gizo kawai za a iya ɗauka."
+  },
+  "unreadable": {
+    "message": "Ba a iya karanta shafin ba. Wasu shafuka suna toshe ƙarin burauza."
+  },
+  "notPostulo": {
+    "message": "Wannan adireshin ya amsa, amma ba kamar Postulo ba. Ku duba adireshin, da duk wani shafin shiga da ke gabansa."
+  },
+  "addressTooLong": {
+    "message": "Adireshin wannan shafin ya fi tsawon abin da Postulo yake karɓa, ko da ba tare da ɓangaren bayan “#” ba, don haka ba a aika ɗaukar shafin ba. Ku ƙara tallan aikin a Postulo da hannu maimakon haka."
+  },
+  "reviewHint": {
+    "message": "Wannan shi ne abin da aka karanta daga shafin. Ku gyara duk abin da ba daidai ba. Ana tambayar Postulo naku ne kawai ko yana da wannan tallan aiki tuni, ta adireshi, take da kamfanin da aka karanta; shafin da gyare-gyarenku suna tafiya lokacin da kuka aika."
+  },
+  "sendForReview": {
+    "message": "Aika don dubawa"
+  },
+  "notConnected": {
+    "message": "Ba a haɗa da wani Postulo ba tukuna: abin da kuka ɗauka ana riƙe shi a wannan burauza."
+  },
+  "keep": {
+    "message": "Riƙe a wannan burauza"
+  },
+  "kept": {
+    "message": "An riƙe a wannan burauza. Ku aika shi zuwa Postulo duk lokacin da kuka shirya."
+  },
+  "storageFull": {
+    "message": "Maʼajiyar wannan burauza ta Postulo ta cika. Ku aika ko ku share wasu ɗaukar shafuka, sannan ku sake gwadawa."
+  },
+  "alreadyKept": {
+    "message": "Kun riƙe wannan shafin tuni kuma ba ku aika shi ba: wannan shi ne naku."
+  },
+  "nothingRead": {
+    "message": "Ba a iya karanta komai daga wannan shafin ba. Ku cike abin da kuka sani. Ana tambayar Postulo naku ne kawai ko yana da adireshin shafin tuni; abin da kuka cike yana tafiya lokacin da kuka aika."
+  },
+  "waiting": {
+    "message": "Ba a iya kaiwa ga Postulo yanzu ba. Ana riƙe shi a wannan burauza kuma za a aika da zarar Postulo ya amsa."
+  },
+  "waitingOffline": {
+    "message": "Maɓallin gwaji yana kunne, don haka yana jira a wannan burauza. Zai tafi da zarar an kashe maɓallin."
+  },
+  "waitingAccount": {
+    "message": "Ana riƙe shi a wannan burauza kuma za a aika da zarar an gyara hakan."
+  },
+  "sendNeedsSetup": {
+    "message": "An riƙe a wannan burauza, za a aika da zarar an saita Postulo naku."
+  },
+  "capturesTitle": {
+    "message": "Ɗaukar shafuka a wannan burauza"
+  },
+  "capturesIntro": {
+    "message": "Tallace-tallacen aikin da kuka ɗauka, ana riƙe su a nan har sai sun isa Postulo naku. Abin da kuka aika yana tafiya da zarar an iya kaiwa ga Postulo."
+  },
+  "nothingKept": {
+    "message": "Babu abin da aka riƙe a wannan burauza."
+  },
+  "sendAll": {
+    "message": "Aika duk abin da ba a aika ba"
+  },
+  "clearSent": {
+    "message": "Share waɗanda aka aika"
+  },
+  "stateKept": {
+    "message": "Ba a aika ba"
+  },
+  "stateWaiting": {
+    "message": "Yana jiran Postulo"
+  },
+  "stateSent": {
+    "message": "An aika"
+  },
+  "stateRefused": {
+    "message": "An ƙi"
+  },
+  "tryNow": {
+    "message": "Gwada yanzu"
+  },
+  "holdBack": {
+    "message": "Riƙe shi a nan maimakon haka"
+  },
+  "deleteConfirm": {
+    "message": "Share wannan ɗaukar shafin? Bai isa Postulo ba, don haka yana nan kawai."
+  },
+  "troubleshooting": {
+    "message": "Gwaji da warware matsala"
+  },
+  "offlineLabel": {
+    "message": "Yi kamar ba a iya kaiwa ga Postulo ba"
+  },
+  "offlineHint": {
+    "message": "Don gwaji. Yayin da wannan ke kunne, ba a aika komai: ɗaukar shafuka suna jira a wannan burauza daidai kamar yadda za su yi idan Postulo ya faɗi, kuma suna tafiya da zarar an kashe shi."
+  },
+  "offlineOn": {
+    "message": "Maɓallin gwaji yana kunne: ba a aika komai zuwa Postulo."
+  },
+  "offlineOff": {
+    "message": "Maɓallin gwaji a kashe yake: abin da ke jira yana tafiya zuwa Postulo yanzu."
+  },
+  "downloadLog": {
+    "message": "Zazzage bayanan ayyuka"
+  },
+  "clearLog": {
+    "message": "Share bayanan ayyuka"
+  },
+  "logCleared": {
+    "message": "Bayanan ayyuka babu komai."
+  },
+  "logHint": {
+    "message": "Abin da ƙarin burauza ya yi, don gano dalilin da wani abu bai yi aiki ba. Ba ya ɗauke da token ko wani abu daga shafukan."
+  },
+  "delete": {
+    "message": "Share"
+  },
+  "edit": {
+    "message": "Gyara"
+  },
+  "fieldTitle": {
+    "message": "Muƙamin aiki"
+  },
+  "fieldCompany": {
+    "message": "Kamfani"
+  },
+  "fieldLocation": {
+    "message": "Wuri"
+  },
+  "fieldRemote": {
+    "message": "Tsarin wurin aiki"
+  },
+  "fieldEmployment": {
+    "message": "Nauʼin aiki"
+  },
+  "fieldSalaryFrom": {
+    "message": "Albashi daga"
+  },
+  "fieldSalaryTo": {
+    "message": "Albashi zuwa"
+  },
+  "fieldCurrency": {
+    "message": "Kuɗin ƙasa"
+  },
+  "fieldPeriod": {
+    "message": "Lokaci"
+  },
+  "fieldCloses": {
+    "message": "Ranar rufewa"
+  },
+  "fieldDescription": {
+    "message": "Bayani"
+  },
+  "remoteOnsite": {
+    "message": "A wurin aiki"
+  },
+  "remoteHybrid": {
+    "message": "Gauraye"
+  },
+  "remoteRemote": {
+    "message": "Daga nesa"
+  },
+  "employmentFullTime": {
+    "message": "Cikakken lokaci"
+  },
+  "employmentPartTime": {
+    "message": "Ɗan lokaci"
+  },
+  "employmentContract": {
+    "message": "Kwangila"
+  },
+  "employmentFreelance": {
+    "message": "Aikin kai"
+  },
+  "employmentInternship": {
+    "message": "Horon aiki"
+  },
+  "employmentApprenticeship": {
+    "message": "Koyon sanaʼa"
+  },
+  "periodYear": {
+    "message": "A kowace shekara"
+  },
+  "periodMonth": {
+    "message": "A kowane wata"
+  },
+  "periodDay": {
+    "message": "A kowace rana"
+  },
+  "periodHour": {
+    "message": "A kowace awa"
+  },
+  "postingsFound": {
+    "message": "Wannan shafin yana jera tallace-tallacen aiki $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "tickHint": {
+    "message": "Ku yi alama a kan waɗanda suka cancanci a riƙe. Kowanne zai zama ɗaukar shafinsa, Postulo zai sake karanta shi."
+  },
+  "tickAll": {
+    "message": "Duka"
+  },
+  "tickNone": {
+    "message": "Babu"
+  },
+  "nothingTicked": {
+    "message": "Ba a yi alama a kan komai ba."
+  },
+  "keptMany": {
+    "message": "An riƙe ɗaukar shafuka $COUNT$ a wannan burauza.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentMany": {
+    "message": "An aika ɗaukar shafuka $COUNT$ don dubawa.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refusedSome": {
+    "message": "An ƙi $COUNT$; jerin ɗaukar shafuka ya faɗi dalili.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownListing": {
+    "message": "An ɗauka a baya: yana cikin tallace-tallacen aikinku tun $WHEN$ a matsayin $TITLE$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      },
+      "title": {
+        "content": "$2"
+      }
+    }
+  },
+  "knownCapture": {
+    "message": "Yana jiran dubawa a Postulo tuni, tun $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownSimilar": {
+    "message": "Akwai tallan aiki mai wannan take a wannan kamfani: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownTag": {
+    "message": "an ɗauka a baya"
+  },
+  "knownOpen": {
+    "message": "Buɗe shi a Postulo"
+  },
+  "pictureOffer": {
+    "message": "Postulo zai iya riƙe hoton dukan shafin kamar yadda kuke ganinsa, ko kun shiga ko ba ku shiga ba. A aika ɗaya?"
+  },
+  "pictureSend": {
+    "message": "Aika hoton"
+  },
+  "pictureSkip": {
+    "message": "Babu hoto"
+  },
+  "pictureDrawing": {
+    "message": "Ana zana shafin…"
+  },
+  "pictureSending": {
+    "message": "Ana aika hoton…"
+  },
+  "pictureSent": {
+    "message": "An aika hoton."
+  },
+  "pictureNotKept": {
+    "message": "Postulo bai riƙe hoton ba. Ɗaukar shafin kansa bai shafu ba."
+  },
+  "pictureTooBig": {
+    "message": "Shafin ya yi girma da yawa da za a aika a matsayin hoto."
+  },
+  "pictureFailed": {
+    "message": "Ba a iya zana shafin ba. Shin har yanzu shi ne wanda kuka ɗauka?"
+  },
+  "languageLabel": {
+    "message": "Harshe"
+  },
+  "languageFollow": {
+    "message": "Bi burauza"
+  },
+  "languageHint": {
+    "message": "Kowane harshe banda Turanci daftari ne wanda babu mai magana da ya duba shi tukuna. Yana aiki nan take, ba tare da Ajiye ba."
+  },
+  "reviewPageTitle": {
+    "message": "Duba ɗaukar shafi"
+  },
+  "forgetPostulo": {
+    "message": "Manta da wannan Postulo"
+  },
+  "savedOtherAddress": {
+    "message": "An ajiye. Ɗaukar shafuka $COUNT$ suna jiran ɗayan adireshin: ku sake aika su daga Ɗaukar shafuka a wannan burauza.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "forgotten": {
+    "message": "An manta. Wannan burauza ba ta ƙara riƙe adireshi ko token. An riƙe ɗaukar shafukan, kuma ba za a aika ko ɗaya ba."
+  },
+  "fillTokenLabel": {
+    "message": "Token don cike fom (na zaɓi)"
+  },
+  "fillTokenHint": {
+    "message": "Token na biyu wanda zai iya karanta bayananku, don cike fom ɗin da ke kan shafin da kuke dubawa. Ku bar shi babu komai kuma ƙarin burauza ba zai iya cike fom ba. Ana amfani da shi ne kawai lokacin da kuka danna maɓallin, kuma ana ajiye shi a wannan naʼura kawai."
+  },
+  "fillForm": {
+    "message": "Cike wannan fom"
+  },
+  "fillHint": {
+    "message": "Yana saka sunanku da imel ɗinku a cikin filayen da babu komai da ya gane, kuma yana yi musu alama. Ba a aika komai: ku karanta shi kuma ku aika da kanku."
+  },
+  "filling": {
+    "message": "Ana cike fom ɗin…"
+  },
+  "filled": {
+    "message": "An cike filaye $COUNT$, an yi musu alama da shuɗin layi. Ku karanta su, sannan ku aika fom ɗin da kanku.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filledNothing": {
+    "message": "Ba a gane wani abu a nan a matsayin filin da za a cike ba, ko kuma kowane fili yana da wani abu a ciki tuni."
+  },
+  "fillLeft": {
+    "message": "An bar muku: $FIELDS$",
+    "placeholders": {
+      "fields": {
+        "content": "$1"
+      }
+    }
+  }
+}

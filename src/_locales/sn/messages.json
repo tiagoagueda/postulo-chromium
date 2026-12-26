@@ -1,1 +1,583 @@
-{}
+{
+  "extensionDescription": {
+    "message": "Tora shambadziro yebasa yauri kutarisa, ichengete mubhurawuza yako, woitumira kuPostulo yako kuti iongororwe paunenge wada. Hapana chinoenda kune imwe nzvimbo."
+  },
+  "actionTitle": {
+    "message": "Tora shambadziro iyi muPostulo"
+  },
+  "postuloUnreachable": {
+    "message": "Postulo haigoni kubatika: zvaunotumira zvinomirira mubhurawuza iyi kusvika yapindura."
+  },
+  "footerSlow": {
+    "message": "Postulo iri kunonoka kupindura"
+  },
+  "waitingInPostulo": {
+    "message": "Chakamirira kuongororwa muPostulo"
+  },
+  "nothingWaiting": {
+    "message": "Hapana chakamirira kuongororwa."
+  },
+  "lastListed": {
+    "message": "Sezvazvakapedzisira kunyorwa nePostulo, musi wa$WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "capturesOfPosting": {
+    "message": "Zvakatorwa zveshambadziro iyi: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "waitingForReview": {
+    "message": "Zvakamirira kuongororwa: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureHint": {
+    "message": "Peji rinoverengwa pano, mubhurawuza yako. Postulo yako, kana yagadzirirwa, inongobvunzwa kana yatova neshambadziro dziri papeji, nekero, zita rebasa nekambani yadzo; peji racho rinoenda paunoritumira."
+  },
+  "allowing": {
+    "message": "Kubvumira chiwedzerwa kuti chibate Postulo yako…"
+  },
+  "noPermission": {
+    "message": "Pasina mvumo yekubata Postulo yako, hapana chinogona kutumirwa."
+  },
+  "captured": {
+    "message": "Chatorwa. Chiongorore chisati chava shambadziro yawakachengeta."
+  },
+  "instanceHint": {
+    "message": "Kero yaunoivhura nayo. https, kunze kwekunge ichishanda pakombiyuta ino."
+  },
+  "tokenHint": {
+    "message": "Inogadzirwa pa$PATH$ muPostulo, iine mvumo ye$SCOPE$ chete. Inochengetwa pamudziyo uno chete, haimbowiriraniswi kuburikidza neakaundi yebhurawuza.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "scope": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenPath": {
+    "message": "Masetingi → Matokeni eAPI"
+  },
+  "shortcutHint": {
+    "message": "Kudzvanya bhatani, kana $SHORTCUT$, kunoverenga peji rauri kutarisa, pano mubhurawuza. Hapana peji rinoverengwa kusvika wakumbira, uye hapana chinoenda kumwe kunze kwekuPostulo yako: inobvunzwa kana yatova neshambadziro yacho, nekero, zita rebasa nekambani yayo, uye inotumirwa peji paunenge wabvuma.",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenMissing": {
+    "message": "Namira tokeni yawakaratidzwa nePostulo."
+  },
+  "saved": {
+    "message": "Zvachengetwa. Bhatani richatumira mapeji ku$HOST$ kubva zvino.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedNoPermission": {
+    "message": "Zvachengetwa, asi bhurawuza yaramba kupa mvumo yekuibata; ibvumire pamvumo dzechiwedzerwa."
+  },
+  "asking": {
+    "message": "Kubvunza Postulo kuti tokeni iyi ndeyaani…"
+  },
+  "addressRefused": {
+    "message": "Mvumo yekubata kero iyoyo yarambwa."
+  },
+  "tokenIs": {
+    "message": "Tokeni “$NAME$” ya$OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Tokeni “$NAME$” ya$OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "lacksCaptures": {
+    "message": "Haina mvumo yecaptures, saka haigoni kutora shambadziro."
+  },
+  "noCredentialsInAddress": {
+    "message": "Usaisa zita remushandisi nepasiwedhi mukero: hazvaizombobatana, uye pasiwedhi yaizoratidzwa muhwindo diki."
+  },
+  "tokenTooWide": {
+    "message": "Tokeni iyi inogonawo: $SCOPES$. Chiwedzerwa chinoda mvumo yecaptures chete: gadzira tokeni ine mvumo iyoyo yoga wobvisa mvumo yeiyi.",
+    "placeholders": {
+      "scopes": {
+        "content": "$1"
+      }
+    }
+  },
+  "permissionRefused": {
+    "message": "Kero yePostulo haina kubvumirwa, saka hapana chatumirwa. Chakatorwa chachengetwa uye chakamirira: bvumira kero yacho wodzvanya Tumira zvakare."
+  },
+  "enterAddress": {
+    "message": "Isa kero yePostulo yako."
+  },
+  "notAnAddress": {
+    "message": "Izvozvo hazviratidzi sekero yewebhu."
+  },
+  "httpsOnly": {
+    "message": "Shandisa https pane chero chinhu chisiri pakombiyuta yako: tokeni inofamba nerikwesiti imwe neimwe."
+  },
+  "tokenRefused": {
+    "message": "Postulo haibvumi tokeni iyi. Itarise pa$PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Tokeni iyi haibvumirwi kutora shambadziro."
+  },
+  "tooMany": {
+    "message": "Zvakatorwa zvakawandisa munguva pfupi. Mira miniti imwe woedza zvakare."
+  },
+  "noTab": {
+    "message": "Hapana tabhu yekuverenga."
+  },
+  "notWebPage": {
+    "message": "Mapeji ewebhu chete ndiwo anogona kutorwa."
+  },
+  "unreadable": {
+    "message": "Peji harina kugona kuverengwa. Mamwe mapeji anodzivirira zviwedzerwa."
+  },
+  "notPostulo": {
+    "message": "Kero iyoyo yapindura, asi kwete sePostulo. Tarisa kero yacho, nechero peji rekupinda riri mberi kwayo."
+  },
+  "addressTooLong": {
+    "message": "Kero yepeji rino yakareba kupfuura inobvumwa nePostulo, kunyange pasina chikamu chiri mushure me“#”, saka chakatorwa hachina kutumirwa. Panzvimbo pazvo, wedzera shambadziro yacho muPostulo nemaoko."
+  },
+  "reviewHint": {
+    "message": "Izvi ndizvo zvaverengwa papeji. Gadzirisa chero zvisiri izvo. Postulo yako inongobvunzwa kana yatova neshambadziro iyi, nekero, zita rebasa nekambani zvaverengwa; peji nezvawagadzirisa zvinoenda paunozvitumira."
+  },
+  "notConnected": {
+    "message": "Hazvisati zvabatanidzwa nePostulo: zvaunotora zvinochengetwa mubhurawuza iyi."
+  },
+  "keep": {
+    "message": "Chengeta mubhurawuza iyi"
+  },
+  "kept": {
+    "message": "Zvachengetwa mubhurawuza iyi. Zvitumire kuPostulo chero nguva yaunoda."
+  },
+  "storageFull": {
+    "message": "Nzvimbo yekuchengetera yePostulo mubhurawuza iyi yazara. Tumira kana kudzima zvimwe zvakatorwa, wozoedza zvakare."
+  },
+  "alreadyKept": {
+    "message": "Wakatochengeta peji rino uye hausati waritumira: iyi ndiyo vhezheni yako."
+  },
+  "nothingRead": {
+    "message": "Hapana chagona kuverengwa papeji rino. Zadza zvaunoziva. Postulo yako inongobvunzwa kana yatova nekero yepeji racho; zvaunozadza zvinoenda paunozvitumira."
+  },
+  "waiting": {
+    "message": "Postulo haigoni kubatika izvozvi. Zvachengetwa mubhurawuza iyi uye zvichatumirwa Postulo ichingopindura."
+  },
+  "waitingOffline": {
+    "message": "Suwichi yekuedza yakabatidzwa, saka zvinomirira mubhurawuza iyi. Zvinoenda kana suwichi yamiswa."
+  },
+  "waitingAccount": {
+    "message": "Zvachengetwa mubhurawuza iyi uye zvichatumirwa kana izvozvo zvagadziriswa."
+  },
+  "sendNeedsSetup": {
+    "message": "Zvachengetwa mubhurawuza iyi, zvichatumirwa kana Postulo yako yagadzirirwa."
+  },
+  "capturesTitle": {
+    "message": "Zvakatorwa zviri mubhurawuza iyi"
+  },
+  "capturesIntro": {
+    "message": "Shambadziro dzawakatora, dzakachengetwa pano kusvika dzasvika kuPostulo yako. Zvaunotumira zvinoenda Postulo ichingobatika."
+  },
+  "nothingKept": {
+    "message": "Hapana chakachengetwa mubhurawuza iyi."
+  },
+  "sendAll": {
+    "message": "Tumira zvose zvisati zvatumirwa"
+  },
+  "clearSent": {
+    "message": "Bvisa zvatumirwa"
+  },
+  "holdBack": {
+    "message": "Panzvimbo pazvo chichengete pano"
+  },
+  "deleteConfirm": {
+    "message": "Dzima chakatorwa ichi here? Hachina kusvika kuPostulo, saka chiri pano chete."
+  },
+  "offlineLabel": {
+    "message": "Ita sekunge Postulo haigoni kubatika"
+  },
+  "offlineHint": {
+    "message": "Yekuedza. Kana yakabatidzwa, hapana chinotumirwa: zvakatorwa zvinomirira mubhurawuza iyi sezvazvaizoita kana Postulo isingashandi, uye zvinoenda kana yamiswa."
+  },
+  "offlineOn": {
+    "message": "Suwichi yekuedza yakabatidzwa: hapana chinotumirwa kuPostulo."
+  },
+  "offlineOff": {
+    "message": "Suwichi yekuedza yakamiswa: zvakamirira zviri kuenda kuPostulo izvozvi."
+  },
+  "logCleared": {
+    "message": "Logi haina chinhu."
+  },
+  "logHint": {
+    "message": "Zvakaitwa nechiwedzerwa, kuti uzive kuti sei chimwe chinhu chisina kushanda. Haina tokeni kana chero chinhu chinobva pamapeji."
+  },
+  "postingsFound": {
+    "message": "Peji rino rine shambadziro $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "tickHint": {
+    "message": "Maka dzakakodzera kuchengetwa. Imwe neimwe inova chakatorwa chayo, inoverengwa zvakare nePostulo."
+  },
+  "keptMany": {
+    "message": "Zvakatorwa $COUNT$ zvachengetwa mubhurawuza iyi.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentMany": {
+    "message": "Zvakatorwa $COUNT$ zvatumirwa kuti zviongororwe.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refusedSome": {
+    "message": "$COUNT$ zvarambwa; ndandanda yezvakatorwa inotaura chikonzero.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownListing": {
+    "message": "Yakatorwa kare: iri pashambadziro dzawakachengeta kubva $WHEN$ se$TITLE$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      },
+      "title": {
+        "content": "$2"
+      }
+    }
+  },
+  "knownCapture": {
+    "message": "Yatomirira kuongororwa muPostulo, kubva $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownSimilar": {
+    "message": "Pane shambadziro ine zita rebasa iri kukambani iyi: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownOpen": {
+    "message": "Zvivhure muPostulo"
+  },
+  "pictureOffer": {
+    "message": "Postulo inogona kuchengeta mufananidzo wepeji rose sezvaunoriona, wakapinda kana usina. Tumira mumwe here?"
+  },
+  "pictureSent": {
+    "message": "Mufananidzo watumirwa."
+  },
+  "pictureNotKept": {
+    "message": "Postulo haina kuchengeta mufananidzo. Chakatorwa pachacho hachina kukanganiswa."
+  },
+  "pictureTooBig": {
+    "message": "Peji rakakurisa kuti ritumirwe semufananidzo."
+  },
+  "pictureFailed": {
+    "message": "Mufananidzo wepeji hauna kugona kugadzirwa. Richiri iro rawakatora here?"
+  },
+  "languageHint": {
+    "message": "Mitauro yose kunze kweChirungu madhirafuti asati aongororwa nemutauri wemutauro wacho. Zvinobva zvashanda ipapo, pasina kudzvanya Chengeta."
+  },
+  "savedOtherAddress": {
+    "message": "Zvachengetwa. Zvakatorwa $COUNT$ zvanga zvakamirira imwe kero: zvitumire zvakare kubva paZvakatorwa zviri mubhurawuza iyi.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "forgotten": {
+    "message": "Zvakanganwika. Bhurawuza iyi haichina kero kana tokeni. Zvakatorwa zvachengetwa, uye hapana chichatumirwa."
+  },
+  "fillTokenLabel": {
+    "message": "Tokeni yekuzadza mafomu (hazvimanikidzwe)"
+  },
+  "fillTokenHint": {
+    "message": "Tokeni yechipiri inobvumirwa kuverenga ruzivo rwako, kuti izadze fomu iri papeji rauri kutarisa. Ukasiya pasina chinhu, chiwedzerwa hachigoni kuzadza mafomu. Inoshandiswa chete paunodzvanya bhatani, uye inochengetwa pamudziyo uno chete."
+  },
+  "fillHint": {
+    "message": "Inoisa zita rako neimeiri yako munzvimbo dzekunyorera dzisina chinhu dzainoziva, yodzimaka. Hapana chinotumirwa: unozviverenga wozvitumira wega."
+  },
+  "filled": {
+    "message": "Nzvimbo dzekunyorera $COUNT$ dzazadzwa, dzakamakwa nemuganhu webhuruu. Dziverenge, wozotumira fomu wega.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filledNothing": {
+    "message": "Hapana chaonekwa pano senzvimbo yekuzadza, kana kuti nzvimbo dzose dzanga dzatova nechimwe chinhu."
+  },
+  "fillLeft": {
+    "message": "Dzasiyirwa iwe: $FIELDS$",
+    "placeholders": {
+      "fields": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerOnline": {
+    "message": "Postulo iri kupindura"
+  },
+  "reviewHeading": {
+    "message": "Zvinoda kuongororwa"
+  },
+  "settings": {
+    "message": "Masetingi"
+  },
+  "setUp": {
+    "message": "Gadzirisa masetingi"
+  },
+  "capture": {
+    "message": "Tora shambadziro iyi"
+  },
+  "addListing": {
+    "message": "Wedzera shambadziro"
+  },
+  "review": {
+    "message": "Ongorora muPostulo"
+  },
+  "reading": {
+    "message": "Iri kuverenga peji…"
+  },
+  "sending": {
+    "message": "Iri kutumira kuPostulo…"
+  },
+  "readBy": {
+    "message": "Zvaverengwa ne$SOURCE$",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "Shambadziro isina musoro"
+  },
+  "optionsTitle": {
+    "message": "Masetingi ePostulo"
+  },
+  "instanceLabel": {
+    "message": "Postulo yako"
+  },
+  "tokenLabel": {
+    "message": "Tokeni yeAPI"
+  },
+  "save": {
+    "message": "Chengeta"
+  },
+  "test": {
+    "message": "Edza"
+  },
+  "answered": {
+    "message": "Postulo yapindura $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "Tumira kuti zviongororwe"
+  },
+  "stateKept": {
+    "message": "Hazvina kutumirwa"
+  },
+  "stateWaiting": {
+    "message": "Zvakamirira Postulo"
+  },
+  "stateSent": {
+    "message": "Zvatumirwa"
+  },
+  "stateRefused": {
+    "message": "Zvarambidzwa"
+  },
+  "tryNow": {
+    "message": "Edza izvozvi"
+  },
+  "troubleshooting": {
+    "message": "Kuedza nekugadzirisa zvikanganiso"
+  },
+  "downloadLog": {
+    "message": "Dhaunirodha logi"
+  },
+  "clearLog": {
+    "message": "Chenesa logi"
+  },
+  "delete": {
+    "message": "Dzima"
+  },
+  "edit": {
+    "message": "Gadzirisa"
+  },
+  "fieldTitle": {
+    "message": "Zita rebasa"
+  },
+  "fieldCompany": {
+    "message": "Kambani"
+  },
+  "fieldLocation": {
+    "message": "Nzvimbo"
+  },
+  "fieldRemote": {
+    "message": "Marongerwo ebasa"
+  },
+  "fieldEmployment": {
+    "message": "Rudzi rwebasa"
+  },
+  "fieldSalaryFrom": {
+    "message": "Muhoro kubva"
+  },
+  "fieldSalaryTo": {
+    "message": "Muhoro kusvika"
+  },
+  "fieldCurrency": {
+    "message": "Rudzi rwemari"
+  },
+  "fieldPeriod": {
+    "message": "Nguva"
+  },
+  "fieldCloses": {
+    "message": "Zuva rekuvhara"
+  },
+  "fieldDescription": {
+    "message": "Tsananguro"
+  },
+  "remoteOnsite": {
+    "message": "Kushandira panzvimbo yebasa"
+  },
+  "remoteHybrid": {
+    "message": "Zvakasanganiswa"
+  },
+  "remoteRemote": {
+    "message": "Kushandira kure"
+  },
+  "employmentFullTime": {
+    "message": "Nguva yose"
+  },
+  "employmentPartTime": {
+    "message": "Chikamu chenguva"
+  },
+  "employmentContract": {
+    "message": "Kondirakiti"
+  },
+  "employmentFreelance": {
+    "message": "Kuzvishandira"
+  },
+  "employmentInternship": {
+    "message": "Kudzidzira basa"
+  },
+  "employmentApprenticeship": {
+    "message": "Apurendisi"
+  },
+  "periodYear": {
+    "message": "Pagore"
+  },
+  "periodMonth": {
+    "message": "Pamwedzi"
+  },
+  "periodDay": {
+    "message": "Pazuva"
+  },
+  "periodHour": {
+    "message": "Paawa"
+  },
+  "tickAll": {
+    "message": "Zvose"
+  },
+  "tickNone": {
+    "message": "Hapana"
+  },
+  "nothingTicked": {
+    "message": "Hapana chakamakwa."
+  },
+  "knownTag": {
+    "message": "yakambotorwa"
+  },
+  "pictureSend": {
+    "message": "Tumira mufananidzo"
+  },
+  "pictureSkip": {
+    "message": "Pasina mufananidzo"
+  },
+  "pictureDrawing": {
+    "message": "Iri kugadzira mufananidzo wepeji…"
+  },
+  "pictureSending": {
+    "message": "Iri kutumira mufananidzo…"
+  },
+  "languageLabel": {
+    "message": "Mutauro"
+  },
+  "languageFollow": {
+    "message": "Tevedzera bhurawuza"
+  },
+  "reviewPageTitle": {
+    "message": "Ongorora chakatorwa"
+  },
+  "forgetPostulo": {
+    "message": "Kanganwa Postulo iyi"
+  },
+  "fillForm": {
+    "message": "Zadza fomu iyi"
+  },
+  "filling": {
+    "message": "Iri kuzadza fomu…"
+  }
+}

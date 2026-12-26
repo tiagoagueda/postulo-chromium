@@ -1,1 +1,583 @@
-{}
+{
+  "extensionDescription": {
+    "message": "Weghara mkpọsa ọrụ ị na-ele, debe ya n’ihe nchọgharị gị, ma zigaa ya na Postulo gị maka nyocha mgbe ị kwuru. Ọ dịghị ihe na-aga ebe ọzọ."
+  },
+  "actionTitle": {
+    "message": "Weghara mkpọsa ọrụ a na Postulo"
+  },
+  "postuloUnreachable": {
+    "message": "Enweghị ike iru Postulo: ihe ị na-ezipu na-eche n’ihe nchọgharị a ruo mgbe ọ zara."
+  },
+  "footerSlow": {
+    "message": "Postulo na-ezighachi nwayọọ"
+  },
+  "waitingInPostulo": {
+    "message": "Na-eche nyocha na Postulo"
+  },
+  "nothingWaiting": {
+    "message": "Ọ dịghị ihe na-eche nyocha."
+  },
+  "lastListed": {
+    "message": "Dịka Postulo depụtara ha ikpeazụ, na $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "capturesOfPosting": {
+    "message": "Nweghara nke mkpọsa ọrụ a: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "waitingForReview": {
+    "message": "Na-eche nyocha: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureHint": {
+    "message": "A na-agụ ibe ahụ ebe a, n’ihe nchọgharị gị. A na-ajụ Postulo gị, ozugbo e hazichara ya, naanị ma o nweelarị mkpọsa ọrụ dị n’ibe ahụ, site n’adreesị ha, aha ọkwa ọrụ na ụlọ ọrụ; ibe ahụ na-aga mgbe ị zipụrụ ya."
+  },
+  "allowing": {
+    "message": "Na-ekwe ka ndọtị ahụ ruo Postulo gị…"
+  },
+  "noPermission": {
+    "message": "Na-enweghị ikike iru Postulo gị, a pụghị izipu ihe ọ bụla."
+  },
+  "captured": {
+    "message": "Ewegharala. Nyochaa ya tupu ọ ghọọ mkpọsa ọrụ echekwara."
+  },
+  "instanceHint": {
+    "message": "Adreesị ị na-eji emepe ya. https, ma ọ bụrụ na ọ naghị agba na kọmputa a."
+  },
+  "tokenHint": {
+    "message": "Emere ya n’okpuru $PATH$ na Postulo, nwere oke ikike $SCOPE$ na ọ dịghị ihe ọzọ. A na-edebe ya naanị na ngwaọrụ a, a naghị emekọrịta ya site n’akaụntụ ihe nchọgharị.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "scope": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenPath": {
+    "message": "Ntọala → Token API"
+  },
+  "shortcutHint": {
+    "message": "Ịpị bọtịnụ ahụ, ma ọ bụ $SHORTCUT$, na-agụ ibe ị na-ele, ebe a n’ihe nchọgharị. A naghị agụ ibe ọ bụla ruo mgbe ị rịọrọ, ọ dịghịkwa ihe na-aga ebe ọ bụla ma ọ bụghị Postulo gị: a na-ajụ ya ma o nweelarị mkpọsa ọrụ ahụ, site n’adreesị ya, aha ọkwa ọrụ na ụlọ ọrụ, a na-ezigakwa ya ibe ahụ mgbe ị kwuru.",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenMissing": {
+    "message": "Mado token Postulo gosiri gị."
+  },
+  "saved": {
+    "message": "Echekwala. Bọtịnụ ahụ ga-ezipu ibe na $HOST$ ugbu a.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedNoPermission": {
+    "message": "Echekwala, mana ihe nchọgharị ekweghị inye ikike iru ya; kwe ya na ikike ndọtị ahụ."
+  },
+  "asking": {
+    "message": "Na-ajụ Postulo onye token a bụ…"
+  },
+  "addressRefused": {
+    "message": "Ekweghị ikike iru adreesị ahụ."
+  },
+  "tokenIs": {
+    "message": "Token “$NAME$” maka $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Token “$NAME$” maka $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "lacksCaptures": {
+    "message": "O nweghị oke ikike captures, ya mere ọ pụghị iweghara."
+  },
+  "noCredentialsInAddress": {
+    "message": "Wepụ aha ojiji na okwuntughe n’adreesị ahụ: ọ gaghị ejikọ ma ọlị, a ga-egosikwa okwuntughe ahụ na windo mpụta."
+  },
+  "tokenTooWide": {
+    "message": "Token a nwekwara ike: $SCOPES$. Ndọtị ahụ chọrọ naanị oke ikike captures: mepụta token nwere naanị oke ikike ahụ ma napụ nke a.",
+    "placeholders": {
+      "scopes": {
+        "content": "$1"
+      }
+    }
+  },
+  "permissionRefused": {
+    "message": "Ekweghị adreesị Postulo, ya mere ezipụghị ihe ọ bụla. Edebere nweghara ahụ ọ na-echekwa: kwe adreesị ahụ ma pịa Zipu ọzọ."
+  },
+  "enterAddress": {
+    "message": "Tinye adreesị Postulo gị."
+  },
+  "notAnAddress": {
+    "message": "Nke ahụ adịghị ka adreesị webụ."
+  },
+  "httpsOnly": {
+    "message": "Jiri https maka ihe ọ bụla na-anọghị na kọmputa nke gị: token ahụ na-eso ihe ọ bụla a rịọrọ."
+  },
+  "tokenRefused": {
+    "message": "Postulo anabataghị token a. Lelee ya n’okpuru $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Ekweghị ka token a weghara."
+  },
+  "tooMany": {
+    "message": "Nweghara karịrị akarị n’obere oge. Chere otu nkeji ma nwaa ọzọ."
+  },
+  "noTab": {
+    "message": "Ọ dịghị taabụ a ga-agụ."
+  },
+  "notWebPage": {
+    "message": "Naanị ibe webụ ka a pụrụ iweghara."
+  },
+  "unreadable": {
+    "message": "Enweghị ike ịgụ ibe ahụ. Ụfọdụ ibe na-egbochi ndọtị."
+  },
+  "notPostulo": {
+    "message": "Adreesị ahụ zara, mana ọ bụghị dị ka Postulo. Lelee adreesị ahụ, na ibe mbanye ọ bụla dị n’ihu ya."
+  },
+  "addressTooLong": {
+    "message": "Adreesị ibe a dị ogologo karịa ihe Postulo na-anabata, ọbụlagodi na-enweghị akụkụ dị mgbe “#” gasịrị, ya mere ezipụghị nweghara ahụ. Kama nke ahụ, tinye mkpọsa ọrụ ahụ na Postulo n’aka."
+  },
+  "reviewHint": {
+    "message": "Nke a bụ ihe a gụrụ n’ibe ahụ. Dozie ihe ọ bụla na-ezighị ezi. A na-ajụ Postulo gị naanị ma o nweelarị mkpọsa ọrụ a, site n’adreesị, aha ọkwa ọrụ na ụlọ ọrụ a gụrụ; ibe ahụ na ndozi gị na-aga mgbe ị zipụrụ ya."
+  },
+  "notConnected": {
+    "message": "Ejikọbeghị ya na Postulo: a na-edebe ihe ị wegharara n’ihe nchọgharị a."
+  },
+  "keep": {
+    "message": "Debe n’ihe nchọgharị a"
+  },
+  "kept": {
+    "message": "Edebela ya n’ihe nchọgharị a. Zipu ya na Postulo mgbe ọ bụla ị dị njikere."
+  },
+  "storageFull": {
+    "message": "Ebe nchekwa ihe nchọgharị a maka Postulo ejupụtala. Zipu ma ọ bụ hichapụ ụfọdụ nweghara, wee nwaa ọzọ."
+  },
+  "alreadyKept": {
+    "message": "I deburu ibe a ma i zipụbeghị ya: nke a bụ ụdị nke gị."
+  },
+  "nothingRead": {
+    "message": "Enweghị ike ịgụ ihe ọ bụla n’ibe a. Jupụta ihe ị maara. A na-ajụ Postulo gị naanị ma o nweelarị adreesị ibe ahụ; ihe ị jupụtara na-aga mgbe ị zipụrụ ya."
+  },
+  "waiting": {
+    "message": "Enweghị ike iru Postulo ugbu a. A na-edebe ya n’ihe nchọgharị a, a ga-ezipukwa ya ozugbo Postulo zara."
+  },
+  "waitingOffline": {
+    "message": "Mgbanye nnwale gbanyere, ya mere ọ na-eche n’ihe nchọgharị a. Ọ ga-aga ozugbo a gbanyụrụ mgbanye ahụ."
+  },
+  "waitingAccount": {
+    "message": "A na-edebe ya n’ihe nchọgharị a, a ga-ezipukwa ya ozugbo e doziri nke ahụ."
+  },
+  "sendNeedsSetup": {
+    "message": "Edebela ya n’ihe nchọgharị a, a ga-ezipu ya ozugbo e haziri Postulo gị."
+  },
+  "capturesTitle": {
+    "message": "Nweghara n’ihe nchọgharị a"
+  },
+  "capturesIntro": {
+    "message": "Mkpọsa ọrụ i wegharara, edebere ebe a ruo mgbe ha ruru Postulo gị. Ihe ị zipụrụ na-aga ozugbo a pụrụ iru Postulo."
+  },
+  "nothingKept": {
+    "message": "Ọ dịghị ihe edebere n’ihe nchọgharị a."
+  },
+  "sendAll": {
+    "message": "Zipu ihe niile ezipụbeghị"
+  },
+  "clearSent": {
+    "message": "Kpochapụ ndị ezipụrụ"
+  },
+  "holdBack": {
+    "message": "Debe ya ebe a kama"
+  },
+  "deleteConfirm": {
+    "message": "Hichapụ nweghara a? O rubeghị Postulo, ya mere ọ dị naanị ebe a."
+  },
+  "offlineLabel": {
+    "message": "Mee ka a ga-asị na a pụghị iru Postulo"
+  },
+  "offlineHint": {
+    "message": "Maka nnwale. Mgbe nke a gbanyere, a naghị ezipu ihe ọ bụla: nweghara na-eche n’ihe nchọgharị a kpọmkwem dịka ha ga-eme ma Postulo adaa, ha na-agakwa ozugbo a gbanyụrụ ya."
+  },
+  "offlineOn": {
+    "message": "Mgbanye nnwale gbanyere: a naghị ezipu ihe ọ bụla na Postulo."
+  },
+  "offlineOff": {
+    "message": "Mgbanye nnwale agbanyụọla: ihe na-eche na-aga na Postulo ugbu a."
+  },
+  "logCleared": {
+    "message": "Ndekọ ihe omume tọgbọ chakoo."
+  },
+  "logHint": {
+    "message": "Ihe ndọtị ahụ mere, iji chọpụta ihe mere ihe ụfọdụ arụghị ọrụ. O nweghị token ma ọ bụ ihe ọ bụla si n’ibe ahụ."
+  },
+  "postingsFound": {
+    "message": "Ibe a depụtara mkpọsa ọrụ $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "tickHint": {
+    "message": "Kaa akara na ndị kwesịrị idebe. Nke ọ bụla na-aghọ nweghara nke ya, nke Postulo ga-agụghachi."
+  },
+  "keptMany": {
+    "message": "Edebela nweghara $COUNT$ n’ihe nchọgharị a.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentMany": {
+    "message": "Ezipụla nweghara $COUNT$ maka nyocha.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refusedSome": {
+    "message": "Ekweghị $COUNT$; ndepụta nweghara na-ekwu ihe kpatara ya.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownListing": {
+    "message": "Ewegharala ya na mbụ: ọ nọ na mkpọsa ọrụ gị kemgbe $WHEN$ dị ka $TITLE$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      },
+      "title": {
+        "content": "$2"
+      }
+    }
+  },
+  "knownCapture": {
+    "message": "Ọ na-eche nyocha na Postulo, kemgbe $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownSimilar": {
+    "message": "Mkpọsa ọrụ nwere aha a n’ụlọ ọrụ a dị: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownOpen": {
+    "message": "Mepee ya na Postulo"
+  },
+  "pictureOffer": {
+    "message": "Postulo nwere ike idebe onyonyo ibe ahụ niile dịka ị na-ahụ ya, ma ị banyere ma ọ bụ na ị banyeghị. Zipu otu?"
+  },
+  "pictureSent": {
+    "message": "Ezipụla onyonyo ahụ."
+  },
+  "pictureNotKept": {
+    "message": "Postulo edebeghị onyonyo ahụ. Ọ dịghị ihe metụtara nweghara ahụ n’onwe ya."
+  },
+  "pictureTooBig": {
+    "message": "Ibe ahụ buru ibu karịa izipu dị ka onyonyo."
+  },
+  "pictureFailed": {
+    "message": "Enweghị ike ise ibe ahụ. Ọ ka bụ nke i wegharara?"
+  },
+  "languageHint": {
+    "message": "Asụsụ ọ bụla ma ọ bụghị Bekee bụ edemede mbụ onye na-asụ ya na-enyochabeghị. Ọ na-arụ ọrụ ozugbo, na-enweghị Chekwaa."
+  },
+  "savedOtherAddress": {
+    "message": "Echekwala. Nweghara $COUNT$ na-eche adreesị nke ọzọ: zipu ha ọzọ site na Nweghara n’ihe nchọgharị a.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "forgotten": {
+    "message": "Echefuola. Ihe nchọgharị a enweghịzi adreesị ma ọ bụ token. A na-edebe nweghara ahụ, a gaghịkwa ezipu nke ọ bụla."
+  },
+  "fillTokenLabel": {
+    "message": "Token maka ijupụta fọm (nhọrọ)"
+  },
+  "fillTokenHint": {
+    "message": "Token nke abụọ nwere ike ịgụ nkọwa gị, iji jupụta fọm dị n’ibe ị na-ele. Hapụ ya efu, ndọtị ahụ agaghịkwa enwe ike ijupụta fọm. A na-eji ya naanị mgbe ị pịrị bọtịnụ ahụ, a na-edebekwa ya naanị na ngwaọrụ a."
+  },
+  "fillHint": {
+    "message": "Na-etinye aha gị na email gị n’ime mpaghara ndenye tọgbọ chakoo ọ matara, ma kaa ha akara. Ọ dịghị ihe a na-ezipu: ị na-agụ ya ma zipu ya n’onwe gị."
+  },
+  "filled": {
+    "message": "Ejupụtala mpaghara ndenye $COUNT$, e ji akara anụnụ anụnụ gbaa ha gburugburu. Gụọ ha, wee zipu fọm ahụ n’onwe gị.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filledNothing": {
+    "message": "Ọ dịghị ihe ebe a a matara dị ka mpaghara ndenye a ga-ejupụta, ma ọ bụ na mpaghara ndenye ọ bụla nweelarị ihe n’ime ya."
+  },
+  "fillLeft": {
+    "message": "Ahapụrụ gị: $FIELDS$",
+    "placeholders": {
+      "fields": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerOnline": {
+    "message": "Postulo na-aza"
+  },
+  "reviewHeading": {
+    "message": "Chọrọ nyocha"
+  },
+  "settings": {
+    "message": "Ntọala"
+  },
+  "setUp": {
+    "message": "Hazie ya"
+  },
+  "capture": {
+    "message": "Weghara mkpọsa ọrụ a"
+  },
+  "addListing": {
+    "message": "Tinye mkpọsa ọrụ"
+  },
+  "review": {
+    "message": "Nyochaa na Postulo"
+  },
+  "reading": {
+    "message": "Na-agụ ibe…"
+  },
+  "sending": {
+    "message": "Na-ezipu na Postulo…"
+  },
+  "readBy": {
+    "message": "$SOURCE$ gụrụ ya",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "Mkpọsa ọrụ enweghị isiokwu"
+  },
+  "optionsTitle": {
+    "message": "Ntọala Postulo"
+  },
+  "instanceLabel": {
+    "message": "Postulo gị"
+  },
+  "tokenLabel": {
+    "message": "Token API"
+  },
+  "save": {
+    "message": "Chekwaa"
+  },
+  "test": {
+    "message": "Nwalee"
+  },
+  "answered": {
+    "message": "Postulo zara $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "Zipu maka nyocha"
+  },
+  "stateKept": {
+    "message": "Ezipụghị"
+  },
+  "stateWaiting": {
+    "message": "Na-eche Postulo"
+  },
+  "stateSent": {
+    "message": "Ezipụla"
+  },
+  "stateRefused": {
+    "message": "Ekweghị"
+  },
+  "tryNow": {
+    "message": "Nwaa ugbu a"
+  },
+  "troubleshooting": {
+    "message": "Nnwale na idozi nsogbu"
+  },
+  "downloadLog": {
+    "message": "Budata ndekọ ihe omume"
+  },
+  "clearLog": {
+    "message": "Kpochapụ ndekọ ihe omume"
+  },
+  "delete": {
+    "message": "Hichapụ"
+  },
+  "edit": {
+    "message": "Dezie"
+  },
+  "fieldTitle": {
+    "message": "Aha ọkwa ọrụ"
+  },
+  "fieldCompany": {
+    "message": "Ụlọ ọrụ"
+  },
+  "fieldLocation": {
+    "message": "Ebe"
+  },
+  "fieldRemote": {
+    "message": "Ụdị ebe ọrụ"
+  },
+  "fieldEmployment": {
+    "message": "Ụdị ọrụ"
+  },
+  "fieldSalaryFrom": {
+    "message": "Ụgwọ ọnwa site na"
+  },
+  "fieldSalaryTo": {
+    "message": "Ụgwọ ọnwa ruo"
+  },
+  "fieldCurrency": {
+    "message": "Ụdị ego"
+  },
+  "fieldPeriod": {
+    "message": "Oge ịkwụ ụgwọ"
+  },
+  "fieldCloses": {
+    "message": "Ụbọchị mmechi"
+  },
+  "fieldDescription": {
+    "message": "Nkọwa"
+  },
+  "remoteOnsite": {
+    "message": "N’ebe ọrụ"
+  },
+  "remoteHybrid": {
+    "message": "Ngwakọta"
+  },
+  "remoteRemote": {
+    "message": "Site n’ebe dị anya"
+  },
+  "employmentFullTime": {
+    "message": "Oge zuru ezu"
+  },
+  "employmentPartTime": {
+    "message": "Oge ụfọdụ"
+  },
+  "employmentContract": {
+    "message": "Nkwekọrịta"
+  },
+  "employmentFreelance": {
+    "message": "Ọrụ onwe"
+  },
+  "employmentInternship": {
+    "message": "Ọzụzụ ọrụ"
+  },
+  "employmentApprenticeship": {
+    "message": "Ịmụ ọrụ aka"
+  },
+  "periodYear": {
+    "message": "Kwa afọ"
+  },
+  "periodMonth": {
+    "message": "Kwa ọnwa"
+  },
+  "periodDay": {
+    "message": "Kwa ụbọchị"
+  },
+  "periodHour": {
+    "message": "Kwa awa"
+  },
+  "tickAll": {
+    "message": "Niile"
+  },
+  "tickNone": {
+    "message": "Ọ dịghị"
+  },
+  "nothingTicked": {
+    "message": "Ọ dịghị ihe a kara akara."
+  },
+  "knownTag": {
+    "message": "ewegharala ya na mbụ"
+  },
+  "pictureSend": {
+    "message": "Zipu onyonyo ahụ"
+  },
+  "pictureSkip": {
+    "message": "Enweghị onyonyo"
+  },
+  "pictureDrawing": {
+    "message": "Na-ese ibe ahụ…"
+  },
+  "pictureSending": {
+    "message": "Na-ezipu onyonyo ahụ…"
+  },
+  "languageLabel": {
+    "message": "Asụsụ"
+  },
+  "languageFollow": {
+    "message": "Soro ihe nchọgharị"
+  },
+  "reviewPageTitle": {
+    "message": "Nyochaa nweghara"
+  },
+  "forgetPostulo": {
+    "message": "Chefuo Postulo a"
+  },
+  "fillForm": {
+    "message": "Dejupụta fọm a"
+  },
+  "filling": {
+    "message": "Na-edejupụta fọm ahụ…"
+  }
+}

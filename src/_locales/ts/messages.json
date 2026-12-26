@@ -1,1 +1,583 @@
-{}
+{
+  "extensionDescription": {
+    "message": "Phasa xinavetiso xa ntirho lexi u xi languteke, xi hlayise eka burawuza ya wena, u xi rhumela eka Postulo ya wena leswaku xi kambisisiwa loko u vula tano. A ku na lexi yaka kun'wana."
+  },
+  "actionTitle": {
+    "message": "Phasa xinavetiso lexi eka Postulo"
+  },
+  "postuloUnreachable": {
+    "message": "Postulo a yi fikeleleki: leswi u swi rhumelaka swi yima eka burawuza leyi ku fikela loko yi hlamula."
+  },
+  "footerSlow": {
+    "message": "Postulo yi nonoka ku hlamula"
+  },
+  "waitingInPostulo": {
+    "message": "Xi yimele nkambisiso eka Postulo"
+  },
+  "nothingWaiting": {
+    "message": "A ku na lexi yimeleke nkambisiso."
+  },
+  "lastListed": {
+    "message": "Hilaha Postulo yi hetelelaka ku swi xaxameta hakona, hi $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "capturesOfPosting": {
+    "message": "Ku phasiwa ka xinavetiso lexi: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "waitingForReview": {
+    "message": "Leswi yimeleke nkambisiso: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureHint": {
+    "message": "Tluka ri hlayiwa laha, eka burawuza ya wena. Postulo ya wena, loko yi lulamisiwile, yi vutisiwa ntsena loko se yi ri na swinavetiso swa tluka leri, hi adirese, nhlokomhaka na khamphani ya swona; tluka ri famba loko u ri rhumela."
+  },
+  "allowing": {
+    "message": "Yi le ku pfumeleleni ka xindlandlamuxi ku fikelela Postulo ya wena…"
+  },
+  "noPermission": {
+    "message": "Handle ka mpfumelelo wo fikelela Postulo ya wena, a ku na lexi nga rhumeriwaka."
+  },
+  "captured": {
+    "message": "Xi phasiwile. Xi kambisise xi nga si va xivandla."
+  },
+  "instanceHint": {
+    "message": "Adirese leyi u yi pfulaka eka yona. https, handle ka loko yi tirha eka muchini lowu."
+  },
+  "tokenHint": {
+    "message": "Yi endliwa eka $PATH$ eka Postulo, hi mpimo wa mpfumelelo wa $SCOPE$ ntsena. Yi hlayisiwa eka xitirhisiwa lexi ntsena, a yi fananisiwi na siku na rin'we hi ku tirhisa akhawunti ya burawuza.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "scope": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenPath": {
+    "message": "Malulamiselo → Tithokheni ta API"
+  },
+  "shortcutHint": {
+    "message": "Ku tshikelela butoni, kumbe $SHORTCUT$, ku hlaya tluka leri u ri languteke, laha eka burawuza. A ku na tluka leri hlayiwaka ku fikela loko u kombela, naswona a ku na lexi yaka kun'wana handle ka Postulo ya wena: yi vutisiwa loko se yi ri na xinavetiso lexi, hi adirese, nhlokomhaka na khamphani ya xona, naswona yi rhumeriwa tluka loko u vula tano.",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenMissing": {
+    "message": "Namarheta thokheni leyi Postulo yi ku kombeke yona."
+  },
+  "saved": {
+    "message": "Swi hlayisiwile. Sweswi butoni yi ta rhumela matluka eka $HOST$.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedNoPermission": {
+    "message": "Swi hlayisiwile, kambe burawuza yi arile mpfumelelo wo yi fikelela; yi pfumelele eka mimpfumelelo ya xindlandlamuxi."
+  },
+  "asking": {
+    "message": "Yi le ku vutiseni ka Postulo leswaku thokheni leyi i ya mani…"
+  },
+  "addressRefused": {
+    "message": "Mpfumelelo wo fikelela adirese yoleyo wu ariwile."
+  },
+  "tokenIs": {
+    "message": "Thokheni “$NAME$” ya $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Thokheni “$NAME$” ya $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "lacksCaptures": {
+    "message": "A yi na mpimo wa mpfumelelo wa captures, hikwalaho a yi nge phasi."
+  },
+  "noCredentialsInAddress": {
+    "message": "U nga ngheniseli vito ra mutirhisi na phasiwedi eka adirese: a yi nge hlangani na siku na rin'we, naswona phasiwedi yi ta kombisiwa eka popup."
+  },
+  "tokenTooWide": {
+    "message": "Thokheni leyi yi tlhela yi kota: $SCOPES$. Xindlandlamuxi xi lava mpimo wa mpfumelelo wa captures ntsena: endla thokheni leyi nga na mpimo wolowo ntsena kutani u herisa leyi.",
+    "placeholders": {
+      "scopes": {
+        "content": "$1"
+      }
+    }
+  },
+  "permissionRefused": {
+    "message": "Adirese ya Postulo a yi pfumeleriwangi, hikwalaho a ku na lexi rhumeriweke. Xinavetiso lexi phasiweke xi hlayisiwile xi yimerile: pfumelela adirese kutani u tshikelela Rhumela nakambe."
+  },
+  "enterAddress": {
+    "message": "Thayipa adirese ya Postulo ya wena."
+  },
+  "notAnAddress": {
+    "message": "Sweswo a swi fani na adirese ya inthanete."
+  },
+  "httpsOnly": {
+    "message": "Tirhisa https eka hinkwaswo leswi nga riki eka muchini wa wena: thokheni yi famba na xikombelo xin'wana na xin'wana xa seva."
+  },
+  "tokenRefused": {
+    "message": "Postulo a yi amukeli thokheni leyi. Yi kambele eka $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Thokheni leyi a yi pfumeleriwi ku phasa."
+  },
+  "tooMany": {
+    "message": "Ku phasiwe swo tala ngopfu hi nkarhi wo koma. Yima minete yin'we kutani u ringeta nakambe."
+  },
+  "noTab": {
+    "message": "A ku na thebhu yo hlaya."
+  },
+  "notWebPage": {
+    "message": "Ku nga phasiwa matluka ya inthanete ntsena."
+  },
+  "unreadable": {
+    "message": "Swi tsandzekile ku hlaya tluka. Matluka man'wana ma sivela swindlandlamuxi."
+  },
+  "notPostulo": {
+    "message": "Adirese yoleyo yi hlamurile, kambe ku nga ri tanihi Postulo. Kambela adirese, na tluka rin'wana na rin'wana ro nghena leri nga emahlweni ka yona."
+  },
+  "addressTooLong": {
+    "message": "Adirese ya tluka leri yi lehe ku tlula leswi Postulo yi swi amukelaka, hambiloko xiphemu lexi nga endzhaku ka “#” xi susiwile, hikwalaho lexi phasiweke a xi rhumeriwangi. Ematshan'wini ya sweswo engetela xinavetiso eka Postulo hi voko."
+  },
+  "reviewHint": {
+    "message": "Leswi hi leswi hlayiweke etlukeni. Lulamisa leswi hoxekeke. Postulo ya wena yi vutisiwa ntsena loko se yi ri na xinavetiso lexi, hi adirese, nhlokomhaka na khamphani leswi hlayiweke; tluka na leswi u swi lulamiseke swi famba loko u swi rhumela."
+  },
+  "notConnected": {
+    "message": "A yi si hlanganisiwa na Postulo: leswi u swi phasaka swi hlayisiwa eka burawuza leyi."
+  },
+  "keep": {
+    "message": "Hlayisa eka burawuza leyi"
+  },
+  "kept": {
+    "message": "Xi hlayisiwile eka burawuza leyi. Xi rhumele eka Postulo nkarhi wun'wana na wun'wana loko u lunghekile."
+  },
+  "storageFull": {
+    "message": "Vuhlayiselo bya burawuza leyi bya Postulo byi tele. Rhumela kumbe u sula swin'wana leswi phasiweke, kutani u ringeta nakambe."
+  },
+  "alreadyKept": {
+    "message": "Se u hlayisile tluka leri naswona a wu si ri rhumela: leyi i vhexini ya wena."
+  },
+  "nothingRead": {
+    "message": "A ku na lexi nga hlayiwaka eka tluka leri. Tata leswi u swi tivaka. Postulo ya wena yi vutisiwa ntsena loko se yi ri na adirese ya tluka leri; leswi u swi tataka swi famba loko u swi rhumela."
+  },
+  "waiting": {
+    "message": "Postulo a yi fikeleleki sweswi. Xi hlayisiwile eka burawuza leyi naswona xi ta rhumeriwa hi ku hatlisa loko Postulo yi hlamula."
+  },
+  "waitingOffline": {
+    "message": "Swichi yo ringeta yi lumekiwile, hikwalaho xi yima eka burawuza leyi. Xi ta famba loko swichi yi timiwile."
+  },
+  "waitingAccount": {
+    "message": "Xi hlayisiwile eka burawuza leyi naswona xi ta rhumeriwa loko sweswo swi lunghisiwile."
+  },
+  "sendNeedsSetup": {
+    "message": "Xi hlayisiwile eka burawuza leyi, xi ta rhumeriwa loko Postulo ya wena yi lulamisiwile."
+  },
+  "capturesTitle": {
+    "message": "Leswi phasiweke eka burawuza leyi"
+  },
+  "capturesIntro": {
+    "message": "Swinavetiso leswi u swi phaseke, leswi hlayisiweke laha ku fikela loko swi fika eka Postulo ya wena. Leswi u swi rhumelaka swi famba hi ku hatlisa loko Postulo yi fikeleleka."
+  },
+  "nothingKept": {
+    "message": "A ku na lexi hlayisiweke eka burawuza leyi."
+  },
+  "sendAll": {
+    "message": "Rhumela hinkwaswo leswi nga rhumeriwangiki"
+  },
+  "clearSent": {
+    "message": "Basisa leswi rhumeriweke"
+  },
+  "holdBack": {
+    "message": "Xi hlayise laha ematshan'wini ya sweswo"
+  },
+  "deleteConfirm": {
+    "message": "Xana u lava ku sula xinavetiso lexi phasiweke? A xi si fika eka Postulo, hikwalaho xi kona laha ntsena."
+  },
+  "offlineLabel": {
+    "message": "Tirha onge Postulo a yi fikeleleki"
+  },
+  "offlineHint": {
+    "message": "I yo ringeta. Loko yi ha lumekiwile, a ku na lexi rhumeriwaka: leswi phasiweke swi yima eka burawuza leyi hilaha a swi ta yima hakona loko Postulo yi nga tirhi, naswona swi famba loko yi timiwile."
+  },
+  "offlineOn": {
+    "message": "Swichi yo ringeta yi lumekiwile: a ku na lexi rhumeriwaka eka Postulo."
+  },
+  "offlineOff": {
+    "message": "Swichi yo ringeta yi timiwile: leswi yimeleke swi ya eka Postulo sweswi."
+  },
+  "logCleared": {
+    "message": "Log a yi na nchumu."
+  },
+  "logHint": {
+    "message": "Leswi xindlandlamuxi xi swi endleke, ku kuma leswaku ha yini swin'wana swi nga tirhangi. A yi na thokheni naswona a yi na nchumu lowu humaka ematlukeni."
+  },
+  "postingsFound": {
+    "message": "Tluka leri ri na swinavetiso swa $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "tickHint": {
+    "message": "Fungha leswi faneleke ku hlayisiwa. Xin'wana na xin'wana xi va xinavetiso xa xona lexi phasiweke, xi hlayiwa nakambe hi Postulo."
+  },
+  "keptMany": {
+    "message": "Swinavetiso swa $COUNT$ leswi phasiweke swi hlayisiwile eka burawuza leyi.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentMany": {
+    "message": "Swinavetiso swa $COUNT$ leswi phasiweke swi rhumeriwile ku ya kambisisiwa.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refusedSome": {
+    "message": "Swa $COUNT$ swi ariwile; nxaxamelo wa leswi phasiweke wu vula leswaku ha yini.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownListing": {
+    "message": "Xi phasiwile khale: xi le ka swivandla swa wena ku sukela hi $WHEN$ tanihi $TITLE$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      },
+      "title": {
+        "content": "$2"
+      }
+    }
+  },
+  "knownCapture": {
+    "message": "Se xi yimele nkambisiso eka Postulo, ku sukela hi $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownSimilar": {
+    "message": "Xivandla lexi nga na nhlokomhaka leyi eka khamphani leyi se xi kona: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownOpen": {
+    "message": "Xi pfule eka Postulo"
+  },
+  "pictureOffer": {
+    "message": "Postulo yi nga hlayisa xifaniso xa tluka hinkwaro hilaha u ri vonaka hakona, hambi u nghenile kumbe u nga nghenangi. Xana u lava ku rhumela xin'we?"
+  },
+  "pictureSent": {
+    "message": "Xifaniso xi rhumeriwile."
+  },
+  "pictureNotKept": {
+    "message": "Postulo a yi xi hlayisangi xifaniso. Xinavetiso lexi phasiweke hi xoxe a xi khumbekangi."
+  },
+  "pictureTooBig": {
+    "message": "Tluka i rikulu ngopfu leswaku ri nga rhumeriwa tanihi xifaniso."
+  },
+  "pictureFailed": {
+    "message": "Swi tsandzekile ku endla xifaniso xa tluka. Xana ra ha ri rona leri u ri phaseke?"
+  },
+  "languageHint": {
+    "message": "Ririmi rin'wana na rin'wana handle ka Xinghezi i mpfampfarhuto lowu wu nga si kambisisiwaka hi munhu loyi a ri vulavulaka. Swi tirha hi ku hatlisa, handle ko tshikelela Hlayisa."
+  },
+  "savedOtherAddress": {
+    "message": "Swi hlayisiwile. Leswi phasiweke swa $COUNT$ a swi yimele adirese leyin'wana: swi rhumele nakambe ku suka eka Leswi phasiweke eka burawuza leyi.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "forgotten": {
+    "message": "Swi rivariwile. Burawuza leyi a ya ha ri na adirese kumbe thokheni. Leswi phasiweke swi hlayisiwile, naswona a ku na lexi nga ta rhumeriwa."
+  },
+  "fillTokenLabel": {
+    "message": "Thokheni yo tata tifomo (a swi bohi)"
+  },
+  "fillTokenHint": {
+    "message": "Thokheni ya vumbirhi leyi nga hlayaka vuxokoxoko bya wena, ku tata fomo leyi nga eka tluka leri u ri languteke. Yi tshike yi nga ri na nchumu kutani xindlandlamuxi a xi nge koti ku tata tifomo. Yi tirhisiwa ntsena loko u tshikelela butoni, naswona yi hlayisiwa eka xitirhisiwa lexi ntsena."
+  },
+  "fillHint": {
+    "message": "Yi nghenisa vito na imeyili ya wena eka tindhawu to tata leti nga riki na nchumu leti yi ti tivaka, yi tlhela yi ti fungha. A ku na lexi rhumeriwaka: u swi hlaya u tlhela u swi rhumela hi wexe."
+  },
+  "filled": {
+    "message": "Ku tatiwe tindhawu ta $COUNT$, ti funghiwe hi ntila wa wasi lowu ti rhendzeleke. Ti hlaye, kutani u rhumela fomo hi wexe.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filledNothing": {
+    "message": "A ku na lexi tivekeke laha tanihi ndhawu yo tata, kumbe ndhawu yin'wana na yin'wana a yi se yi ri na swin'wana endzeni."
+  },
+  "fillLeft": {
+    "message": "Leswi u siyeriweke swona: $FIELDS$",
+    "placeholders": {
+      "fields": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerOnline": {
+    "message": "Postulo ya hlamula"
+  },
+  "reviewHeading": {
+    "message": "Swi lava nkambisiso"
+  },
+  "settings": {
+    "message": "Malulamiselo"
+  },
+  "setUp": {
+    "message": "Endla malulamiselo"
+  },
+  "capture": {
+    "message": "Phasa xinavetiso lexi"
+  },
+  "addListing": {
+    "message": "Engetela xivandla"
+  },
+  "review": {
+    "message": "Kambisisa eka Postulo"
+  },
+  "reading": {
+    "message": "Yi le ku hlayeni ka tluka…"
+  },
+  "sending": {
+    "message": "Yi le ku rhumeleni eka Postulo…"
+  },
+  "readBy": {
+    "message": "Swi hlayiwe hi $SOURCE$",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "Xinavetiso lexi nga riki na nhlokomhaka"
+  },
+  "optionsTitle": {
+    "message": "Malulamiselo ya Postulo"
+  },
+  "instanceLabel": {
+    "message": "Postulo ya wena"
+  },
+  "tokenLabel": {
+    "message": "Thokheni ya API"
+  },
+  "save": {
+    "message": "Hlayisa"
+  },
+  "test": {
+    "message": "Ringeta"
+  },
+  "answered": {
+    "message": "Postulo yi hlamule hi $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "Rhumela leswaku swi kambisisiwa"
+  },
+  "stateKept": {
+    "message": "A xi rhumeriwangi"
+  },
+  "stateWaiting": {
+    "message": "Xa ha yimele Postulo"
+  },
+  "stateSent": {
+    "message": "Xi rhumeriwile"
+  },
+  "stateRefused": {
+    "message": "Xi ariwile"
+  },
+  "tryNow": {
+    "message": "Ringeta sweswi"
+  },
+  "troubleshooting": {
+    "message": "Ku ringeta na ku lulamisa swiphiqo"
+  },
+  "downloadLog": {
+    "message": "Dawuniloda log"
+  },
+  "clearLog": {
+    "message": "Basisa log"
+  },
+  "delete": {
+    "message": "Sula"
+  },
+  "edit": {
+    "message": "Lulamisa"
+  },
+  "fieldTitle": {
+    "message": "Vito ra xikhundla"
+  },
+  "fieldCompany": {
+    "message": "Khamphani"
+  },
+  "fieldLocation": {
+    "message": "Ndhawu"
+  },
+  "fieldRemote": {
+    "message": "Ndlela yo tirha"
+  },
+  "fieldEmployment": {
+    "message": "Muxaka wa ku thoriwa"
+  },
+  "fieldSalaryFrom": {
+    "message": "Muholo ku suka eka"
+  },
+  "fieldSalaryTo": {
+    "message": "Muholo ku ya eka"
+  },
+  "fieldCurrency": {
+    "message": "Muxaka wa mali"
+  },
+  "fieldPeriod": {
+    "message": "Xiyenge xa nkarhi"
+  },
+  "fieldCloses": {
+    "message": "Siku ro pfala"
+  },
+  "fieldDescription": {
+    "message": "Nhlamuselo"
+  },
+  "remoteOnsite": {
+    "message": "Endhawini ya ntirho"
+  },
+  "remoteHybrid": {
+    "message": "Nkatsano"
+  },
+  "remoteRemote": {
+    "message": "Kule"
+  },
+  "employmentFullTime": {
+    "message": "Nkarhi hinkwawo"
+  },
+  "employmentPartTime": {
+    "message": "Xiphemu xa nkarhi"
+  },
+  "employmentContract": {
+    "message": "Kontiraka"
+  },
+  "employmentFreelance": {
+    "message": "Ku titirhela"
+  },
+  "employmentInternship": {
+    "message": "Ndzetelo wa le ntirhweni"
+  },
+  "employmentApprenticeship": {
+    "message": "Ku dyondzela ntirho wa mavoko"
+  },
+  "periodYear": {
+    "message": "Hi lembe"
+  },
+  "periodMonth": {
+    "message": "Hi n'hweti"
+  },
+  "periodDay": {
+    "message": "Hi siku"
+  },
+  "periodHour": {
+    "message": "Hi awara"
+  },
+  "tickAll": {
+    "message": "Hinkwaswo"
+  },
+  "tickNone": {
+    "message": "A ku na nchumu"
+  },
+  "nothingTicked": {
+    "message": "A ku na lexi funghiweke."
+  },
+  "knownTag": {
+    "message": "se xi phasiwile"
+  },
+  "pictureSend": {
+    "message": "Rhumela xifaniso"
+  },
+  "pictureSkip": {
+    "message": "Handle ka xifaniso"
+  },
+  "pictureDrawing": {
+    "message": "Yi le ku endleni ka xifaniso xa tluka…"
+  },
+  "pictureSending": {
+    "message": "Yi le ku rhumeleni ka xifaniso…"
+  },
+  "languageLabel": {
+    "message": "Ririmi"
+  },
+  "languageFollow": {
+    "message": "Landzela ririmi ra burawuza"
+  },
+  "reviewPageTitle": {
+    "message": "Kambisisa xinavetiso lexi phasiweke"
+  },
+  "forgetPostulo": {
+    "message": "Rivala Postulo leyi"
+  },
+  "fillForm": {
+    "message": "Tata fomo leyi"
+  },
+  "filling": {
+    "message": "Yi le ku tateni ka fomo…"
+  }
+}

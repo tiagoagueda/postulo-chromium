@@ -1,1 +1,583 @@
-{}
+{
+  "extensionDescription": {
+    "message": "Jambulani chilengezo cha ntchito chimene mukuona, chisungeni mu brauza yanu, ndipo chitumizeni ku Postulo yanu kuti chiunikidwe mukavomera. Palibe chimene chimapita kwina kulikonse."
+  },
+  "actionTitle": {
+    "message": "Jambulani chilengezochi mu Postulo"
+  },
+  "postuloUnreachable": {
+    "message": "Sikutheka kufikira Postulo: zimene mukutumiza zimadikira mu brauzayi mpaka itayankha."
+  },
+  "footerSlow": {
+    "message": "Postulo ikuchedwa kuyankha"
+  },
+  "waitingInPostulo": {
+    "message": "Zikudikira kuunikidwa mu Postulo"
+  },
+  "nothingWaiting": {
+    "message": "Palibe chimene chikudikira kuunikidwa."
+  },
+  "lastListed": {
+    "message": "Monga momwe Postulo inaziikira pa mndandanda komaliza, pa $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "capturesOfPosting": {
+    "message": "Zojambulidwa za chilengezochi: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "waitingForReview": {
+    "message": "Zikudikira kuunikidwa: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureHint": {
+    "message": "Tsambali limawerengedwa pano, mu brauza yanu. Postulo yanu, ikakonzekeretsedwa, imafunsidwa kokha ngati ili nazo kale zilengezo za patsambali, malinga ndi adilesi, mutu ndi kampani; tsambalo limapita mukalitumiza."
+  },
+  "allowing": {
+    "message": "Chowonjezera chikupatsidwa chilolezo chofikira Postulo yanu…"
+  },
+  "noPermission": {
+    "message": "Popanda chilolezo chofikira Postulo yanu, palibe chimene chingatumizidwe."
+  },
+  "captured": {
+    "message": "Chajambulidwa. Chiunikeni chisanalowe pa mndandanda wanu wa zilengezo."
+  },
+  "instanceHint": {
+    "message": "Adilesi imene mumaitsegulira. https, pokhapokha ngati ikuyenda pa kompyuta ino."
+  },
+  "tokenHint": {
+    "message": "Imapangidwa pa $PATH$ mu Postulo, ndi chilolezo cha $SCOPE$ chokha basi. Imasungidwa pa chipangizochi chokha, ndipo siilunzanitsidwa kudzera mu akaunti ya brauza.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "scope": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenPath": {
+    "message": "Makonzedwe → Matokeni a API"
+  },
+  "shortcutHint": {
+    "message": "Kudina batani, kapena $SHORTCUT$, kumawerenga tsamba limene mukuona, pano mu brauza. Palibe tsamba limene limawerengedwa mpaka mutapempha, ndipo palibe chimene chimapita kwina kupatula ku Postulo yanu: imafunsidwa ngati ili nacho kale chilengezocho, malinga ndi adilesi, mutu ndi kampani, ndipo imatumizidwa tsambalo mukavomera.",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenMissing": {
+    "message": "Matani tokeni imene Postulo inakuonetsani."
+  },
+  "saved": {
+    "message": "Zasungidwa. Batanilo tsopano lizitumiza masamba ku $HOST$.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedNoPermission": {
+    "message": "Zasungidwa, koma brauza yakana chilolezo choifikira; perekani chilolezocho pa zilolezo za chowonjezerachi."
+  },
+  "asking": {
+    "message": "Postulo ikufunsidwa kuti tokeniyi ndi ya ndani…"
+  },
+  "addressRefused": {
+    "message": "Chilolezo chofikira adilesiyo chakanidwa."
+  },
+  "tokenIs": {
+    "message": "Tokeni “$NAME$” ya $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Tokeni “$NAME$” ya $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "lacksCaptures": {
+    "message": "Ilibe chilolezo cha captures, choncho siingajambule."
+  },
+  "noCredentialsInAddress": {
+    "message": "Musaike dzina lolowera ndi mawu achinsinsi pa adilesiyi: siingalumikizane konse, ndipo mawu achinsinsi angaonekere pa zenera laling’ono."
+  },
+  "tokenTooWide": {
+    "message": "Tokeniyi ingathenso kuchita izi: $SCOPES$. Chowonjezerachi chimafuna chilolezo cha captures chokha: pangani tokeni yokhala ndi chilolezo chimenecho chokha ndipo chotsani mphamvu iyi.",
+    "placeholders": {
+      "scopes": {
+        "content": "$1"
+      }
+    }
+  },
+  "permissionRefused": {
+    "message": "Adilesi ya Postulo siinaloledwe, choncho palibe chimene chatumizidwa. Chojambulidwacho chasungidwa ndipo chikudikira: lolani adilesiyo ndi kudinanso Tumizani."
+  },
+  "enterAddress": {
+    "message": "Lembani adilesi ya Postulo yanu."
+  },
+  "notAnAddress": {
+    "message": "Zimenezo sizikuoneka ngati adilesi ya webusaiti."
+  },
+  "httpsOnly": {
+    "message": "Gwiritsani ntchito https pa chilichonse chimene sichili pa kompyuta yanu: tokeni imayenda ndi pempho lililonse la pa netiweki."
+  },
+  "tokenRefused": {
+    "message": "Postulo siivomereza tokeniyi. Iyang’aneni pa $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Tokeniyi siiloledwa kujambula."
+  },
+  "tooMany": {
+    "message": "Mwajambula zambiri kwambiri m’nthawi yochepa. Dikirani mphindi imodzi ndi kuyesanso."
+  },
+  "noTab": {
+    "message": "Palibe tabu yoti iwerengedwe."
+  },
+  "notWebPage": {
+    "message": "Masamba a pa intaneti okha ndi amene angajambulidwe."
+  },
+  "unreadable": {
+    "message": "Sikunatheke kuwerenga tsambali. Masamba ena amaletsa zowonjezera."
+  },
+  "notPostulo": {
+    "message": "Adilesiyo yayankha, koma osati ngati Postulo. Yang’anani adilesiyo, ndi tsamba lililonse lolowera limene lili patsogolo pake."
+  },
+  "addressTooLong": {
+    "message": "Adilesi ya tsambali ndi yaitali kuposa imene Postulo imavomereza, ngakhale popanda gawo limene lili pambuyo pa “#”, choncho chojambulidwacho sichinatumizidwe. M’malo mwake onjezani nokha chilengezocho mu Postulo."
+  },
+  "reviewHint": {
+    "message": "Izi ndi zimene zawerengedwa patsambali. Konzani chilichonse chimene chalakwika. Postulo yanu imafunsidwa kokha ngati ili nacho kale chilengezochi, malinga ndi adilesi, mutu ndi kampani zimene zawerengedwa; tsambalo ndi zimene mwakonza zimapita mukazitumiza."
+  },
+  "notConnected": {
+    "message": "Simunalumikizane ndi Postulo iliyonse pakali pano: zimene mukujambula zimasungidwa mu brauzayi."
+  },
+  "keep": {
+    "message": "Sungani mu brauzayi"
+  },
+  "kept": {
+    "message": "Chasungidwa mu brauzayi. Chitumizeni ku Postulo mukakonzeka."
+  },
+  "storageFull": {
+    "message": "Malo osungira a Postulo mu brauzayi adzaza. Tumizani kapena fufutani zojambulidwa zina, kenako yesaninso."
+  },
+  "alreadyKept": {
+    "message": "Munasunga kale tsambali ndipo simunalitumize: iyi ndi vesheni yanu."
+  },
+  "nothingRead": {
+    "message": "Palibe chimene chinatha kuwerengedwa patsambali. Lembani zimene mukudziwa. Postulo yanu imafunsidwa kokha ngati ili nayo kale adilesi ya tsambali; zimene mwalemba zimapita mukazitumiza."
+  },
+  "waiting": {
+    "message": "Sikutheka kufikira Postulo pakali pano. Chasungidwa mu brauzayi ndipo chitumizidwa Postulo ikangoyankha."
+  },
+  "waitingOffline": {
+    "message": "Batani loyesera layatsidwa, choncho chikudikira mu brauzayi. Chidzapita batanilo likazimitsidwa."
+  },
+  "waitingAccount": {
+    "message": "Chasungidwa mu brauzayi ndipo chidzatumizidwa zimenezo zikakonzedwa."
+  },
+  "sendNeedsSetup": {
+    "message": "Chasungidwa mu brauzayi, kuti chidzatumizidwe Postulo yanu ikakonzekeretsedwa."
+  },
+  "capturesTitle": {
+    "message": "Zojambulidwa zimene zili mu brauzayi"
+  },
+  "capturesIntro": {
+    "message": "Zilengezo zimene mwajambula, zosungidwa pano mpaka zitafika ku Postulo yanu. Zimene mwatumiza zimapita zikangotheka kufikira Postulo."
+  },
+  "nothingKept": {
+    "message": "Palibe chimene chasungidwa mu brauzayi."
+  },
+  "sendAll": {
+    "message": "Tumizani zonse zimene sizinatumizidwe"
+  },
+  "clearSent": {
+    "message": "Chotsani zimene zatumizidwa"
+  },
+  "holdBack": {
+    "message": "Chisungeni pano m’malo mwake"
+  },
+  "deleteConfirm": {
+    "message": "Kodi mufufute chojambulidwachi? Sichinafike ku Postulo, choncho chili pano pokha."
+  },
+  "offlineLabel": {
+    "message": "Chitani ngati kuti Postulo siikufikirika"
+  },
+  "offlineHint": {
+    "message": "Yoyesera. Ikayatsidwa, palibe chimene chimatumizidwa: zojambulidwa zimadikira mu brauzayi monga momwe zikanachitira Postulo ikanakhala siikugwira ntchito, ndipo zimapita ikazimitsidwa."
+  },
+  "offlineOn": {
+    "message": "Batani loyesera layatsidwa: palibe chimene chimatumizidwa ku Postulo."
+  },
+  "offlineOff": {
+    "message": "Batani loyesera lazimitsidwa: zimene zikudikira zikupita ku Postulo tsopano."
+  },
+  "logCleared": {
+    "message": "Logi ilibe kanthu."
+  },
+  "logHint": {
+    "message": "Zimene chowonjezerachi chachita, kuti mudziwe chifukwa chimene china chake sichinagwire ntchito. Ilibe tokeni iliyonse ndiponso ilibe kanthu kochokera m’masamba."
+  },
+  "postingsFound": {
+    "message": "Tsambali lili ndi zilengezo $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "tickHint": {
+    "message": "Chongani zimene mukufuna kusunga. Chilichonse chimakhala chojambulidwa chakechake, chimene Postulo imachiwerenganso."
+  },
+  "keptMany": {
+    "message": "Zojambulidwa $COUNT$ zasungidwa mu brauzayi.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentMany": {
+    "message": "Zojambulidwa $COUNT$ zatumizidwa kuti ziunikidwe.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refusedSome": {
+    "message": "Zokwana $COUNT$ zakanidwa; mndandanda wa zojambulidwa umanena chifukwa chake.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownListing": {
+    "message": "Chinajambulidwa kale: chili m’zilengezo zanu kuyambira $WHEN$ ngati $TITLE$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      },
+      "title": {
+        "content": "$2"
+      }
+    }
+  },
+  "knownCapture": {
+    "message": "Chikudikira kale kuunikidwa mu Postulo, kuyambira $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownSimilar": {
+    "message": "Pali kale chilengezo chokhala ndi mutuwu pa kampaniyi: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownOpen": {
+    "message": "Chitsegulireni mu Postulo"
+  },
+  "pictureOffer": {
+    "message": "Postulo ingathe kusunga chithunzi cha tsamba lonse monga momwe mukulionera, kaya mwalowa kapena ayi. Kodi mutumize chimodzi?"
+  },
+  "pictureSent": {
+    "message": "Chithunzicho chatumizidwa."
+  },
+  "pictureNotKept": {
+    "message": "Postulo siinasunge chithunzicho. Chojambulidwacho sichinakhudzidwe."
+  },
+  "pictureTooBig": {
+    "message": "Tsambali ndi lalikulu kwambiri moti silingatumizidwe ngati chithunzi."
+  },
+  "pictureFailed": {
+    "message": "Sikunatheke kupanga chithunzi cha tsambali. Kodi likadali lomwe munajambula?"
+  },
+  "languageHint": {
+    "message": "Chilankhulo chilichonse kupatula Chingerezi ndi chosamalizidwa chimene palibe wolankhula amene wachiunika pakali pano. Zimayamba kugwira ntchito nthawi yomweyo, popanda Sungani."
+  },
+  "savedOtherAddress": {
+    "message": "Zasungidwa. Zojambulidwa $COUNT$ zimadikira adilesi inayo: zitumizeninso kuchokera pa Zojambulidwa zimene zili mu brauzayi.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "forgotten": {
+    "message": "Zaiwalidwa. Brauzayi ilibenso adilesi kapena tokeni. Zojambulidwa zasungidwa, ndipo palibe chimene chidzatumizidwa."
+  },
+  "fillTokenLabel": {
+    "message": "Tokeni yodzazira mafomu (yosakakamiza)"
+  },
+  "fillTokenHint": {
+    "message": "Tokeni yachiwiri imene ingawerenge tsatanetsatane wanu, kuti idzaze fomu ya patsamba limene mukuona. Mukasiya malowa opanda kanthu, chowonjezerachi sichingadzaze mafomu. Imagwiritsidwa ntchito mukadina batani pokha, ndipo imasungidwa pa chipangizochi chokha."
+  },
+  "fillHint": {
+    "message": "Imaika dzina lanu ndi imelo yanu m’malo olembapo opanda kanthu amene ikuwazindikira, ndipo imawaika chizindikiro. Palibe chimene chimatumizidwa: inu mumawerenga ndi kutumiza nokha."
+  },
+  "filled": {
+    "message": "Malo olembapo $COUNT$ adzazidwa, ndipo azunguliridwa ndi mzere wabuluu. Awerengeni, kenako tumizani nokha fomuyo.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filledNothing": {
+    "message": "Palibe chimene chazindikirika pano ngati malo olembapo oti adzazidwe, kapena malo onse olembapo anali kale ndi kanthu."
+  },
+  "fillLeft": {
+    "message": "Zasiyidwira inu: $FIELDS$",
+    "placeholders": {
+      "fields": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerOnline": {
+    "message": "Postulo ikuyankha"
+  },
+  "reviewHeading": {
+    "message": "Zofunika kuunikidwa"
+  },
+  "settings": {
+    "message": "Makonzedwe"
+  },
+  "setUp": {
+    "message": "Konzekeretsani"
+  },
+  "capture": {
+    "message": "Jambulani chilengezochi"
+  },
+  "addListing": {
+    "message": "Onjezani chilengezo"
+  },
+  "review": {
+    "message": "Unikani mu Postulo"
+  },
+  "reading": {
+    "message": "Ikuwerenga tsamba…"
+  },
+  "sending": {
+    "message": "Zikutumizidwa ku Postulo…"
+  },
+  "readBy": {
+    "message": "Zawerengedwa ndi $SOURCE$",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "Chilengezo chopanda mutu"
+  },
+  "optionsTitle": {
+    "message": "Makonzedwe a Postulo"
+  },
+  "instanceLabel": {
+    "message": "Postulo yanu"
+  },
+  "tokenLabel": {
+    "message": "Tokeni ya API"
+  },
+  "save": {
+    "message": "Sungani"
+  },
+  "test": {
+    "message": "Yesani"
+  },
+  "answered": {
+    "message": "Postulo yayankha $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "Tumizani kuti ziunikidwe"
+  },
+  "stateKept": {
+    "message": "Sizinatumizidwe"
+  },
+  "stateWaiting": {
+    "message": "Zikudikira Postulo"
+  },
+  "stateSent": {
+    "message": "Zatumizidwa"
+  },
+  "stateRefused": {
+    "message": "Zakanidwa"
+  },
+  "tryNow": {
+    "message": "Yesani tsopano"
+  },
+  "troubleshooting": {
+    "message": "Kuyesa ndi kuthetsa mavuto"
+  },
+  "downloadLog": {
+    "message": "Tsitsani logi"
+  },
+  "clearLog": {
+    "message": "Chotsani zonse mu logi"
+  },
+  "delete": {
+    "message": "Fufutani"
+  },
+  "edit": {
+    "message": "Konzani"
+  },
+  "fieldTitle": {
+    "message": "Dzina la ntchito"
+  },
+  "fieldCompany": {
+    "message": "Kampani"
+  },
+  "fieldLocation": {
+    "message": "Malo"
+  },
+  "fieldRemote": {
+    "message": "Kagwiridwe ka ntchito"
+  },
+  "fieldEmployment": {
+    "message": "Mtundu wa ntchito"
+  },
+  "fieldSalaryFrom": {
+    "message": "Malipiro kuyambira"
+  },
+  "fieldSalaryTo": {
+    "message": "Malipiro mpaka"
+  },
+  "fieldCurrency": {
+    "message": "Mtundu wa ndalama"
+  },
+  "fieldPeriod": {
+    "message": "Nyengo"
+  },
+  "fieldCloses": {
+    "message": "Tsiku lotseka"
+  },
+  "fieldDescription": {
+    "message": "Mafotokozedwe"
+  },
+  "remoteOnsite": {
+    "message": "Kuntchito"
+  },
+  "remoteHybrid": {
+    "message": "Kophatikiza"
+  },
+  "remoteRemote": {
+    "message": "Kutali"
+  },
+  "employmentFullTime": {
+    "message": "Ntchito ya nthawi zonse"
+  },
+  "employmentPartTime": {
+    "message": "Ntchito ya maola ochepa"
+  },
+  "employmentContract": {
+    "message": "Ntchito ya kontilakiti"
+  },
+  "employmentFreelance": {
+    "message": "Ntchito yodziimira"
+  },
+  "employmentInternship": {
+    "message": "Maphunziro a pantchito"
+  },
+  "employmentApprenticeship": {
+    "message": "Kuphunzira luso la ntchito"
+  },
+  "periodYear": {
+    "message": "Pa chaka"
+  },
+  "periodMonth": {
+    "message": "Pa mwezi"
+  },
+  "periodDay": {
+    "message": "Pa tsiku"
+  },
+  "periodHour": {
+    "message": "Pa ola"
+  },
+  "tickAll": {
+    "message": "Zonse"
+  },
+  "tickNone": {
+    "message": "Palibe"
+  },
+  "nothingTicked": {
+    "message": "Palibe chimene chachongedwa."
+  },
+  "knownTag": {
+    "message": "chinajambulidwa kale"
+  },
+  "pictureSend": {
+    "message": "Tumizani chithunzi"
+  },
+  "pictureSkip": {
+    "message": "Popanda chithunzi"
+  },
+  "pictureDrawing": {
+    "message": "Ikujambula tsamba…"
+  },
+  "pictureSending": {
+    "message": "Chithunzi chikutumizidwa…"
+  },
+  "languageLabel": {
+    "message": "Chilankhulo"
+  },
+  "languageFollow": {
+    "message": "Tsatirani brauza"
+  },
+  "reviewPageTitle": {
+    "message": "Kuunika chojambulidwa"
+  },
+  "forgetPostulo": {
+    "message": "Iwalani Postulo ino"
+  },
+  "fillForm": {
+    "message": "Lembani mu fomuyi"
+  },
+  "filling": {
+    "message": "Ikulemba mu fomu…"
+  }
+}

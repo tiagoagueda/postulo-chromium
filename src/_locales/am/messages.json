@@ -1,1 +1,583 @@
-{}
+{
+  "extensionDescription": {
+    "message": "እየተመለከቱት ያለውን የሥራ ማስታወቂያ ይቅረጹ፣ በአሳሽዎ ውስጥ ያስቀምጡት፣ እርስዎ ሲፈልጉም ለግምገማ ወደ የራስዎ Postulo ይላኩት። ምንም ነገር ወደ ሌላ ቦታ አይሄድም።"
+  },
+  "actionTitle": {
+    "message": "ይህን ማስታወቂያ በPostulo ውስጥ ይቅረጹ"
+  },
+  "postuloUnreachable": {
+    "message": "Postulo ሊደረስበት አይችልም: የሚልኩት Postulo ምላሽ እስኪሰጥ ድረስ በዚህ አሳሽ ውስጥ ይጠብቃል።"
+  },
+  "footerSlow": {
+    "message": "Postulo ምላሽ ለመስጠት እየዘገየ ነው"
+  },
+  "waitingInPostulo": {
+    "message": "በPostulo ውስጥ ግምገማ በመጠባበቅ ላይ"
+  },
+  "nothingWaiting": {
+    "message": "ግምገማ የሚጠብቅ ምንም የለም።"
+  },
+  "lastListed": {
+    "message": "Postulo ለመጨረሻ ጊዜ እንደዘረዘራቸው፣ በ$WHEN$።",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "capturesOfPosting": {
+    "message": "የዚህ ማስታወቂያ ቀረጻዎች: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "waitingForReview": {
+    "message": "ግምገማ በመጠባበቅ ላይ: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureHint": {
+    "message": "ገጹ እዚህ፣ በአሳሽዎ ውስጥ ይነበባል። Postulo ከተዘጋጀ በኋላ የሚጠየቀው የገጹን ማስታወቂያዎች አስቀድሞ ይዞ እንደሆነ ብቻ ነው፣ በአድራሻቸው፣ በርዕሳቸው እና በኩባንያቸው፤ ገጹ የሚላከው እርስዎ ሲልኩት ነው።"
+  },
+  "allowing": {
+    "message": "ቅጥያው ወደ Postulo እንዲደርስ በመፍቀድ ላይ…"
+  },
+  "noPermission": {
+    "message": "ወደ Postulo ለመድረስ ፈቃድ ከሌለ ምንም ሊላክ አይችልም።"
+  },
+  "captured": {
+    "message": "ተቀርጿል። ወደ ማስታወቂያዎችዎ ከመግባቱ በፊት ይገምግሙት።"
+  },
+  "instanceHint": {
+    "message": "የሚከፍቱበት አድራሻ። በዚህ ማሽን ላይ ካልሆነ በስተቀር https።"
+  },
+  "tokenHint": {
+    "message": "በPostulo ውስጥ በ$PATH$ ስር የተፈጠረ፣ የ$SCOPE$ ወሰን ብቻ ያለው። በዚህ መሣሪያ ላይ ብቻ ይቀመጣል፣ በአሳሽ መለያ በኩል በጭራሽ አይመሳሰልም።",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "scope": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenPath": {
+    "message": "ቅንብሮች → የAPI ቶከኖች"
+  },
+  "shortcutHint": {
+    "message": "አዝራሩን ወይም $SHORTCUT$ መጫን እየተመለከቱት ያለውን ገጽ እዚሁ በአሳሹ ውስጥ ያነባል። እርስዎ እስኪጠይቁ ድረስ ምንም ገጽ አይነበብም፣ ከራስዎ Postulo በስተቀር ምንም ወደ ሌላ ቦታ አይሄድም: Postulo ማስታወቂያውን አስቀድሞ ይዞ እንደሆነ በአድራሻው፣ በርዕሱ እና በኩባንያው ይጠየቃል፣ ገጹም የሚላክለት እርስዎ ሲፈቅዱ ነው።",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenMissing": {
+    "message": "Postulo ያሳየዎትን ቶከን ይለጥፉ።"
+  },
+  "saved": {
+    "message": "ተቀምጧል። አዝራሩ ከአሁን በኋላ ገጾችን ወደ $HOST$ ይልካል።",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedNoPermission": {
+    "message": "ተቀምጧል፣ ነገር ግን አሳሹ ወደዚያ ለመድረስ ፈቃድ አልሰጠም፤ በቅጥያው ፈቃዶች ውስጥ ይፍቀዱት።"
+  },
+  "asking": {
+    "message": "ይህ ቶከን የማን እንደሆነ Postulo በመጠየቅ ላይ…"
+  },
+  "addressRefused": {
+    "message": "ወደዚያ አድራሻ ለመድረስ ፈቃድ አልተሰጠም።"
+  },
+  "tokenIs": {
+    "message": "ቶከን «$NAME$» ለ$OWNER$።",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "ቶከን «$NAME$» ለ$OWNER$ ($SCOPES$)።",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "lacksCaptures": {
+    "message": "የcaptures ወሰን ስለሌለው መቅረጽ አይችልም።"
+  },
+  "noCredentialsInAddress": {
+    "message": "የተጠቃሚ ስሙን እና የይለፍ ቃሉን ከአድራሻው ውስጥ ያውጡ: በጭራሽ አይገናኝም፣ የይለፍ ቃሉም በብቅ ባዩ መስኮት ውስጥ ይታያል።"
+  },
+  "tokenTooWide": {
+    "message": "ይህ ቶከን እነዚህንም ማድረግ ይችላል: $SCOPES$። ቅጥያው የሚያስፈልገው የcaptures ወሰን ብቻ ነው: ያንን ወሰን ብቻ የያዘ ቶከን ይፍጠሩ፣ ይህንንም ይሻሩ።",
+    "placeholders": {
+      "scopes": {
+        "content": "$1"
+      }
+    }
+  },
+  "permissionRefused": {
+    "message": "የPostulo አድራሻ ስላልተፈቀደ ምንም አልተላከም። ቀረጻው ተቀምጦ ይጠብቃል: አድራሻውን ይፍቀዱ እና «ይላኩ» የሚለውን እንደገና ይጫኑ።"
+  },
+  "enterAddress": {
+    "message": "የPostulo አድራሻዎን ያስገቡ።"
+  },
+  "notAnAddress": {
+    "message": "ያ የድር አድራሻ አይመስልም።"
+  },
+  "httpsOnly": {
+    "message": "በራስዎ ማሽን ላይ ላልሆነ ማንኛውም ነገር https ይጠቀሙ: ቶከኑ ከእያንዳንዱ ጥያቄ ጋር ይጓዛል።"
+  },
+  "tokenRefused": {
+    "message": "Postulo ይህን ቶከን አይቀበልም። በ$PATH$ ስር ያረጋግጡት።",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "ይህ ቶከን ለመቅረጽ አልተፈቀደለትም።"
+  },
+  "tooMany": {
+    "message": "በአጭር ጊዜ ውስጥ በጣም ብዙ ቀረጻዎች። አንድ ደቂቃ ቆይተው እንደገና ይሞክሩ።"
+  },
+  "noTab": {
+    "message": "የሚነበብ ትር የለም።"
+  },
+  "notWebPage": {
+    "message": "መቅረጽ የሚቻለው የድር ገጾችን ብቻ ነው።"
+  },
+  "unreadable": {
+    "message": "ገጹ ሊነበብ አልቻለም። አንዳንድ ገጾች ቅጥያዎችን ያግዳሉ።"
+  },
+  "notPostulo": {
+    "message": "ያ አድራሻ ምላሽ ሰጥቷል፣ ግን እንደ Postulo አይደለም። አድራሻውን፣ እንዲሁም ከፊቱ ያለ ማንኛውንም የመግቢያ ገጽ ያረጋግጡ።"
+  },
+  "addressTooLong": {
+    "message": "የዚህ ገጽ አድራሻ ከ«#» በኋላ ያለው ክፍል ሳይቆጠር እንኳ Postulo ከሚቀበለው በላይ ረጅም ስለሆነ ቀረጻው አልተላከም። በምትኩ ማስታወቂያውን በPostulo ውስጥ በእጅ ያክሉ።"
+  },
+  "reviewHint": {
+    "message": "ይህ ከገጹ የተነበበው ነው። የተሳሳተ ማንኛውንም ነገር ያርሙ። Postulo የሚጠየቀው ይህን ማስታወቂያ አስቀድሞ ይዞ እንደሆነ ብቻ ነው፣ በተነበበው አድራሻ፣ ርዕስ እና ኩባንያ፤ ገጹ እና እርማቶችዎ የሚላኩት እርስዎ ሲልኩት ነው።"
+  },
+  "notConnected": {
+    "message": "ገና ከPostulo ጋር አልተገናኘም: የሚቀርጹት በዚህ አሳሽ ውስጥ ይቀመጣል።"
+  },
+  "keep": {
+    "message": "በዚህ አሳሽ ውስጥ ያቆዩ"
+  },
+  "kept": {
+    "message": "በዚህ አሳሽ ውስጥ ተቀምጧል። ሲዘጋጁ ወደ Postulo ይላኩት።"
+  },
+  "storageFull": {
+    "message": "የዚህ አሳሽ ማከማቻ ለPostulo ሞልቷል። አንዳንድ ቀረጻዎችን ይላኩ ወይም ይሰርዙ፣ ከዚያ እንደገና ይሞክሩ።"
+  },
+  "alreadyKept": {
+    "message": "ይህን ገጽ አስቀድመው አስቀምጠውታል፣ ግን አልላኩትም: ይህ የእርስዎ ስሪት ነው።"
+  },
+  "nothingRead": {
+    "message": "ከዚህ ገጽ ምንም ሊነበብ አልቻለም። የሚያውቁትን ይሙሉ። Postulo የሚጠየቀው የገጹን አድራሻ አስቀድሞ ይዞ እንደሆነ ብቻ ነው፤ የሚሞሉት የሚላከው እርስዎ ሲልኩት ነው።"
+  },
+  "waiting": {
+    "message": "Postulo አሁን ሊደረስበት አይችልም። በዚህ አሳሽ ውስጥ ተቀምጧል፣ Postulo ምላሽ እንደሰጠ ወዲያውኑ ይላካል።"
+  },
+  "waitingOffline": {
+    "message": "የሙከራ ማብሪያው በርቷል፣ ስለዚህ በዚህ አሳሽ ውስጥ ይጠብቃል። ማብሪያው ሲጠፋ ይላካል።"
+  },
+  "waitingAccount": {
+    "message": "በዚህ አሳሽ ውስጥ ተቀምጧል፣ ያ ሲስተካከል ይላካል።"
+  },
+  "sendNeedsSetup": {
+    "message": "በዚህ አሳሽ ውስጥ ተቀምጧል፣ Postulo ከተዘጋጀ በኋላ ይላካል።"
+  },
+  "capturesTitle": {
+    "message": "በዚህ አሳሽ ውስጥ ያሉ ቀረጻዎች"
+  },
+  "capturesIntro": {
+    "message": "የቀረጿቸው ማስታወቂያዎች፣ ወደ Postulo እስኪደርሱ ድረስ እዚህ የተቀመጡ። የሚልኩት Postulo ሊደረስበት እንደቻለ ወዲያውኑ ይላካል።"
+  },
+  "nothingKept": {
+    "message": "በዚህ አሳሽ ውስጥ ምንም የተቀመጠ የለም።"
+  },
+  "sendAll": {
+    "message": "ያልተላኩትን ሁሉ ይላኩ"
+  },
+  "clearSent": {
+    "message": "የተላኩትን ያጽዱ"
+  },
+  "holdBack": {
+    "message": "በምትኩ እዚህ ያቆዩት"
+  },
+  "deleteConfirm": {
+    "message": "ይህን ቀረጻ ይሰርዙ? ወደ Postulo ስላልደረሰ ያለው እዚህ ብቻ ነው።"
+  },
+  "offlineLabel": {
+    "message": "Postulo ሊደረስበት እንደማይችል አድርገው ይስሩ"
+  },
+  "offlineHint": {
+    "message": "ለሙከራ። ይህ በርቶ እያለ ምንም አይላክም: ቀረጻዎች Postulo ቢቋረጥ እንደሚሆነው ልክ በዚህ አሳሽ ውስጥ ይጠብቃሉ፣ ሲጠፋም ይላካሉ።"
+  },
+  "offlineOn": {
+    "message": "የሙከራ ማብሪያው በርቷል: ወደ Postulo ምንም አይላክም።"
+  },
+  "offlineOff": {
+    "message": "የሙከራ ማብሪያው ጠፍቷል: የሚጠብቀው አሁን ወደ Postulo ይላካል።"
+  },
+  "logCleared": {
+    "message": "ምዝግብ ማስታወሻው ባዶ ነው።"
+  },
+  "logHint": {
+    "message": "አንድ ነገር ለምን እንዳልሠራ ለማወቅ ቅጥያው ያደረገው። ምንም ቶከን ወይም ከገጾቹ ምንም ነገር አይይዝም።"
+  },
+  "postingsFound": {
+    "message": "ይህ ገጽ $COUNT$ ማስታወቂያዎችን ይዘረዝራል።",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "tickHint": {
+    "message": "መቀመጥ የሚገባቸውን ምልክት ያድርጉባቸው። እያንዳንዱ የራሱ ቀረጻ ይሆናል፣ Postulo በድጋሚ ያነበዋል።"
+  },
+  "keptMany": {
+    "message": "$COUNT$ ቀረጻዎች በዚህ አሳሽ ውስጥ ተቀምጠዋል።",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentMany": {
+    "message": "$COUNT$ ቀረጻዎች ለግምገማ ተልከዋል።",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refusedSome": {
+    "message": "$COUNT$ ውድቅ ተደርገዋል፤ የቀረጻዎች ዝርዝሩ ምክንያቱን ይገልጻል።",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownListing": {
+    "message": "ከዚህ በፊት ተቀርጿል: ከ$WHEN$ ጀምሮ በማስታወቂያዎችዎ ውስጥ በ«$TITLE$» ስም አለ።",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      },
+      "title": {
+        "content": "$2"
+      }
+    }
+  },
+  "knownCapture": {
+    "message": "ከ$WHEN$ ጀምሮ በPostulo ውስጥ ግምገማ በመጠባበቅ ላይ ነው።",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownSimilar": {
+    "message": "በዚህ ኩባንያ ይህ ርዕስ ያለው ማስታወቂያ አለ: $TITLE$።",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownOpen": {
+    "message": "በPostulo ውስጥ ይክፈቱት"
+  },
+  "pictureOffer": {
+    "message": "Postulo እርስዎ እንደሚያዩት የሙሉውን ገጽ ምስል፣ ገብተውም ይሁን ሳይገቡ፣ ማስቀመጥ ይችላል። ይላክ?"
+  },
+  "pictureSent": {
+    "message": "ምስሉ ተልኳል።"
+  },
+  "pictureNotKept": {
+    "message": "Postulo ምስሉን አላስቀመጠም። ቀረጻው ራሱ አልተነካም።"
+  },
+  "pictureTooBig": {
+    "message": "ገጹ እንደ ምስል ለመላክ በጣም ትልቅ ነው።"
+  },
+  "pictureFailed": {
+    "message": "ገጹ ሊሣል አልቻለም። አሁንም የቀረጹት ያው ገጽ ነው?"
+  },
+  "languageHint": {
+    "message": "ከእንግሊዝኛ በስተቀር እያንዳንዱ ቋንቋ ገና ማንም ተናጋሪ ያልገመገመው ረቂቅ ነው። «ያስቀምጡ» ሳያስፈልግ ወዲያውኑ ተግባራዊ ይሆናል።"
+  },
+  "savedOtherAddress": {
+    "message": "ተቀምጧል። $COUNT$ ቀረጻዎች ወደ ሌላው አድራሻ ለመላክ ይጠብቁ ነበር: ከ«በዚህ አሳሽ ውስጥ ያሉ ቀረጻዎች» እንደገና ይላኩዋቸው።",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "forgotten": {
+    "message": "ተረስቷል። ይህ አሳሽ ከአሁን በኋላ አድራሻም ሆነ ቶከን አይይዝም። ቀረጻዎቹ ተቀምጠዋል፣ ግን አንዳቸውም አይላኩም።"
+  },
+  "fillTokenLabel": {
+    "message": "ቅጾችን ለመሙላት የሚያገለግል ቶከን (አማራጭ)"
+  },
+  "fillTokenHint": {
+    "message": "እየተመለከቱት ባለው ገጽ ላይ ያለውን ቅጽ ለመሙላት ዝርዝሮችዎን ሊያነብ የሚችል ሁለተኛ ቶከን። ባዶ ከተተወ ቅጥያው ቅጾችን መሙላት አይችልም። ጥቅም ላይ የሚውለው አዝራሩን ሲጫኑ ብቻ ነው፣ የሚቀመጠውም በዚህ መሣሪያ ላይ ብቻ ነው።"
+  },
+  "fillHint": {
+    "message": "ስምዎን እና ኢሜይልዎን በሚያውቃቸው ባዶ መስኮች ውስጥ ያስገባል፣ ምልክትም ያደርግባቸዋል። ምንም አይላክም: እርስዎ አንብበው እራስዎ ይልኩታል።"
+  },
+  "filled": {
+    "message": "$COUNT$ መስኮች ተሞልተዋል፣ በሰማያዊ ዝርዝር መስመር ምልክት ተደርጎባቸዋል። አንብበዋቸው ቅጹን እራስዎ ይላኩ።",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filledNothing": {
+    "message": "እዚህ ምንም ነገር እንደሚሞላ መስክ አልታወቀም፣ ወይም እያንዳንዱ መስክ አስቀድሞ የሆነ ነገር ይዟል።"
+  },
+  "fillLeft": {
+    "message": "ለእርስዎ የቀሩ: $FIELDS$",
+    "placeholders": {
+      "fields": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerOnline": {
+    "message": "Postulo ምላሽ ይሰጣል"
+  },
+  "reviewHeading": {
+    "message": "ግምገማ ያስፈልጋል"
+  },
+  "settings": {
+    "message": "ቅንብሮች"
+  },
+  "setUp": {
+    "message": "ያዘጋጁት"
+  },
+  "capture": {
+    "message": "ይህን ማስታወቂያ ይቅረጹ"
+  },
+  "addListing": {
+    "message": "ማስታወቂያ ያክሉ"
+  },
+  "review": {
+    "message": "በPostulo ይገምግሙ"
+  },
+  "reading": {
+    "message": "ገጹን በማንበብ ላይ…"
+  },
+  "sending": {
+    "message": "ወደ Postulo በመላክ ላይ…"
+  },
+  "readBy": {
+    "message": "በ$SOURCE$ ተነቧል",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "ርዕስ የሌለው ማስታወቂያ"
+  },
+  "optionsTitle": {
+    "message": "የPostulo ቅንብሮች"
+  },
+  "instanceLabel": {
+    "message": "የእርስዎ Postulo"
+  },
+  "tokenLabel": {
+    "message": "የAPI ቶከን"
+  },
+  "save": {
+    "message": "ያስቀምጡ"
+  },
+  "test": {
+    "message": "ይሞክሩ"
+  },
+  "answered": {
+    "message": "Postulo $STATUS$ መልሷል።",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "ለግምገማ ይላኩ"
+  },
+  "stateKept": {
+    "message": "አልተላከም"
+  },
+  "stateWaiting": {
+    "message": "Postuloን በመጠባበቅ ላይ"
+  },
+  "stateSent": {
+    "message": "ተልኳል"
+  },
+  "stateRefused": {
+    "message": "ተቀባይነት አላገኘም"
+  },
+  "tryNow": {
+    "message": "አሁን ይሞክሩ"
+  },
+  "troubleshooting": {
+    "message": "ሙከራ እና ችግር መፍቻ"
+  },
+  "downloadLog": {
+    "message": "ምዝግብ ማስታወሻውን ያውርዱ"
+  },
+  "clearLog": {
+    "message": "ምዝግብ ማስታወሻውን ያጽዱ"
+  },
+  "delete": {
+    "message": "ይሰርዙ"
+  },
+  "edit": {
+    "message": "ያርትዑ"
+  },
+  "fieldTitle": {
+    "message": "የሥራ መደብ"
+  },
+  "fieldCompany": {
+    "message": "ኩባንያ"
+  },
+  "fieldLocation": {
+    "message": "አካባቢ"
+  },
+  "fieldRemote": {
+    "message": "የሥራ ሁኔታ"
+  },
+  "fieldEmployment": {
+    "message": "የቅጥር ዓይነት"
+  },
+  "fieldSalaryFrom": {
+    "message": "ደመወዝ ከ"
+  },
+  "fieldSalaryTo": {
+    "message": "ደመወዝ እስከ"
+  },
+  "fieldCurrency": {
+    "message": "ምንዛሪ"
+  },
+  "fieldPeriod": {
+    "message": "ጊዜ"
+  },
+  "fieldCloses": {
+    "message": "የማብቂያ ቀን"
+  },
+  "fieldDescription": {
+    "message": "መግለጫ"
+  },
+  "remoteOnsite": {
+    "message": "በሥራ ቦታ"
+  },
+  "remoteHybrid": {
+    "message": "ድብልቅ"
+  },
+  "remoteRemote": {
+    "message": "ከርቀት"
+  },
+  "employmentFullTime": {
+    "message": "ሙሉ ጊዜ"
+  },
+  "employmentPartTime": {
+    "message": "የትርፍ ጊዜ"
+  },
+  "employmentContract": {
+    "message": "ውል"
+  },
+  "employmentFreelance": {
+    "message": "ፍሪላንስ"
+  },
+  "employmentInternship": {
+    "message": "የሥራ ልምምድ"
+  },
+  "employmentApprenticeship": {
+    "message": "የሙያ ሥልጠና"
+  },
+  "periodYear": {
+    "message": "በዓመት"
+  },
+  "periodMonth": {
+    "message": "በወር"
+  },
+  "periodDay": {
+    "message": "በቀን"
+  },
+  "periodHour": {
+    "message": "በሰዓት"
+  },
+  "tickAll": {
+    "message": "ሁሉም"
+  },
+  "tickNone": {
+    "message": "ምንም"
+  },
+  "nothingTicked": {
+    "message": "ምንም ምልክት አልተደረገም።"
+  },
+  "knownTag": {
+    "message": "ከዚህ በፊት ተቀርጿል"
+  },
+  "pictureSend": {
+    "message": "ምስሉን ይላኩ"
+  },
+  "pictureSkip": {
+    "message": "ያለ ምስል"
+  },
+  "pictureDrawing": {
+    "message": "ገጹን በመሳል ላይ…"
+  },
+  "pictureSending": {
+    "message": "ምስሉን በመላክ ላይ…"
+  },
+  "languageLabel": {
+    "message": "ቋንቋ"
+  },
+  "languageFollow": {
+    "message": "የአሳሹን ይከተሉ"
+  },
+  "reviewPageTitle": {
+    "message": "ቀረጻ ይገምግሙ"
+  },
+  "forgetPostulo": {
+    "message": "ይህን Postulo ይርሱ"
+  },
+  "fillForm": {
+    "message": "ይህን ቅጽ ይሙሉ"
+  },
+  "filling": {
+    "message": "ቅጹን በመሙላት ላይ…"
+  }
+}
