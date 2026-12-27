@@ -45,6 +45,7 @@ OUT = HERE / "src" / "lib" / "languages.js"
 SPELLED = {
     "en-GB": ("en", "en"),
     "en-CA": ("en_CA", "en-CA"),
+    "en-US": ("en_US", "en-US"),
     "es-MX": ("es_MX", "es-MX"),
     "fr-FR": ("fr", "fr"),
     "fr-CA": ("fr_CA", "fr-CA"),
