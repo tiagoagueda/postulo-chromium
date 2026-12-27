@@ -1,1 +1,583 @@
-{}
+{
+  "extensionDescription": {
+    "message": "Qabo xayaysiiska shaqo ee aad eegayso, ku hay biraawsarkaaga, oo u dir Postulo-gaaga si loo eego marka aad tiraahdo. Waxba meel kale uma tagaan."
+  },
+  "actionTitle": {
+    "message": "Ku qabo xayaysiiskan shaqo Postulo"
+  },
+  "postuloUnreachable": {
+    "message": "Postulo lama gaari karo: waxa aad dirto waxay ku sugayaan biraawsarkan ilaa uu ka jawaabo."
+  },
+  "footerSlow": {
+    "message": "Postulo wuu ku daahayaa jawaabta"
+  },
+  "waitingInPostulo": {
+    "message": "Wuxuu sugayaa dib u eegis gudaha Postulo"
+  },
+  "nothingWaiting": {
+    "message": "Waxba ma sugayaan dib u eegis."
+  },
+  "lastListed": {
+    "message": "Sidii Postulo ugu dambeysay u taxay, $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "capturesOfPosting": {
+    "message": "Qabashooyinka xayaysiiskan: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "waitingForReview": {
+    "message": "Waxay sugayaan dib u eegis: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureHint": {
+    "message": "Bogga halkan ayaa lagu akhriyaa, biraawsarkaaga gudihiisa. Postulo-gaaga, marka la dejiyo, waxaa oo keliya la weydiiyaa inuu horay u hayo xayaysiisyada bogga, cinwaankooda, magacooda iyo shirkaddooda; boggu wuxuu baxaa marka aad dirto."
+  },
+  "allowing": {
+    "message": "Waxaa kordhinta loo ogolaanayaa inay gaarto Postulo-gaaga…"
+  },
+  "noPermission": {
+    "message": "Ogolaansho la’aan aad ku gaarto Postulo-gaaga, waxba lama diri karo."
+  },
+  "captured": {
+    "message": "Waa la qabtay. Dib u eeg ka hor inta aan lagu darin xayaysiisyadaada."
+  },
+  "instanceHint": {
+    "message": "Cinwaanka aad ku furto. https, haddii aanu ku socon mashiinkan."
+  },
+  "tokenHint": {
+    "message": "Waxaa lagu sameeyaa $PATH$ gudaha Postulo, iyadoo leh baaxadda $SCOPE$ oo keliya. Waxaa lagu hayaa qalabkan oo keliya, weligiisna lagama waafajiyo akoon biraawsar.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "scope": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenPath": {
+    "message": "Dejinta → Token-nada API"
+  },
+  "shortcutHint": {
+    "message": "Riixidda badhanka, ama $SHORTCUT$, waxay akhrisaa bogga aad eegayso, halkan biraawsarka gudihiisa. Bog lama akhriyo ilaa aad codsato, waxbana meel kale uma tagaan Postulo-gaaga mooyee: waxaa la weydiiyaa inuu horay u hayo xayaysiiska, cinwaankiisa, magaciisa iyo shirkaddiisa, waxaana loo diraa bogga marka aad tiraahdo.",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenMissing": {
+    "message": "Ku dheji token-ka Postulo ku tusay."
+  },
+  "saved": {
+    "message": "Waa la kaydiyay. Badhanku hadda wuxuu bogagga u diri doonaa $HOST$.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedNoPermission": {
+    "message": "Waa la kaydiyay, laakiin biraawsarku wuu diiday ogolaanshaha lagu gaaro; ku ogolow ogolaanshayaasha kordhinta."
+  },
+  "asking": {
+    "message": "Postulo waxaa la weydiinayaa cidda token-kani yahay…"
+  },
+  "addressRefused": {
+    "message": "Ogolaanshaha lagu gaaro cinwaankaas waa la diiday."
+  },
+  "tokenIs": {
+    "message": "Token-ka “$NAME$” ee $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Token-ka “$NAME$” ee $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "lacksCaptures": {
+    "message": "Wuxuu ka maqan yahay baaxadda captures, sidaa darteed wax ma qaban karo."
+  },
+  "noCredentialsInAddress": {
+    "message": "Magaca isticmaalaha iyo erayga sirta ah ka saar cinwaanka: weligiis isku ma xirmi lahaa, erayga sirta ahna waxaa lagu muujin lahaa daaqadda soo booda."
+  },
+  "tokenTooWide": {
+    "message": "Token-kani wuxuu sidoo kale samayn karaa: $SCOPES$. Kordhintu waxay u baahan tahay baaxadda captures oo keliya: samee token leh baaxaddaas oo keliya, kanna baaji.",
+    "placeholders": {
+      "scopes": {
+        "content": "$1"
+      }
+    }
+  },
+  "permissionRefused": {
+    "message": "Cinwaanka Postulo lama ogolaan, sidaa darteed waxba lama dirin. Qabashada waa la hayaa wayna sugaysaa: ogolow cinwaanka oo mar kale riix Dir."
+  },
+  "enterAddress": {
+    "message": "Geli cinwaanka Postulo-gaaga."
+  },
+  "notAnAddress": {
+    "message": "Taasi uma eka cinwaan shabakadeed."
+  },
+  "httpsOnly": {
+    "message": "Isticmaal https wax kasta oo aan ku jirin mashiinkaaga: token-ku wuxuu la socdaa weydiin kasta."
+  },
+  "tokenRefused": {
+    "message": "Postulo ma aqbalo token-kan. Ka hubi $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Token-kan looma ogola inuu wax qabto."
+  },
+  "tooMany": {
+    "message": "Qabashooyin aad u badan muddo gaaban gudaheed. Sug daqiiqad oo isku day mar kale."
+  },
+  "noTab": {
+    "message": "Ma jiro tab la akhriyo."
+  },
+  "notWebPage": {
+    "message": "Bogagga shabakadda oo keliya ayaa la qaban karaa."
+  },
+  "unreadable": {
+    "message": "Bogga lama akhriyi karin. Bogagga qaarkood waxay xannibaan kordhinnada."
+  },
+  "notPostulo": {
+    "message": "Cinwaankaas wuu jawaabay, laakiin ma aha sidii Postulo. Hubi cinwaanka, iyo bog galitaan oo kasta oo ka horreeya."
+  },
+  "addressTooLong": {
+    "message": "Cinwaanka boggan wuu ka dheer yahay inta Postulo aqbalo, xitaa iyadoon la raacin qaybta “#” ka dambeysa, sidaa darteed qabashada lama dirin. Taa beddelkeeda gacanta ugu dar xayaysiiska Postulo."
+  },
+  "reviewHint": {
+    "message": "Kani waa waxa laga akhriyay bogga. Sax wax kasta oo khaldan. Postulo-gaaga waxaa oo keliya la weydiiyaa inuu horay u hayo xayaysiiskan, cinwaanka, magaca iyo shirkadda la akhriyay; boggu iyo saxitaannadaadu waxay baxaan marka aad dirto."
+  },
+  "notConnected": {
+    "message": "Weli laguma xirin Postulo: waxa aad qabato waxaa lagu hayaa biraawsarkan."
+  },
+  "keep": {
+    "message": "Ku hay biraawsarkan"
+  },
+  "kept": {
+    "message": "Waxaa lagu hayaa biraawsarkan. U dir Postulo mar kasta oo aad diyaar tahay."
+  },
+  "storageFull": {
+    "message": "Kaydka biraawsarkan ee Postulo waa buuxsamay. Dir ama tirtir qabashooyin qaar, kadib isku day mar kale."
+  },
+  "alreadyKept": {
+    "message": "Horay ayaad boggan u haysay mana dirin: kani waa nuqulkaaga."
+  },
+  "nothingRead": {
+    "message": "Boggan waxba lagama akhriyi karin. Buuxi waxa aad taqaan. Postulo-gaaga waxaa oo keliya la weydiiyaa inuu horay u hayo cinwaanka bogga; waxa aad buuxiso waxay baxaan marka aad dirto."
+  },
+  "waiting": {
+    "message": "Postulo hadda lama gaari karo. Waxaa lagu hayaa biraawsarkan, waxaana la diraa isla marka Postulo jawaabo."
+  },
+  "waitingOffline": {
+    "message": "Furaha tijaabada waa daaran yahay, sidaa darteed wuxuu ku sugayaa biraawsarkan. Wuxuu baxaa marka furaha la damiyo."
+  },
+  "waitingAccount": {
+    "message": "Waxaa lagu hayaa biraawsarkan, waxaana la diraa marka taas la hagaajiyo."
+  },
+  "sendNeedsSetup": {
+    "message": "Waxaa lagu hayaa biraawsarkan, si loo diro marka Postulo-gaaga la dejiyo."
+  },
+  "capturesTitle": {
+    "message": "Qabashooyinka biraawsarkan"
+  },
+  "capturesIntro": {
+    "message": "Xayaysiisyada shaqo ee aad qabatay, oo halkan lagu hayo ilaa ay gaaraan Postulo-gaaga. Waxa aad dirto waxay baxaan isla marka Postulo la gaari karo."
+  },
+  "nothingKept": {
+    "message": "Waxba laguma hayo biraawsarkan."
+  },
+  "sendAll": {
+    "message": "Dir wax kasta oo aan la dirin"
+  },
+  "clearSent": {
+    "message": "Nadiifi kuwa la diray"
+  },
+  "holdBack": {
+    "message": "Taa beddelkeeda halkan ku hay"
+  },
+  "deleteConfirm": {
+    "message": "Tirtir qabashadan? Weli ma gaarin Postulo, sidaa darteed halkan oo keliya ayay ku jirtaa."
+  },
+  "offlineLabel": {
+    "message": "U dhaqan sidii Postulo aan la gaari karin"
+  },
+  "offlineHint": {
+    "message": "Tijaabo ahaan. Inta tani daaran tahay, waxba lama diro: qabashooyinku waxay ku sugayaan biraawsarkan sida ay u sugi lahaayeen marka Postulo dhacsan yahay, waxayna baxaan marka la damiyo."
+  },
+  "offlineOn": {
+    "message": "Furaha tijaabada waa daaran yahay: waxba looma diro Postulo."
+  },
+  "offlineOff": {
+    "message": "Furaha tijaabada waa dansan yahay: waxa sugayay hadda waxay u baxayaan Postulo."
+  },
+  "logCleared": {
+    "message": "Diiwaanka hawluhu waa madhan yahay."
+  },
+  "logHint": {
+    "message": "Waxa kordhintu qabatay, si loo ogaado sababta wax u shaqayn waayeen. Kuma jiro token ama wax bogagga laga keenay."
+  },
+  "postingsFound": {
+    "message": "Boggan wuxuu taxayaa $COUNT$ xayaysiis shaqo.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "tickHint": {
+    "message": "Calaamadee kuwa mudan in la hayo. Mid kastaa wuxuu noqdaa qabasho u gaar ah, oo Postulo dib u akhriyo."
+  },
+  "keptMany": {
+    "message": "$COUNT$ qabasho ayaa lagu hayaa biraawsarkan.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentMany": {
+    "message": "$COUNT$ qabasho ayaa loo diray dib u eegis.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refusedSome": {
+    "message": "$COUNT$ waa la diiday; liiska qabashooyinka ayaa sheegaya sababta.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownListing": {
+    "message": "Horay ayaa loo qabtay: xayaysiisyadaada ayuu ku jiraa tan iyo $WHEN$ isagoo ah $TITLE$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      },
+      "title": {
+        "content": "$2"
+      }
+    }
+  },
+  "knownCapture": {
+    "message": "Horay ayuu ugu sugayaa dib u eegis Postulo, tan iyo $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownSimilar": {
+    "message": "Xayaysiis shaqo oo magacan leh oo shirkaddan ah ayaa jira: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownOpen": {
+    "message": "Ku fur Postulo"
+  },
+  "pictureOffer": {
+    "message": "Postulo wuxuu hayn karaa sawirka bogga oo dhan sida aad u aragto, adigoo galay ama aan galin. Mid ma la diraa?"
+  },
+  "pictureSent": {
+    "message": "Sawirka waa la diray."
+  },
+  "pictureNotKept": {
+    "message": "Postulo ma hayn sawirka. Qabashada lafteeda wax saameyn ah kuma yeelan."
+  },
+  "pictureTooBig": {
+    "message": "Boggu aad buu u weyn yahay in sawir ahaan loo diro."
+  },
+  "pictureFailed": {
+    "message": "Bogga lama sawiri karin. Weli ma yahay kii aad qabatay?"
+  },
+  "languageHint": {
+    "message": "Luqad kasta oo aan Ingiriisi ahayn waa qabyo aan weli qof ku hadla dib u eegin. Isla markiiba ayay dhaqan gashaa, iyadoon Kaydi loo baahnayn."
+  },
+  "savedOtherAddress": {
+    "message": "Waa la kaydiyay. $COUNT$ qabasho ayaa sugayay cinwaankii kale: mar kale ka dir Qabashooyinka biraawsarkan.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "forgotten": {
+    "message": "Waa la ilaaway. Biraawsarkani mar dambe ma hayo cinwaan ama token. Qabashooyinka waa la hayaa, midna lama diri doono."
+  },
+  "fillTokenLabel": {
+    "message": "Token-ka buuxinta foomamka (ikhtiyaari)"
+  },
+  "fillTokenHint": {
+    "message": "Token labaad oo akhriyi kara faahfaahintaada, si loo buuxiyo foomka bogga aad eegayso. Ka tag madhan, kordhintuna foomam ma buuxin karto. Waxaa la isticmaalaa oo keliya marka aad riixdo badhanka, waxaana lagu hayaa qalabkan oo keliya."
+  },
+  "fillHint": {
+    "message": "Wuxuu magacaaga iyo iimaylkaaga geliyaa goobaha madhan ee uu garto, wuuna calaamadeeyaa. Waxba lama gudbiyo: adigaa akhriya oo iska dira."
+  },
+  "filled": {
+    "message": "Waxaa la buuxiyay $COUNT$ goobood, oo lagu calaamadeeyay xarriiq buluug ah. Akhri, kadib adigu foomka dir.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filledNothing": {
+    "message": "Halkan waxba looma aqoonsan goob la buuxiyo, ama goob kastaa horay ayay wax ugu jireen."
+  },
+  "fillLeft": {
+    "message": "Adiga laguu daayay: $FIELDS$",
+    "placeholders": {
+      "fields": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerOnline": {
+    "message": "Postulo wuu jawaabayaa"
+  },
+  "reviewHeading": {
+    "message": "Dib u eegis u baahan"
+  },
+  "settings": {
+    "message": "Dejinta"
+  },
+  "setUp": {
+    "message": "Habee"
+  },
+  "capture": {
+    "message": "Qabo xayaysiiskan"
+  },
+  "addListing": {
+    "message": "Ku dar xayaysiis shaqo"
+  },
+  "review": {
+    "message": "Dib ugu eeg Postulo"
+  },
+  "reading": {
+    "message": "Bogga waa la akhrinayaa…"
+  },
+  "sending": {
+    "message": "Waxaa loo dirayaa Postulo…"
+  },
+  "readBy": {
+    "message": "Waxaa akhriyay $SOURCE$",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "Xayaysiis shaqo aan magac lahayn"
+  },
+  "optionsTitle": {
+    "message": "Dejinta Postulo"
+  },
+  "instanceLabel": {
+    "message": "Postulo-gaaga"
+  },
+  "tokenLabel": {
+    "message": "Token-ka API"
+  },
+  "save": {
+    "message": "Kaydi"
+  },
+  "test": {
+    "message": "Tijaabi"
+  },
+  "answered": {
+    "message": "Postulo wuxuu ku jawaabay $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "U dir dib u eegis"
+  },
+  "stateKept": {
+    "message": "Lama dirin"
+  },
+  "stateWaiting": {
+    "message": "Sugaya Postulo"
+  },
+  "stateSent": {
+    "message": "La diray"
+  },
+  "stateRefused": {
+    "message": "La diiday"
+  },
+  "tryNow": {
+    "message": "Hadda isku day"
+  },
+  "troubleshooting": {
+    "message": "Tijaabin iyo xallinta dhibaatooyinka"
+  },
+  "downloadLog": {
+    "message": "Soo deji diiwaanka hawlaha"
+  },
+  "clearLog": {
+    "message": "Nadiifi diiwaanka hawlaha"
+  },
+  "delete": {
+    "message": "Tirtir"
+  },
+  "edit": {
+    "message": "Wax ka beddel"
+  },
+  "fieldTitle": {
+    "message": "Magaca shaqada"
+  },
+  "fieldCompany": {
+    "message": "Shirkad"
+  },
+  "fieldLocation": {
+    "message": "Meel"
+  },
+  "fieldRemote": {
+    "message": "Habka shaqada"
+  },
+  "fieldEmployment": {
+    "message": "Nooca shaqada"
+  },
+  "fieldSalaryFrom": {
+    "message": "Mushahar laga bilaabo"
+  },
+  "fieldSalaryTo": {
+    "message": "Mushahar ilaa"
+  },
+  "fieldCurrency": {
+    "message": "Nooca lacagta"
+  },
+  "fieldPeriod": {
+    "message": "Muddo"
+  },
+  "fieldCloses": {
+    "message": "Taariikhda xiritaanka"
+  },
+  "fieldDescription": {
+    "message": "Sharaxaad"
+  },
+  "remoteOnsite": {
+    "message": "Goobta shaqada"
+  },
+  "remoteHybrid": {
+    "message": "Isku-dhafan"
+  },
+  "remoteRemote": {
+    "message": "Fog"
+  },
+  "employmentFullTime": {
+    "message": "Waqti buuxa"
+  },
+  "employmentPartTime": {
+    "message": "Waqti-dhiman"
+  },
+  "employmentContract": {
+    "message": "Qandaraas"
+  },
+  "employmentFreelance": {
+    "message": "Shaqo madax-bannaan"
+  },
+  "employmentInternship": {
+    "message": "Tababar shaqo"
+  },
+  "employmentApprenticeship": {
+    "message": "Barasho farsamo"
+  },
+  "periodYear": {
+    "message": "Sannadkii"
+  },
+  "periodMonth": {
+    "message": "Bishii"
+  },
+  "periodDay": {
+    "message": "Maalintii"
+  },
+  "periodHour": {
+    "message": "Saacaddii"
+  },
+  "tickAll": {
+    "message": "Dhammaan"
+  },
+  "tickNone": {
+    "message": "Midna"
+  },
+  "nothingTicked": {
+    "message": "Waxba lama calaamadeyn."
+  },
+  "knownTag": {
+    "message": "hore loo qabtay"
+  },
+  "pictureSend": {
+    "message": "Dir sawirka"
+  },
+  "pictureSkip": {
+    "message": "Sawir la’aan"
+  },
+  "pictureDrawing": {
+    "message": "Bogga waa la sawirayaa…"
+  },
+  "pictureSending": {
+    "message": "Sawirka waa la dirayaa…"
+  },
+  "languageLabel": {
+    "message": "Luqad"
+  },
+  "languageFollow": {
+    "message": "Raac biraawsarka"
+  },
+  "reviewPageTitle": {
+    "message": "Dib u eeg qabasho"
+  },
+  "forgetPostulo": {
+    "message": "Ilow Postulo-gan"
+  },
+  "fillForm": {
+    "message": "Buuxi foomkan"
+  },
+  "filling": {
+    "message": "Foomka waa la buuxinayaa…"
+  }
+}

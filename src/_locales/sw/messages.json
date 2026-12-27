@@ -1,27 +1,27 @@
 {
   "extensionDescription": {
-    "message": "Kukamata kazi posting wewe ni kuangalia, kuweka katika browser yako, na kutuma kwa Postulo yako mwenyewe kwa ajili ya ukaguzi wakati wewe kusema hivyo. Hakuna chochote kinachokwenda mahali pengine."
+    "message": "Nasa tangazo la kazi unalolitazama, lihifadhi katika kivinjari chako, na ulitume kwa Postulo yako mwenyewe kwa ukaguzi utakaposema. Hakuna kinachokwenda mahali pengine."
   },
   "actionTitle": {
-    "message": "Soma makala hii katika Postulo"
+    "message": "Nasa tangazo hili katika Postulo"
   },
   "postuloUnreachable": {
-    "message": "Postulo hawezi kufikiwa: nini kutuma kusubiri katika browser hii mpaka majibu."
+    "message": "Postulo haifikiki: unachotuma kinasubiri katika kivinjari hiki hadi itakapojibu."
   },
   "footerOnline": {
-    "message": "Majibu ya maswali"
+    "message": "Postulo inajibu"
   },
   "footerSlow": {
-    "message": "Postulo ni mwepesi wa kujibu"
+    "message": "Postulo inachelewa kujibu"
   },
   "reviewHeading": {
-    "message": "Mahitaji ya ukaguzi"
+    "message": "Yanahitaji ukaguzi"
   },
   "waitingInPostulo": {
-    "message": "Kuangalia kwa ajili ya Postulo"
+    "message": "Kinasubiri ukaguzi katika Postulo"
   },
   "nothingWaiting": {
-    "message": "Hakuna kitu cha kusubiri kufanyiwa uchunguzi."
+    "message": "Hakuna kinachosubiri ukaguzi."
   },
   "lastListed": {
     "message": "Kama Postulo ilivyoziorodhesha mara ya mwisho, tarehe $WHEN$.",
@@ -48,40 +48,40 @@
     }
   },
   "settings": {
-    "message": "Mipangilio ya Mipangilio"
+    "message": "Mipangilio"
   },
   "setUp": {
-    "message": "Kuweka juu"
+    "message": "Kiweke tayari"
   },
   "capture": {
-    "message": "Kupata barua hii"
+    "message": "Nasa tangazo hili"
   },
   "addListing": {
-    "message": "Ongeza orodha"
+    "message": "Ongeza tangazo"
   },
   "captureHint": {
-    "message": "Bofya hapa kusoma kwenye browser yako. Hakuna haja ya kutuma kitu chochote mpaka wewe kusema hivyo."
+    "message": "Ukurasa husomwa hapa, katika kivinjari chako. Postulo yako, ikishawekwa tayari, huulizwa tu kama tayari ina matangazo ya ukurasa huu, kwa anwani, kichwa na kampuni yake; ukurasa wenyewe huenda unapoutuma."
   },
   "review": {
-    "message": "Maoni kwenye Postulo"
+    "message": "Kagua katika Postulo"
   },
   "reading": {
-    "message": "Kusoma ukurasa wa.."
+    "message": "Inasoma ukurasa…"
   },
   "allowing": {
-    "message": "Kuruhusu kuongeza muda wa kufikia Postulo yako .."
+    "message": "Inaruhusu kiendelezi kufikia Postulo yako…"
   },
   "noPermission": {
     "message": "Bila ruhusa ya kufikia Postulo yako, hakuna kitu kinachoweza kutumwa."
   },
   "sending": {
-    "message": "Ujumbe wa Postulo .."
+    "message": "Inatuma kwa Postulo…"
   },
   "captured": {
-    "message": "Kukamatwa. Angalia hii kabla ya kuwa orodha."
+    "message": "Kimenaswa. Kikague kabla hakijawa tangazo."
   },
   "readBy": {
-    "message": "Kwa mfano: $SOURCE$",
+    "message": "Kimesomwa na $SOURCE$",
     "placeholders": {
       "source": {
         "content": "$1"
@@ -89,19 +89,19 @@
     }
   },
   "untitled": {
-    "message": "Orodha ya majina"
+    "message": "Tangazo lisilo na kichwa"
   },
   "optionsTitle": {
     "message": "Mipangilio ya Postulo"
   },
   "instanceLabel": {
-    "message": "Ujumbe wako"
+    "message": "Postulo yako"
   },
   "instanceHint": {
-    "message": "Anwani ambayo unaweza kufungua.  https . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
+    "message": "Anwani unayoifungulia. https, isipokuwa inaendeshwa kwenye mashine hii."
   },
   "tokenLabel": {
-    "message": "API ya API"
+    "message": "Tokeni ya API"
   },
   "tokenHint": {
     "message": "Imetengenezwa chini ya $PATH$ katika Postulo, ikiwa na wigo wa $SCOPE$ tu na si zaidi. Inahifadhiwa kwenye kifaa hiki pekee, haisawazishwi kamwe kupitia akaunti ya kivinjari.",
@@ -115,16 +115,16 @@
     }
   },
   "tokenPath": {
-    "message": "Mipangilio ya API"
+    "message": "Mipangilio → Tokeni za API"
   },
   "save": {
-    "message": "Kuokoa kuokoa kuokoa"
+    "message": "Hifadhi"
   },
   "test": {
-    "message": "Jaribio la majaribio"
+    "message": "Jaribu"
   },
   "shortcutHint": {
-    "message": "Bonyeza kitufe, au $SHORTCUT$, soma ukurasa unaotazama, hapa kwenye kivinjari. Hakuna ukurasa unaosoma mpaka uulize, na hakuna kitu kilichotumwa mahali popote isipokuwa Postulo yako mwenyewe, unaposema hivyo.",
+    "message": "Kubonyeza kitufe, au $SHORTCUT$, husoma ukurasa unaoutazama, hapa kwenye kivinjari. Hakuna ukurasa unaosomwa hadi uombe, na hakuna kinachokwenda popote isipokuwa kwa Postulo yako mwenyewe: huulizwa kama tayari ina tangazo hilo, kwa anwani, kichwa na kampuni yake, na hutumiwa ukurasa unaposema.",
     "placeholders": {
       "shortcut": {
         "content": "$1"
@@ -132,7 +132,7 @@
     }
   },
   "tokenMissing": {
-    "message": "Bonyeza kitufe cha \"Postulo\" kuonyesha wewe."
+    "message": "Bandika tokeni ambayo Postulo ilikuonyesha."
   },
   "saved": {
     "message": "Imehifadhiwa. Sasa kitufe kitatuma kurasa kwa $HOST$.",
@@ -143,22 +143,22 @@
     }
   },
   "savedNoPermission": {
-    "message": "Na Kuokoa: Ni kuashiria kwenye mambo waliyo tihaniwa nayo watu wale."
+    "message": "Imehifadhiwa, lakini kivinjari kilikataa ruhusa ya kuifikia; iruhusu katika ruhusa za kiendelezi."
   },
   "asking": {
-    "message": "Kwa wale ambao ni postulo, hii ni.."
+    "message": "Inauliza Postulo tokeni hii ni ya nani…"
   },
   "addressRefused": {
-    "message": "Ruhusa ya kuingia kwenye akaunti hiyo ilikataliwa."
+    "message": "Ruhusa ya kufikia anwani hiyo ilikataliwa."
   },
   "lacksCaptures": {
     "message": "Haina wigo wa captures, kwa hiyo haiwezi kunasa."
   },
   "noCredentialsInAddress": {
-    "message": "Acha jina la mtumiaji na nenosiri nje ya anwani: haiwezi kuunganisha, na nenosiri litaonyeshwa kwenye popup."
+    "message": "Acha jina la mtumiaji na nenosiri nje ya anwani: haingeunganika kamwe, na nenosiri lingeonyeshwa kwenye dirisha ibukizi."
   },
   "tokenTooWide": {
-    "message": "Hii inaweza kuwa sawa na $SCOPES$. Upanuzi unahitaji wigo wa kukamata tu: kutoa ishara na upeo huo peke yake na kufuta hii.",
+    "message": "Tokeni hii pia inaweza: $SCOPES$. Kiendelezi kinahitaji wigo wa captures pekee: toa tokeni yenye wigo huo peke yake na ubatilishe hii.",
     "placeholders": {
       "scopes": {
         "content": "$1"
@@ -166,202 +166,202 @@
     }
   },
   "permissionRefused": {
-    "message": "Anwani ya Postulo haikuruhusiwa, kwa hivyo hakuna chochote kilichotumwa. Kukamatwa kunahifadhiwa na kusubiri: kuruhusu anwani na vyombo vya habari kutuma tena."
+    "message": "Anwani ya Postulo haikuruhusiwa, kwa hiyo hakuna kilichotumwa. Kinaso kimehifadhiwa na kinasubiri: ruhusu anwani na ubonyeze Tuma tena."
   },
   "enterAddress": {
-    "message": "Ingiza anwani yako ya barua pepe."
+    "message": "Weka anwani ya Postulo yako."
   },
   "notAnAddress": {
     "message": "Hii haionekani kama anwani ya wavuti."
   },
   "httpsOnly": {
-    "message": "Tumia https kwa kitu chochote kisicho kwenye mashine yako mwenyewe: ishara husafiri na kila ombi."
+    "message": "Tumia https kwa chochote kisicho kwenye mashine yako mwenyewe: tokeni husafiri pamoja na kila ombi."
   },
   "notAllowed": {
-    "message": "Alama hii haiwezi kuruhusiwa kuingia."
+    "message": "Tokeni hii hairuhusiwi kunasa."
   },
   "tooMany": {
-    "message": "Kuna mengi ya kuchukua katika muda mfupi. Subiri kwa dakika moja na ujaribu tena."
+    "message": "Vinaso vingi mno kwa muda mfupi. Subiri dakika moja kisha ujaribu tena."
   },
   "noTab": {
-    "message": "Hakuna cha kusoma."
+    "message": "Hakuna kichupo cha kusoma."
   },
   "notWebPage": {
-    "message": "Ukurasa wa wavuti pekee unaweza kufungwa."
+    "message": "Kurasa za wavuti pekee ndizo zinazoweza kunaswa."
   },
   "unreadable": {
-    "message": "Ukurasa haukuweza kusomwa. Baadhi ya kurasa zinazuia upanuzi."
+    "message": "Ukurasa haukuweza kusomwa. Baadhi ya kurasa huzuia viendelezi."
   },
   "notPostulo": {
-    "message": "Barua hiyo ilijibu, lakini sio kama barua pepe. Angalia anwani, na ukurasa wowote wa kuingia mbele yake."
+    "message": "Anwani hiyo ilijibu, lakini si kama Postulo. Kagua anwani, na ukurasa wowote wa kuingia ulio mbele yake."
   },
   "addressTooLong": {
-    "message": "Anwani ya ukurasa huu ni ndefu kuliko Postulo inakubali, hata bila sehemu baada ya \"#\", hivyo kukamata hakutumwa. Ongeza ujumbe kwenye Postulo kwa mkono."
+    "message": "Anwani ya ukurasa huu ni ndefu kuliko Postulo inavyokubali, hata bila sehemu iliyo baada ya “#”, kwa hiyo kinaso hakikutumwa. Badala yake, ongeza tangazo katika Postulo kwa mkono."
   },
   "reviewHint": {
-    "message": "Hii ni nini kusoma kutoka ukurasa. Kusahihisha kitu chochote kibaya; hakuna kitu kinachoacha kivinjari hiki mpaka utuma."
+    "message": "Hiki ndicho kilichosomwa kutoka kwenye ukurasa. Rekebisha chochote kilicho na makosa. Postulo yako huulizwa tu kama tayari ina tangazo hili, kwa anwani, kichwa na kampuni iliyosomwa; ukurasa na marekebisho yako huenda unapoutuma."
   },
   "sendForReview": {
-    "message": "Tuma kwa ajili ya ukaguzi"
+    "message": "Tuma kwa ukaguzi"
   },
   "notConnected": {
-    "message": "Si kushikamana na Postulo bado: nini kukamata ni kuweka katika browser hii."
+    "message": "Bado hakijaunganishwa na Postulo: unachonasa huhifadhiwa katika kivinjari hiki."
   },
   "keep": {
-    "message": "Nenda kwenye browser hii"
+    "message": "Hifadhi katika kivinjari hiki"
   },
   "kept": {
-    "message": "Nenda kwenye browser hii. Fanya zoezi hili wakati wowote unapokuwa tayari."
+    "message": "Kimehifadhiwa katika kivinjari hiki. Kitume kwa Postulo wakati wowote utakapokuwa tayari."
   },
   "storageFull": {
-    "message": "Hifadhi ya kivinjari hiki kwa Postulo ni kamili. Tuma au kufuta baadhi ya faili, kisha jaribu tena."
+    "message": "Hifadhi ya kivinjari hiki kwa ajili ya Postulo imejaa. Tuma au futa baadhi ya vinaso, kisha ujaribu tena."
   },
   "alreadyKept": {
-    "message": "Umeweka ukurasa huu tayari na haujatuma: hii ni toleo lako."
+    "message": "Tayari ulihifadhi ukurasa huu na bado hujautuma: hili ni toleo lako."
   },
   "nothingRead": {
-    "message": "Hakuna chochote kinachoweza kusomwa kutoka kwenye ukurasa huu. Kwa hiyo, ni lazima ujue kwamba hakuna kitu ambacho unakifanya kwa ajili yake."
+    "message": "Hakuna kilichoweza kusomwa kutoka kwenye ukurasa huu. Jaza unachokijua. Postulo yako huulizwa tu kama tayari ina anwani ya ukurasa huu; unachojaza huenda unapokituma."
   },
   "waiting": {
     "message": "Postulo haiwezi kupatikana kwa sasa. Imehifadhiwa kwenye kivinjari hiki na kutumwa mara tu Postulo itakapojibu."
   },
   "waitingOffline": {
-    "message": "Mabadiliko ya mtihani ni juu, hivyo kusubiri katika browser hii. Hii hutokea mara baada ya kubadili."
+    "message": "Swichi ya majaribio imewashwa, kwa hiyo kinasubiri katika kivinjari hiki. Kitaenda mara swichi itakapozimwa."
   },
   "waitingAccount": {
-    "message": "Ni kuhifadhiwa katika browser hii na kutumwa mara moja kwamba ni fasta."
+    "message": "Kimehifadhiwa katika kivinjari hiki na kitatumwa mara hilo litakaporekebishwa."
   },
   "sendNeedsSetup": {
-    "message": "Kept katika kivinjari hiki, kutumwa mara moja Postulo yako imeanzishwa."
+    "message": "Kimehifadhiwa katika kivinjari hiki, ili kitumwe mara Postulo yako itakapowekwa tayari."
   },
   "capturesTitle": {
-    "message": "Pakua kwenye browser hii"
+    "message": "Vinaso katika kivinjari hiki"
   },
   "capturesIntro": {
-    "message": "Kwa mfano, unaweza kutuma barua pepe yako mpaka itakapokuwa imekamilika. Kile unachotuma kinakwenda haraka kama Postulo inaweza kufikiwa."
+    "message": "Matangazo uliyoyanasa, yaliyohifadhiwa hapa hadi yafike kwa Postulo yako. Unachotuma huenda mara tu Postulo inapofikika."
   },
   "nothingKept": {
-    "message": "Hakuna kitu kilichohifadhiwa katika browser hii."
+    "message": "Hakuna kilichohifadhiwa katika kivinjari hiki."
   },
   "sendAll": {
-    "message": "Andika kila kitu ambacho hakijatumwa"
+    "message": "Tuma kila kitu ambacho hakijatumwa"
   },
   "clearSent": {
-    "message": "Kuwa wazi kwa wale walio karibu"
+    "message": "Ondoa vilivyotumwa"
   },
   "stateKept": {
     "message": "Haikutumwa"
   },
   "stateWaiting": {
-    "message": "Kuangalia kwa ajili ya Postulo"
+    "message": "Kinasubiri Postulo"
   },
   "stateSent": {
-    "message": "Ujumbe wake"
+    "message": "Kimetumwa"
   },
   "stateRefused": {
-    "message": "Kukataliwa"
+    "message": "Kimekataliwa"
   },
   "tryNow": {
     "message": "Jaribu sasa"
   },
   "holdBack": {
-    "message": "Endelea kuwa hapa badala ya"
+    "message": "Kiache hapa badala yake"
   },
   "deleteConfirm": {
-    "message": "Je, unauzuia ukamataji huu? Hii haijafikia Postulo, kwa hivyo iko hapa tu."
+    "message": "Futa kinaso hiki? Hakijafika kwa Postulo, kwa hiyo kipo hapa tu."
   },
   "troubleshooting": {
     "message": "Majaribio na ufumbuzi wa matatizo"
   },
   "offlineLabel": {
-    "message": "Fanya kama Postulo haiwezi kufikiwa"
+    "message": "Fanya kana kwamba Postulo haifikiki"
   },
   "offlineHint": {
-    "message": "Kwa ajili ya majaribio. Wakati hii ni juu, hakuna kitu ni alimtuma: kukamata kusubiri katika browser hii hasa kama wao ingekuwa na Postulo chini, na kwenda mara moja ni mbali."
+    "message": "Kwa majaribio. Ikiwa imewashwa, hakuna kinachotumwa: vinaso husubiri katika kivinjari hiki kama vile Postulo ingekuwa haifanyi kazi, na huenda mara itakapozimwa."
   },
   "offlineOn": {
-    "message": "Mabadiliko ya mtihani ni juu: hakuna kutumwa kwa Postulo."
+    "message": "Swichi ya majaribio imewashwa: hakuna kinachotumwa kwa Postulo."
   },
   "offlineOff": {
-    "message": "Mabadiliko ya mtihani ni mbali: nini ni kusubiri kwenda Postulo sasa."
+    "message": "Swichi ya majaribio imezimwa: kinachosubiri kinaenda kwa Postulo sasa."
   },
   "downloadLog": {
-    "message": "Download ya ya ya ya ya"
+    "message": "Pakua logi"
   },
   "clearLog": {
-    "message": "Bonyeza kwenye logi"
+    "message": "Futa logi"
   },
   "logCleared": {
-    "message": "Chombo ni tupu."
+    "message": "Logi ni tupu."
   },
   "logHint": {
-    "message": "Ni nini kilichofanya, ili kujua kwa nini kitu hakifanyi kazi. Haina alama yoyote na hakuna chochote kutoka kwenye kurasa."
+    "message": "Kile ambacho kiendelezi kilifanya, ili kujua kwa nini kitu hakikufanya kazi. Haina tokeni yoyote wala chochote kutoka kwenye kurasa."
   },
   "delete": {
-    "message": "Kuondoa"
+    "message": "Futa"
   },
   "edit": {
-    "message": "Edit"
+    "message": "Hariri"
   },
   "fieldTitle": {
-    "message": "Jina la kazi"
+    "message": "Cheo cha kazi"
   },
   "fieldCompany": {
-    "message": "Kampuni ya Kampuni"
+    "message": "Kampuni"
   },
   "fieldLocation": {
-    "message": "Mahali ya eneo"
+    "message": "Mahali"
   },
   "fieldRemote": {
-    "message": "Mpango wa Kazi"
+    "message": "Utaratibu wa kazi"
   },
   "fieldEmployment": {
     "message": "Aina ya ajira"
   },
   "fieldSalaryFrom": {
-    "message": "Malipo kutoka"
+    "message": "Mshahara kuanzia"
   },
   "fieldSalaryTo": {
-    "message": "Malipo ya"
+    "message": "Mshahara hadi"
   },
   "fieldCurrency": {
-    "message": "Fedha za sarafu"
+    "message": "Sarafu"
   },
   "fieldPeriod": {
-    "message": "Kipindi cha Muda"
+    "message": "Kipindi"
   },
   "fieldCloses": {
-    "message": "Tarehe ya kufunga"
+    "message": "Tarehe ya mwisho"
   },
   "fieldDescription": {
-    "message": "Maelezo ya ufafanuzi"
+    "message": "Maelezo"
   },
   "remoteOnsite": {
-    "message": "Kwenye tovuti"
+    "message": "Ofisini"
   },
   "remoteHybrid": {
-    "message": "Mchanganyiko wa Hybrid"
+    "message": "Mseto"
   },
   "remoteRemote": {
-    "message": "Remote"
+    "message": "Kwa mbali"
   },
   "employmentFullTime": {
-    "message": "Muda kamili"
+    "message": "Muda wote"
   },
   "employmentPartTime": {
-    "message": "Sehemu ya muda"
+    "message": "Muda wa sehemu"
   },
   "employmentContract": {
-    "message": "Mkataba wa Mkataba"
+    "message": "Mkataba"
   },
   "employmentFreelance": {
-    "message": "Freelance"
+    "message": "Kujitegemea"
   },
   "employmentInternship": {
-    "message": "Mafunzo ya Mafunzo"
+    "message": "Mafunzo kazini"
   },
   "employmentApprenticeship": {
-    "message": "Mafunzo ya"
+    "message": "Uanagenzi"
   },
   "periodYear": {
     "message": "Kwa mwaka"
@@ -376,7 +376,7 @@
     "message": "Kwa saa"
   },
   "postingsFound": {
-    "message": "Ukurasa huu una maelezo ya $COUNT$.",
+    "message": "Ukurasa huu unaorodhesha matangazo $COUNT$.",
     "placeholders": {
       "count": {
         "content": "$1"
@@ -384,16 +384,16 @@
     }
   },
   "tickHint": {
-    "message": "Kuwapa wale thamani ya kuhifadhi. Kila mmoja anachukuliwa na postulo."
+    "message": "Weka alama kwenye yale yanayofaa kuhifadhiwa. Kila moja huwa kinaso chake, kinachosomwa tena na Postulo."
   },
   "tickAll": {
-    "message": "Yote kwa yote"
+    "message": "Yote"
   },
   "tickNone": {
-    "message": "Hakuna hata mmoja"
+    "message": "Hakuna"
   },
   "nothingTicked": {
-    "message": "Hakuna kitu kilichofichwa."
+    "message": "Hakuna kilichowekewa alama."
   },
   "keptMany": {
     "message": "Vinaso $COUNT$ vimehifadhiwa katika kivinjari hiki.",
@@ -431,7 +431,7 @@
     }
   },
   "knownCapture": {
-    "message": "Tayari kusubiri mapitio katika Postulo, tangu $WHEN$.",
+    "message": "Tayari kinasubiri ukaguzi katika Postulo, tangu $WHEN$.",
     "placeholders": {
       "when": {
         "content": "$1"
@@ -439,7 +439,7 @@
     }
   },
   "knownSimilar": {
-    "message": "Orodha iliyo na jina hili katika kampuni hii ipo: $TITLE$.",
+    "message": "Tangazo lenye kichwa hiki katika kampuni hii lipo: $TITLE$.",
     "placeholders": {
       "title": {
         "content": "$1"
@@ -447,49 +447,49 @@
     }
   },
   "knownTag": {
-    "message": "kabla ya kukamatwa"
+    "message": "kilinaswa awali"
   },
   "knownOpen": {
-    "message": "Kujiandikisha katika Postulo"
+    "message": "Kifungue katika Postulo"
   },
   "pictureOffer": {
-    "message": "Postulo inaweza kuweka picha ya ukurasa wote kama unaweza kuona, saini katika au la. Unawasilisha moja?"
+    "message": "Postulo inaweza kuhifadhi picha ya ukurasa mzima kama unavyouona, ukiwa umeingia au la. Ungependa kutuma moja?"
   },
   "pictureSend": {
     "message": "Tuma picha"
   },
   "pictureSkip": {
-    "message": "Hakuna picha"
+    "message": "Bila picha"
   },
   "pictureDrawing": {
-    "message": "Kuchora ukurasa wa .."
+    "message": "Inachora ukurasa…"
   },
   "pictureSending": {
-    "message": "Akitoa picha ya .."
+    "message": "Inatuma picha…"
   },
   "pictureSent": {
-    "message": "Picha ilipigwa."
+    "message": "Picha imetumwa."
   },
   "pictureNotKept": {
-    "message": "Magufuli hakuweka picha hiyo. Utekaji wenyewe hauna mipaka."
+    "message": "Postulo haikuhifadhi picha. Kinaso chenyewe hakijaathiriwa."
   },
   "pictureTooBig": {
-    "message": "Ukurasa ni kubwa sana kwa kutuma kama picha."
+    "message": "Ukurasa ni mkubwa mno kutumwa kama picha."
   },
   "pictureFailed": {
-    "message": "Ukurasa haukuweza kuchapishwa. Je, bado ni yule aliyekudanganya?"
+    "message": "Ukurasa haukuweza kuchorwa. Je, bado ni ule uliounasa?"
   },
   "languageLabel": {
-    "message": "Lugha ya lugha"
+    "message": "Lugha"
   },
   "languageFollow": {
-    "message": "Kufuatilia browser yako"
+    "message": "Fuata kivinjari"
   },
   "languageHint": {
-    "message": "Kila lugha lakini Kiingereza ni kitabu ambacho hakuna msemaji aliyekisoma. Inaanza mara moja, bila kuokoa."
+    "message": "Kila lugha isipokuwa Kiingereza ni rasimu ambayo bado haijakaguliwa na mzungumzaji wake. Hufanya kazi mara moja, bila Hifadhi."
   },
   "reviewPageTitle": {
-    "message": "Uchunguzi wa kukamata"
+    "message": "Kagua kinaso"
   },
   "tokenIs": {
     "message": "Tokeni “$NAME$” ya $OWNER$.",
@@ -528,6 +528,54 @@
     "message": "Postulo ilijibu $STATUS$.",
     "placeholders": {
       "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "forgetPostulo": {
+    "message": "Sahau Postulo hii"
+  },
+  "savedOtherAddress": {
+    "message": "Imehifadhiwa. Vinaso $COUNT$ vilikuwa vinasubiri anwani nyingine: vitume tena kutoka Vinaso katika kivinjari hiki.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "forgotten": {
+    "message": "Imesahauliwa. Kivinjari hiki hakihifadhi tena anwani wala tokeni. Vinaso vimehifadhiwa, na hakuna kitakachotumwa."
+  },
+  "fillTokenLabel": {
+    "message": "Tokeni ya kujaza fomu (si lazima)"
+  },
+  "fillTokenHint": {
+    "message": "Tokeni ya pili inayoweza kusoma maelezo yako, ili kujaza fomu iliyo kwenye ukurasa unaoutazama. Ukiiacha tupu, kiendelezi hakiwezi kujaza fomu. Hutumika tu unapobonyeza kitufe, na huhifadhiwa kwenye kifaa hiki pekee."
+  },
+  "fillForm": {
+    "message": "Jaza fomu hii"
+  },
+  "fillHint": {
+    "message": "Huweka jina lako na barua pepe yako kwenye sehemu tupu inazozitambua, na kuziwekea alama. Hakuna kinachowasilishwa: unaisoma na kuituma mwenyewe."
+  },
+  "filling": {
+    "message": "Inajaza fomu…"
+  },
+  "filled": {
+    "message": "Imejaza sehemu $COUNT$, zilizowekewa alama ya mstari wa buluu. Zisome, kisha utume fomu mwenyewe.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filledNothing": {
+    "message": "Hakuna kitu hapa kilichotambuliwa kama sehemu ya kujaza, au kila sehemu tayari ilikuwa na kitu ndani yake."
+  },
+  "fillLeft": {
+    "message": "Zimeachwa kwa ajili yako: $FIELDS$",
+    "placeholders": {
+      "fields": {
         "content": "$1"
       }
     }

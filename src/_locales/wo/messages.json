@@ -1,1 +1,583 @@
-{}
+{
+  "extensionDescription": {
+    "message": "Jàppal yégleb liggéey bi ngay xool, denc ko ci sa nawigatër, te yónnee ko ci sa Postulo bopp ngir xoolaat ko boo ko waxee. Dara du dem feneen."
+  },
+  "actionTitle": {
+    "message": "Jàpp yégle bii ci Postulo"
+  },
+  "postuloUnreachable": {
+    "message": "Mënuñu jot Postulo: li ngay yónnee day xaar ci nawigatër bii ba keroog mu tontu."
+  },
+  "footerSlow": {
+    "message": "Postulo day yéex a tontu"
+  },
+  "waitingInPostulo": {
+    "message": "Mu ngi xaar xoolaat ci Postulo"
+  },
+  "nothingWaiting": {
+    "message": "Amul dara luy xaar xoolaat."
+  },
+  "lastListed": {
+    "message": "Ni leen Postulo mujjee wone, ci $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "capturesOfPosting": {
+    "message": "Kaptiiri yégle bii: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "waitingForReview": {
+    "message": "Yiy xaar xoolaat: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureHint": {
+    "message": "Fii lañuy jàng xët wi, ci sa nawigatër. Bu ñu jekkalee sa Postulo, dañu koy laaj rekk ndax am na yégley xët wi ba noppi, ci seen adres, seen tiitar ak seen sosete; xët wi day dem boo ko yónnee."
+  },
+  "allowing": {
+    "message": "Mu ngi may ekstàŋsioŋ bi mu jot sa Postulo…"
+  },
+  "noPermission": {
+    "message": "Su amul sañ-sañ ngir jot sa Postulo, mënuñu yónnee dara."
+  },
+  "captured": {
+    "message": "Jàpp nañu ko. Xoolaat ko balaa muy nekk pist."
+  },
+  "instanceHint": {
+    "message": "Adres bi nga koy ubbee. https, ludul su dee dox ci masin bii."
+  },
+  "tokenHint": {
+    "message": "Dañu koy sose ci $PATH$ ci Postulo, ak dayob sañ-sañ $SCOPE$ rekk. Ci aparey bii rekk lañu koy denc, te duñu ko sinkronise mukk ci kontu nawigatër.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "scope": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenPath": {
+    "message": "Paramet yi → Jetoŋ API yi"
+  },
+  "shortcutHint": {
+    "message": "Boo bësee butoŋ bi, walla $SHORTCUT$, day jàng xët wi ngay xool, fii ci nawigatër bi. Duñu jàng benn xët balaa nga koy laaj, te dara du dem fu dul sa Postulo bopp: dañu koy laaj ndax am na yégle bi ba noppi, ci adresam, tiitaram ak soseteem, te dañu koy yónnee xët wi boo ko waxee.",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenMissing": {
+    "message": "Tafal jetoŋ bi la Postulo won."
+  },
+  "saved": {
+    "message": "Denc nañu ko. Butoŋ bi dina yónnee xët yi ci $HOST$ léegi.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedNoPermission": {
+    "message": "Denc nañu ko, waaye nawigatër bi bañ na mu jot ko; mayal ko ci sañ-sañi ekstàŋsioŋ bi."
+  },
+  "asking": {
+    "message": "Mu ngi laaj Postulo ku moom jetoŋ bii…"
+  },
+  "addressRefused": {
+    "message": "Bañ nañu sañ-sañ bi ngir jot adres boobu."
+  },
+  "tokenIs": {
+    "message": "Jetoŋ “$NAME$” bu $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Jetoŋ “$NAME$” bu $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "lacksCaptures": {
+    "message": "Amul dayob sañ-sañ captures, moo tax mënul a jàpp."
+  },
+  "noCredentialsInAddress": {
+    "message": "Bul dugal turu jëfandikukat bi ak baatu jàll bi ci adres bi: du lëkkaloo mukk, te baatu jàll bi dina feeñ ci palanteer bu ndaw bi."
+  },
+  "tokenTooWide": {
+    "message": "Jetoŋ bii mën na itam: $SCOPES$. Ekstàŋsioŋ bi dayob sañ-sañ captures rekk la soxla: sosal jetoŋ bu am dayob sañ-sañ boobu rekk, te dindi sañ-sañu bii.",
+    "placeholders": {
+      "scopes": {
+        "content": "$1"
+      }
+    }
+  },
+  "permissionRefused": {
+    "message": "Mayuñu adresu Postulo, moo tax yónneewuñu dara. Denc nañu kaptiir bi, mu ngi xaar: mayal adres bi te bës “Yónneewaat”."
+  },
+  "enterAddress": {
+    "message": "Bindal sa adresu Postulo."
+  },
+  "notAnAddress": {
+    "message": "Loolu niroowul ak adresu web."
+  },
+  "httpsOnly": {
+    "message": "Jëfandikool https ngir lépp lu nekkul ci sa masin bopp: jetoŋ bi day ànd ak càkkuteef bu nekk."
+  },
+  "tokenRefused": {
+    "message": "Postulo nanguwul jetoŋ bii. Saytul ko ci $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Jetoŋ bii amul sañ-sañu jàpp."
+  },
+  "tooMany": {
+    "message": "Kaptiir yu bari lool ci diir bu gàtt. Xaaral benn simili te nga jéemaat."
+  },
+  "noTab": {
+    "message": "Amul oŋle bu ñuy jàng."
+  },
+  "notWebPage": {
+    "message": "Xëti web rekk lañu mën a jàpp."
+  },
+  "unreadable": {
+    "message": "Mënuñu woon a jàng xët wi. Am na yenn xët yu bañ ekstàŋsioŋ yi."
+  },
+  "notPostulo": {
+    "message": "Adres boobu tontu na, waaye du Postulo moo tontu. Saytul adres bi, ak bépp xëtu dugg bu ko jiitu."
+  },
+  "addressTooLong": {
+    "message": "Adresu xët wii dafa ëpp gudd li Postulo di nangu, su ñu ci dindee sax li topp ci “#”, moo tax yónneewuñu kaptiir bi. Yokkal yégle bi ci Postulo ci sa loxo."
+  },
+  "reviewHint": {
+    "message": "Lii lañu jàng ci xët wi. Jubbantil lu baaxul. Dañuy laaj sa Postulo rekk ndax am na yégle bii ba noppi, ci adres bi, tiitar bi ak sosete bi ñu jàng; xët wi ak say njubbanti dañuy dem boo ko yónnee."
+  },
+  "notConnected": {
+    "message": "Lëkkaloogul ak benn Postulo: li ngay jàpp dañu koy denc ci nawigatër bii."
+  },
+  "keep": {
+    "message": "Denc ci nawigatër bii"
+  },
+  "kept": {
+    "message": "Denc nañu ko ci nawigatër bii. Yónnee ko ci Postulo saa yu la neexee."
+  },
+  "storageFull": {
+    "message": "Bérab bi nawigatër bii may Postulo fees na. Yónneel walla nga far yenn kaptiir, ba noppi nga jéemaat."
+  },
+  "alreadyKept": {
+    "message": "Denc nga xët wii ba noppi te yónneeguloo ko: bii mooy sa wersioŋ."
+  },
+  "nothingRead": {
+    "message": "Mënuñu woon a jàng dara ci xët wii. Feesalal li nga xam. Dañuy laaj sa Postulo rekk ndax am na adresu xët wi ba noppi; li ngay feesal day dem boo ko yónnee."
+  },
+  "waiting": {
+    "message": "Mënuñu jot Postulo léegi. Denc nañu ko ci nawigatër bii, te dinañu ko yónnee bu Postulo tontoo rekk."
+  },
+  "waitingOffline": {
+    "message": "Butoŋu jéem bi mu ngi taal, moo tax muy xaar ci nawigatër bii. Dina dem bu butoŋ bi feyee."
+  },
+  "waitingAccount": {
+    "message": "Denc nañu ko ci nawigatër bii, te dinañu ko yónnee bu loolu jubee."
+  },
+  "sendNeedsSetup": {
+    "message": "Denc nañu ko ci nawigatër bii; dinañu ko yónnee bu ñu jekkalee sa Postulo."
+  },
+  "capturesTitle": {
+    "message": "Kaptiir yi ci nawigatër bii"
+  },
+  "capturesIntro": {
+    "message": "Yégle yi nga jàpp, ñu denc leen fii ba keroog ñu yegg ci sa Postulo. Li ngay yónnee day dem bu ñu mënee jot Postulo rekk."
+  },
+  "nothingKept": {
+    "message": "Dencuñu dara ci nawigatër bii."
+  },
+  "sendAll": {
+    "message": "Yónnee lépp lu ñu yónneegul"
+  },
+  "clearSent": {
+    "message": "Dindi yi ñu yónnee"
+  },
+  "holdBack": {
+    "message": "Denc ko fii"
+  },
+  "deleteConfirm": {
+    "message": "Ndax bëgg nga far kaptiir bii? Yeggagul ci Postulo, kon fii rekk la nekk."
+  },
+  "offlineLabel": {
+    "message": "Def ni bu ñu mënul a jot Postulo"
+  },
+  "offlineHint": {
+    "message": "Ngir jéem. Feek lii di taal, duñu yónnee dara: kaptiir yi dañuy xaar ci nawigatër bii, ni ñuy defe bu Postulo doxul, te dañuy dem bu feyee."
+  },
+  "offlineOn": {
+    "message": "Butoŋu jéem bi mu ngi taal: duñu yónnee dara ci Postulo."
+  },
+  "offlineOff": {
+    "message": "Butoŋu jéem bi fey na: li doon xaar mu ngi dem ci Postulo léegi."
+  },
+  "logCleared": {
+    "message": "Log bi amul dara."
+  },
+  "logHint": {
+    "message": "Li ekstàŋsioŋ bi def, ngir xam lu waral mbir doxul. Amul benn jetoŋ, amul itam dara lu jóge ci xët yi."
+  },
+  "postingsFound": {
+    "message": "Xët wii am na $COUNT$ yégle.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "tickHint": {
+    "message": "Màndargaalal yi jar a denc. Bu nekk day nekk kaptiir bopp, te Postulo dina ko jàngaat."
+  },
+  "keptMany": {
+    "message": "Denc nañu $COUNT$ kaptiir ci nawigatër bii.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentMany": {
+    "message": "Yónnee nañu $COUNT$ kaptiir ngir xoolaat.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refusedSome": {
+    "message": "Nanguwuñu $COUNT$; listu kaptiir yi day wax lu tax.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownListing": {
+    "message": "Jàppoon nañu ko: mu ngi ci say pist dale ko $WHEN$, ci tur $TITLE$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      },
+      "title": {
+        "content": "$2"
+      }
+    }
+  },
+  "knownCapture": {
+    "message": "Mu ngi xaar xoolaat ci Postulo ba noppi, dale ko $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownSimilar": {
+    "message": "Am na pist bu am tiitar bii ci sosete bii: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownOpen": {
+    "message": "Ubbi ko ci Postulo"
+  },
+  "pictureOffer": {
+    "message": "Postulo mën na denc nataalu xët wi yépp ni nga koy gise, su nga duggee walla déet. Ndax bëgg nga yónnee benn?"
+  },
+  "pictureSent": {
+    "message": "Yónnee nañu nataal bi."
+  },
+  "pictureNotKept": {
+    "message": "Postulo dencul nataal bi. Kaptiir bi ci boppam dara soppeekuwu ci."
+  },
+  "pictureTooBig": {
+    "message": "Xët wi dafa réy lool ngir ñu yónnee ko ni nataal."
+  },
+  "pictureFailed": {
+    "message": "Mënuñu woon a def nataalu xët wi. Ndax mooy xët wi nga jàppoon ba léegi?"
+  },
+  "languageHint": {
+    "message": "Làkk yépp, ludul Àngale, bruyoŋ lañu yu benn waxkat xoolaatagul. Day dox ci saa si, doo soxla “Denc”."
+  },
+  "savedOtherAddress": {
+    "message": "Denc nañu ko. $COUNT$ kaptiir ñu ngi doon xaar beneen adres bi: yónneewaat leen ci “Kaptiir yi ci nawigatër bii”.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "forgotten": {
+    "message": "Fàtte nañu ko. Nawigatër bii dootul denc adres walla jetoŋ. Denc nañu kaptiir yi, te duñu ci yónnee benn."
+  },
+  "fillTokenLabel": {
+    "message": "Jetoŋ ngir feesal formileer yi (su la neexee)"
+  },
+  "fillTokenHint": {
+    "message": "Ñaareelu jetoŋ bu mën a jàng say detaay, ngir feesal formileer bi ci xët wi ngay xool. Soo ko bàyyee neen, ekstàŋsioŋ bi du mën a feesal formileer. Boo bësee butoŋ bi rekk lañu koy jëfandikoo, te ci aparey bii rekk lañu koy denc."
+  },
+  "fillHint": {
+    "message": "Day bind sa tur ak sa email ci kaas yi amul dara te mu xàmmee leen, màndargaal leen. Duñu yónnee dara: yaw yaa koy jàng te yónnee ko ci sa bopp."
+  },
+  "filled": {
+    "message": "Feesal nañu $COUNT$ kaas, wëraale leen ak liñ bu baxa. Jàngal leen, ba noppi yaw ci sa bopp nga yónnee formileer bi.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filledNothing": {
+    "message": "Xàmmeewuñu fii benn kaas bu ñuy feesal, walla kaas yépp a amoon dara ba noppi."
+  },
+  "fillLeft": {
+    "message": "Li la des: $FIELDS$",
+    "placeholders": {
+      "fields": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerOnline": {
+    "message": "Postulo mu ngi tontu"
+  },
+  "reviewHeading": {
+    "message": "Yi ñu war a xoolaat"
+  },
+  "settings": {
+    "message": "Paramet yi"
+  },
+  "setUp": {
+    "message": "Jekkal ko"
+  },
+  "capture": {
+    "message": "Jàpp yégle bii"
+  },
+  "addListing": {
+    "message": "Yokk ab pist"
+  },
+  "review": {
+    "message": "Xoolaat ko ci Postulo"
+  },
+  "reading": {
+    "message": "Mu ngi jàng xët wi…"
+  },
+  "sending": {
+    "message": "Mu ngi yónnee ci Postulo…"
+  },
+  "readBy": {
+    "message": "$SOURCE$ moo ko jàng",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "Yégle bu amul tiitar"
+  },
+  "optionsTitle": {
+    "message": "Parameti Postulo"
+  },
+  "instanceLabel": {
+    "message": "Sa Postulo"
+  },
+  "tokenLabel": {
+    "message": "Jetoŋ API"
+  },
+  "save": {
+    "message": "Denc"
+  },
+  "test": {
+    "message": "Jéem"
+  },
+  "answered": {
+    "message": "Postulo tontu na $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "Yónnee ngir xoolaat"
+  },
+  "stateKept": {
+    "message": "Yónneewuñu ko"
+  },
+  "stateWaiting": {
+    "message": "Mu ngi xaar Postulo"
+  },
+  "stateSent": {
+    "message": "Yónnee nañu ko"
+  },
+  "stateRefused": {
+    "message": "Nanguwuñu ko"
+  },
+  "tryNow": {
+    "message": "Jéem léegi"
+  },
+  "troubleshooting": {
+    "message": "Jéem ak saafara jafe-jafe yi"
+  },
+  "downloadLog": {
+    "message": "Yebbi log bi"
+  },
+  "clearLog": {
+    "message": "Setal log bi"
+  },
+  "delete": {
+    "message": "Far"
+  },
+  "edit": {
+    "message": "Soppi"
+  },
+  "fieldTitle": {
+    "message": "Turu post bi"
+  },
+  "fieldCompany": {
+    "message": "Sosete"
+  },
+  "fieldLocation": {
+    "message": "Bérab"
+  },
+  "fieldRemote": {
+    "message": "Ni ñuy liggéeyee"
+  },
+  "fieldEmployment": {
+    "message": "Xeetu kontraa"
+  },
+  "fieldSalaryFrom": {
+    "message": "Peyoor: dale ko ci"
+  },
+  "fieldSalaryTo": {
+    "message": "Peyoor: ba ci"
+  },
+  "fieldCurrency": {
+    "message": "Xeetu xaalis"
+  },
+  "fieldPeriod": {
+    "message": "Diir"
+  },
+  "fieldCloses": {
+    "message": "Bésu tëj"
+  },
+  "fieldDescription": {
+    "message": "Leeral"
+  },
+  "remoteOnsite": {
+    "message": "Ci bérab bi"
+  },
+  "remoteHybrid": {
+    "message": "Lu jaxasoo"
+  },
+  "remoteRemote": {
+    "message": "Fu sore"
+  },
+  "employmentFullTime": {
+    "message": "Waxtu yu mat"
+  },
+  "employmentPartTime": {
+    "message": "Waxtu yu matul"
+  },
+  "employmentContract": {
+    "message": "Kontraa"
+  },
+  "employmentFreelance": {
+    "message": "Liggéeyal bopp"
+  },
+  "employmentInternship": {
+    "message": "Estaas"
+  },
+  "employmentApprenticeship": {
+    "message": "Aprantisaas"
+  },
+  "periodYear": {
+    "message": "At mu nekk"
+  },
+  "periodMonth": {
+    "message": "Weer wu nekk"
+  },
+  "periodDay": {
+    "message": "Bés bu nekk"
+  },
+  "periodHour": {
+    "message": "Waxtu wu nekk"
+  },
+  "tickAll": {
+    "message": "Lépp"
+  },
+  "tickNone": {
+    "message": "Dara"
+  },
+  "nothingTicked": {
+    "message": "Màndargaaluloo dara."
+  },
+  "knownTag": {
+    "message": "jàpp nañu ko ba noppi"
+  },
+  "pictureSend": {
+    "message": "Yónnee nataal bi"
+  },
+  "pictureSkip": {
+    "message": "Bul yónnee nataal"
+  },
+  "pictureDrawing": {
+    "message": "Mu ngi nataal xët wi…"
+  },
+  "pictureSending": {
+    "message": "Mu ngi yónnee nataal bi…"
+  },
+  "languageLabel": {
+    "message": "Làkk"
+  },
+  "languageFollow": {
+    "message": "Topp nawigatër bi"
+  },
+  "reviewPageTitle": {
+    "message": "Xoolaat ab kaptiir"
+  },
+  "forgetPostulo": {
+    "message": "Fàtte Postulo bii"
+  },
+  "fillForm": {
+    "message": "Feesal formileer bii"
+  },
+  "filling": {
+    "message": "Mu ngi feesal formileer bi…"
+  }
+}

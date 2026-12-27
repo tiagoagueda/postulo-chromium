@@ -1,1 +1,583 @@
-{}
+{
+  "extensionDescription": {
+    "message": "Lê die posadvertensie vas waarna jy kyk, hou dit in jou blaaier, en stuur dit vir hersiening na jou eie Postulo wanneer jy wil. Niks gaan na enige ander plek nie."
+  },
+  "actionTitle": {
+    "message": "Lê hierdie posadvertensie in Postulo vas"
+  },
+  "postuloUnreachable": {
+    "message": "Postulo kan nie bereik word nie: wat jy stuur, wag in hierdie blaaier totdat dit antwoord."
+  },
+  "footerOnline": {
+    "message": "Postulo antwoord"
+  },
+  "footerSlow": {
+    "message": "Postulo antwoord stadig"
+  },
+  "reviewHeading": {
+    "message": "Moet hersien word"
+  },
+  "waitingInPostulo": {
+    "message": "Wag vir hersiening in Postulo"
+  },
+  "nothingWaiting": {
+    "message": "Niks wag vir hersiening nie."
+  },
+  "lastListed": {
+    "message": "Soos Postulo dit laas gelys het, op $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "capturesOfPosting": {
+    "message": "Vasleggings van hierdie posadvertensie: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "waitingForReview": {
+    "message": "Wag vir hersiening: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "settings": {
+    "message": "Instellings"
+  },
+  "setUp": {
+    "message": "Stel dit op"
+  },
+  "capture": {
+    "message": "Lê hierdie posadvertensie vas"
+  },
+  "addListing": {
+    "message": "Voeg ’n vakature by"
+  },
+  "captureHint": {
+    "message": "Die bladsy word hier, in jou blaaier, gelees. Jou Postulo word, sodra dit opgestel is, net gevra of dit reeds die bladsy se posadvertensies het, volgens hul adres, titel en maatskappy; die bladsy gaan eers wanneer jy dit stuur."
+  },
+  "review": {
+    "message": "Hersien in Postulo"
+  },
+  "reading": {
+    "message": "Lees tans die bladsy…"
+  },
+  "allowing": {
+    "message": "Gee tans die uitbreiding toegang tot jou Postulo…"
+  },
+  "noPermission": {
+    "message": "Sonder toestemming om jou Postulo te bereik, kan niks gestuur word nie."
+  },
+  "sending": {
+    "message": "Stuur tans na Postulo…"
+  },
+  "captured": {
+    "message": "Vasgelê. Hersien dit voordat dit ’n vakature word."
+  },
+  "readBy": {
+    "message": "Gelees deur $SOURCE$",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "Posadvertensie sonder titel"
+  },
+  "optionsTitle": {
+    "message": "Postulo-instellings"
+  },
+  "instanceLabel": {
+    "message": "Jou Postulo"
+  },
+  "instanceHint": {
+    "message": "Die adres waarop jy dit oopmaak. https, tensy dit op hierdie masjien loop."
+  },
+  "tokenLabel": {
+    "message": "API-token"
+  },
+  "tokenHint": {
+    "message": "Gemaak onder $PATH$ in Postulo, met die $SCOPE$-omvang en niks meer nie. Dit word net op hierdie toestel gehou en nooit deur ’n blaaierrekening gesinkroniseer nie.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "scope": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenPath": {
+    "message": "Instellings → API-tokens"
+  },
+  "save": {
+    "message": "Stoor"
+  },
+  "test": {
+    "message": "Toets"
+  },
+  "shortcutHint": {
+    "message": "As jy die knoppie, of $SHORTCUT$, druk, word die bladsy waarna jy kyk hier in die blaaier gelees. Geen bladsy word gelees voordat jy vra nie, en niks gaan na enige plek behalwe jou eie Postulo nie: dit word gevra of dit reeds die posadvertensie het, volgens die adres, titel en maatskappy, en kry die bladsy wanneer jy dit sê.",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenMissing": {
+    "message": "Plak die token wat Postulo vir jou gewys het."
+  },
+  "saved": {
+    "message": "Gestoor. Die knoppie sal nou bladsye na $HOST$ stuur.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedNoPermission": {
+    "message": "Gestoor, maar die blaaier het toestemming geweier om dit te bereik; laat dit toe in die uitbreiding se toestemmings."
+  },
+  "asking": {
+    "message": "Vra tans vir Postulo wie hierdie token is…"
+  },
+  "addressRefused": {
+    "message": "Toestemming om daardie adres te bereik is geweier."
+  },
+  "tokenIs": {
+    "message": "Token “$NAME$” vir $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Token “$NAME$” vir $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "lacksCaptures": {
+    "message": "Dit het nie die captures-omvang nie, en kan dus nie vaslê nie."
+  },
+  "noCredentialsInAddress": {
+    "message": "Laat die gebruikersnaam en wagwoord uit die adres: dit sou nooit verbind nie, en die wagwoord sou in die opspringvenster gewys word."
+  },
+  "tokenTooWide": {
+    "message": "Hierdie token kan ook: $SCOPES$. Die uitbreiding het net die captures-omvang nodig: reik ’n token met slegs daardie omvang uit en herroep hierdie een.",
+    "placeholders": {
+      "scopes": {
+        "content": "$1"
+      }
+    }
+  },
+  "permissionRefused": {
+    "message": "Postulo se adres is nie toegelaat nie, dus is niks gestuur nie. Die vaslegging word gehou en wag: laat die adres toe en druk weer Stuur."
+  },
+  "enterAddress": {
+    "message": "Voer die adres van jou Postulo in."
+  },
+  "notAnAddress": {
+    "message": "Dit lyk nie soos ’n webadres nie."
+  },
+  "httpsOnly": {
+    "message": "Gebruik https vir enigiets wat nie op jou eie masjien is nie: die token gaan saam met elke versoek."
+  },
+  "tokenRefused": {
+    "message": "Postulo aanvaar nie hierdie token nie. Gaan dit na onder $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Hierdie token mag nie vaslê nie."
+  },
+  "tooMany": {
+    "message": "Te veel vasleggings in ’n kort tyd. Wag ’n minuut en probeer weer."
+  },
+  "answered": {
+    "message": "Postulo het $STATUS$ geantwoord.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "noTab": {
+    "message": "Geen oortjie om te lees nie."
+  },
+  "notWebPage": {
+    "message": "Net webbladsye kan vasgelê word."
+  },
+  "unreadable": {
+    "message": "Die bladsy kon nie gelees word nie. Sommige bladsye blokkeer uitbreidings."
+  },
+  "notPostulo": {
+    "message": "Daardie adres het geantwoord, maar nie as Postulo nie. Gaan die adres na, en enige aanmeldbladsy wat daarvoor staan."
+  },
+  "addressTooLong": {
+    "message": "Hierdie bladsy se adres is langer as wat Postulo aanvaar, selfs sonder die deel na die “#”, dus is die vaslegging nie gestuur nie. Voeg die posadvertensie eerder self in Postulo by."
+  },
+  "reviewHint": {
+    "message": "Dit is wat van die bladsy gelees is. Verbeter enigiets wat verkeerd is. Jou Postulo word net gevra of dit reeds hierdie posadvertensie het, volgens die adres, titel en maatskappy wat gelees is; die bladsy en jou verbeterings gaan wanneer jy dit stuur."
+  },
+  "sendForReview": {
+    "message": "Stuur vir hersiening"
+  },
+  "notConnected": {
+    "message": "Nog nie aan ’n Postulo gekoppel nie: wat jy vaslê, word in hierdie blaaier gehou."
+  },
+  "keep": {
+    "message": "Hou in hierdie blaaier"
+  },
+  "kept": {
+    "message": "In hierdie blaaier gehou. Stuur dit na Postulo wanneer jy ook al gereed is."
+  },
+  "storageFull": {
+    "message": "Hierdie blaaier se berging vir Postulo is vol. Stuur of skrap ’n paar vasleggings en probeer dan weer."
+  },
+  "alreadyKept": {
+    "message": "Jy het hierdie bladsy reeds gehou en dit nog nie gestuur nie: dit is jou weergawe."
+  },
+  "nothingRead": {
+    "message": "Niks kon van hierdie bladsy gelees word nie. Vul in wat jy weet. Jou Postulo word net gevra of dit reeds die bladsy se adres het; wat jy invul, gaan wanneer jy dit stuur."
+  },
+  "waiting": {
+    "message": "Postulo kan nie nou bereik word nie. Dit word in hierdie blaaier gehou en gestuur sodra Postulo antwoord."
+  },
+  "waitingOffline": {
+    "message": "Die toetsskakelaar is aan, dus wag dit in hierdie blaaier. Dit gaan sodra die skakelaar af is."
+  },
+  "waitingAccount": {
+    "message": "Dit word in hierdie blaaier gehou en gestuur sodra dit reggestel is."
+  },
+  "sendNeedsSetup": {
+    "message": "In hierdie blaaier gehou, om gestuur te word sodra jou Postulo opgestel is."
+  },
+  "capturesTitle": {
+    "message": "Vasleggings in hierdie blaaier"
+  },
+  "capturesIntro": {
+    "message": "Posadvertensies wat jy vasgelê het, word hier gehou totdat hulle jou Postulo bereik. Wat jy stuur, gaan sodra Postulo bereik kan word."
+  },
+  "nothingKept": {
+    "message": "Niks word in hierdie blaaier gehou nie."
+  },
+  "sendAll": {
+    "message": "Stuur alles wat nie gestuur is nie"
+  },
+  "clearSent": {
+    "message": "Maak die gestuurdes skoon"
+  },
+  "stateKept": {
+    "message": "Nie gestuur nie"
+  },
+  "stateWaiting": {
+    "message": "Wag vir Postulo"
+  },
+  "stateSent": {
+    "message": "Gestuur"
+  },
+  "stateRefused": {
+    "message": "Geweier"
+  },
+  "tryNow": {
+    "message": "Probeer nou"
+  },
+  "holdBack": {
+    "message": "Hou dit eerder hier"
+  },
+  "deleteConfirm": {
+    "message": "Skrap hierdie vaslegging? Dit het Postulo nie bereik nie, dus bestaan dit net hier."
+  },
+  "troubleshooting": {
+    "message": "Toetsing en probleemoplossing"
+  },
+  "offlineLabel": {
+    "message": "Maak asof Postulo nie bereik kan word nie"
+  },
+  "offlineHint": {
+    "message": "Vir toetsing. Terwyl dit aan is, word niks gestuur nie: vasleggings wag in hierdie blaaier presies soos wanneer Postulo af is, en gaan sodra dit af is."
+  },
+  "offlineOn": {
+    "message": "Die toetsskakelaar is aan: niks word na Postulo gestuur nie."
+  },
+  "offlineOff": {
+    "message": "Die toetsskakelaar is af: wat wag, gaan nou na Postulo."
+  },
+  "downloadLog": {
+    "message": "Laai die logboek af"
+  },
+  "clearLog": {
+    "message": "Maak die logboek skoon"
+  },
+  "logCleared": {
+    "message": "Die logboek is leeg."
+  },
+  "logHint": {
+    "message": "Wat die uitbreiding gedoen het, om uit te vind waarom iets nie gewerk het nie. Dit bevat geen token en niks van die bladsye nie."
+  },
+  "delete": {
+    "message": "Skrap"
+  },
+  "edit": {
+    "message": "Wysig"
+  },
+  "fieldTitle": {
+    "message": "Postitel"
+  },
+  "fieldCompany": {
+    "message": "Maatskappy"
+  },
+  "fieldLocation": {
+    "message": "Ligging"
+  },
+  "fieldRemote": {
+    "message": "Werkreëling"
+  },
+  "fieldEmployment": {
+    "message": "Soort indiensneming"
+  },
+  "fieldSalaryFrom": {
+    "message": "Salaris vanaf"
+  },
+  "fieldSalaryTo": {
+    "message": "Salaris tot"
+  },
+  "fieldCurrency": {
+    "message": "Geldeenheid"
+  },
+  "fieldPeriod": {
+    "message": "Tydperk"
+  },
+  "fieldCloses": {
+    "message": "Sluitingsdatum"
+  },
+  "fieldDescription": {
+    "message": "Beskrywing"
+  },
+  "remoteOnsite": {
+    "message": "Op perseel"
+  },
+  "remoteHybrid": {
+    "message": "Hibried"
+  },
+  "remoteRemote": {
+    "message": "Afstandwerk"
+  },
+  "employmentFullTime": {
+    "message": "Voltyds"
+  },
+  "employmentPartTime": {
+    "message": "Deeltyds"
+  },
+  "employmentContract": {
+    "message": "Kontrak"
+  },
+  "employmentFreelance": {
+    "message": "Vryskut"
+  },
+  "employmentInternship": {
+    "message": "Internskap"
+  },
+  "employmentApprenticeship": {
+    "message": "Vakleerlingskap"
+  },
+  "periodYear": {
+    "message": "Per jaar"
+  },
+  "periodMonth": {
+    "message": "Per maand"
+  },
+  "periodDay": {
+    "message": "Per dag"
+  },
+  "periodHour": {
+    "message": "Per uur"
+  },
+  "postingsFound": {
+    "message": "Hierdie bladsy lys $COUNT$ posadvertensies.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "tickHint": {
+    "message": "Merk dié wat die moeite werd is om te hou. Elkeen word ’n eie vaslegging wat Postulo weer lees."
+  },
+  "tickAll": {
+    "message": "Alle"
+  },
+  "tickNone": {
+    "message": "Geen"
+  },
+  "nothingTicked": {
+    "message": "Niks is gemerk nie."
+  },
+  "keptMany": {
+    "message": "$COUNT$ vasleggings in hierdie blaaier gehou.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentMany": {
+    "message": "$COUNT$ vasleggings vir hersiening gestuur.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refusedSome": {
+    "message": "$COUNT$ is geweier; die lys van vasleggings sê waarom.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownListing": {
+    "message": "Al voorheen vasgelê: in jou vakatures sedert $WHEN$ as $TITLE$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      },
+      "title": {
+        "content": "$2"
+      }
+    }
+  },
+  "knownCapture": {
+    "message": "Wag reeds vir hersiening in Postulo, sedert $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownSimilar": {
+    "message": "’n Vakature met hierdie titel by hierdie maatskappy bestaan: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownTag": {
+    "message": "al voorheen vasgelê"
+  },
+  "knownOpen": {
+    "message": "Maak dit in Postulo oop"
+  },
+  "pictureOffer": {
+    "message": "Postulo kan ’n prent van die hele bladsy hou soos jy dit sien, aangemeld of nie. Stuur een?"
+  },
+  "pictureSend": {
+    "message": "Stuur die prent"
+  },
+  "pictureSkip": {
+    "message": "Geen prent nie"
+  },
+  "pictureDrawing": {
+    "message": "Teken tans die bladsy…"
+  },
+  "pictureSending": {
+    "message": "Stuur tans die prent…"
+  },
+  "pictureSent": {
+    "message": "Die prent is gestuur."
+  },
+  "pictureNotKept": {
+    "message": "Postulo het nie die prent gehou nie. Die vaslegging self word nie geraak nie."
+  },
+  "pictureTooBig": {
+    "message": "Die bladsy is te groot om as ’n prent te stuur."
+  },
+  "pictureFailed": {
+    "message": "Die bladsy kon nie geteken word nie. Is dit nog die een wat jy vasgelê het?"
+  },
+  "languageLabel": {
+    "message": "Taal"
+  },
+  "languageFollow": {
+    "message": "Volg die blaaier"
+  },
+  "languageHint": {
+    "message": "Elke taal behalwe Engels is ’n konsep wat nog geen spreker hersien het nie. Tree dadelik in werking, sonder Stoor."
+  },
+  "reviewPageTitle": {
+    "message": "Hersien ’n vaslegging"
+  },
+  "forgetPostulo": {
+    "message": "Vergeet hierdie Postulo"
+  },
+  "savedOtherAddress": {
+    "message": "Gestoor. $COUNT$ vasleggings het vir die ander adres gewag: stuur hulle weer vanaf Vasleggings in hierdie blaaier.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "forgotten": {
+    "message": "Vergeet. Hierdie blaaier hou nie meer ’n adres of ’n token nie. Die vasleggings word gehou, en geeneen sal gestuur word nie."
+  },
+  "fillTokenLabel": {
+    "message": "Token om vorms in te vul (opsioneel)"
+  },
+  "fillTokenHint": {
+    "message": "’n Tweede token wat jou besonderhede mag lees, om die vorm op die bladsy waarna jy kyk in te vul. Laat dit leeg en die uitbreiding kan nie vorms invul nie. Dit word net gebruik wanneer jy die knoppie druk, en net op hierdie toestel gehou."
+  },
+  "fillForm": {
+    "message": "Vul hierdie vorm in"
+  },
+  "fillHint": {
+    "message": "Sit jou naam en e-pos in die leë velde wat dit herken, en merk hulle. Niks word ingedien nie: jy lees dit en stuur dit self."
+  },
+  "filling": {
+    "message": "Vul tans die vorm in…"
+  },
+  "filled": {
+    "message": "$COUNT$ velde ingevul, gemerk met ’n blou buitelyn. Lees hulle en stuur dan self die vorm.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filledNothing": {
+    "message": "Niks hier is herken as ’n veld om in te vul nie, of elke veld het reeds iets in gehad."
+  },
+  "fillLeft": {
+    "message": "Oorgelaat vir jou: $FIELDS$",
+    "placeholders": {
+      "fields": {
+        "content": "$1"
+      }
+    }
+  }
+}

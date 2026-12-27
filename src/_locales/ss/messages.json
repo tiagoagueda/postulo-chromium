@@ -1,1 +1,583 @@
-{}
+{
+  "extensionDescription": {
+    "message": "Bamba sikhangiso semsebenti losibukako, usigcine kubrawuza yakho, usitfumele ku-Postulo yakho kute sibuyeketwe nawusho. Kute lokuya kulenye indzawo."
+  },
+  "actionTitle": {
+    "message": "Bamba lesikhangiso ku-Postulo"
+  },
+  "postuloUnreachable": {
+    "message": "Akukhonekanga kufinyelela ku-Postulo: loko lokutfumelako kulindza kulebrawuza kuze kube iyaphendvula."
+  },
+  "footerSlow": {
+    "message": "I-Postulo iphuta kuphendvula"
+  },
+  "waitingInPostulo": {
+    "message": "Kulindze kubuyeketwa ku-Postulo"
+  },
+  "nothingWaiting": {
+    "message": "Kute lokulindze kubuyeketwa."
+  },
+  "lastListed": {
+    "message": "Njengobe i-Postulo igcine kukukhombisa, nga-$WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "capturesOfPosting": {
+    "message": "Tikhatsi lesibanjwe ngato lesikhangiso: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "waitingForReview": {
+    "message": "Lokulindze kubuyeketwa: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureHint": {
+    "message": "Likhasi lifundvwa lapha, kubrawuza yakho. I-Postulo yakho, nase isethiwe, ibutwa kuphela kutsi seyivele inato yini tikhangiso talelikhasi, ngelikheli lato, sihloko nenkampani; likhasi lihamba nawulitfumela."
+  },
+  "allowing": {
+    "message": "Kuvunyelwa sengetelelo kutsi sifinyelele ku-Postulo yakho…"
+  },
+  "noPermission": {
+    "message": "Ngaphandle kwemvume yekufinyelela ku-Postulo yakho, kute lokungatfunyelwa."
+  },
+  "captured": {
+    "message": "Kubanjiwe. Kubuyekete ngaphambi kwekutsi kube litfuba."
+  },
+  "instanceHint": {
+    "message": "Likheli loyivula ngalo. https, ngaphandle nangabe isebenta kulekhompyutha."
+  },
+  "tokenHint": {
+    "message": "Yakhiwa ngaphasi kwe-$PATH$ ku-Postulo, nemkhawulo wemvume $SCOPE$ kuphela. Igcinwa kulesisetjentiswa kuphela, ayivumelaniswa nge-akhawunti yebrawuza.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "scope": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenPath": {
+    "message": "Tilungiselelo → Emathokheni e-API"
+  },
+  "shortcutHint": {
+    "message": "Kucindzetela inkinobho, nobe $SHORTCUT$, kufundza likhasi lolibukako, lapha kubrawuza. Kute likhasi lelifundvwako ungakaceli, futsi kute lokuya kulenye indzawo ngaphandle kwe-Postulo yakho: ibutwa kutsi seyivele inaso yini lesikhangiso, ngelikheli laso, sihloko nenkampani, futsi itfunyelelwa likhasi nawusho.",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenMissing": {
+    "message": "Namatsisela ithokheni loyikhonjiswe yi-Postulo."
+  },
+  "saved": {
+    "message": "Kulondvolotiwe. Nyalo inkinobho itawutfumela emakhasi ku-$HOST$.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedNoPermission": {
+    "message": "Kulondvolotiwe, kepha ibrawuza yale imvume yekufinyelela khona; yivumele etimvumeni tesengetelelo."
+  },
+  "asking": {
+    "message": "Kubutwa i-Postulo kutsi lethokheni yabani…"
+  },
+  "addressRefused": {
+    "message": "Imvume yekufinyelela kulelo likheli yaliwe."
+  },
+  "tokenIs": {
+    "message": "Ithokheni “$NAME$” ya-$OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Ithokheni “$NAME$” ya-$OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "lacksCaptures": {
+    "message": "Ayinawo umkhawulo wemvume captures, ngako angeke ibambe tikhangiso."
+  },
+  "noCredentialsInAddress": {
+    "message": "Shiya ligama lemsebentisi nephasiwedi ngaphandle kwelikheli: beyingeke ichumane, futsi iphasiwedi beyitawukhonjiswa ewindini lelincane."
+  },
+  "tokenTooWide": {
+    "message": "Lethokheni ingaphindze yente loku: $SCOPES$. Sengetelelo sidzinga umkhawulo wemvume captures kuphela: yakha ithokheni lenalowo mkhawulo wodvwa bese uyayesula lena.",
+    "placeholders": {
+      "scopes": {
+        "content": "$1"
+      }
+    }
+  },
+  "permissionRefused": {
+    "message": "Likheli le-Postulo alikavunyelwa, ngako kute lokutfunyelwe. Sikhangiso lesibanjiwe sigciniwe futsi silindzile: vumela likheli bese ucindzetela “Tfumela” futsi."
+  },
+  "enterAddress": {
+    "message": "Faka likheli le-Postulo yakho."
+  },
+  "notAnAddress": {
+    "message": "Loko akubukeki njengelikheli lewebhu."
+  },
+  "httpsOnly": {
+    "message": "Sebentisa i-https kunobe yini lengekho kukhompyutha yakho: ithokheni ihamba nesicelo ngasinye lesiya kuseva."
+  },
+  "tokenRefused": {
+    "message": "I-Postulo ayiyemukeli lethokheni. Yihlole ngaphasi kwe-$PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Lethokheni ayikavunyelwa kubamba tikhangiso."
+  },
+  "tooMany": {
+    "message": "Tikhangiso letibanjiwe tinyenti kakhulu ngesikhatsi lesifishane. Lindza umzuzu bese wetama futsi."
+  },
+  "noTab": {
+    "message": "Kute ithebhu lekungafundvwa kuyo."
+  },
+  "notWebPage": {
+    "message": "Kungabanjwa emakhasi ewebhu kuphela."
+  },
+  "unreadable": {
+    "message": "Akukhonekanga kufundza likhasi. Lamanye emakhasi avimba tengetelelo."
+  },
+  "notPostulo": {
+    "message": "Lelo likheli liphendvulile, kepha hhayi njenge-Postulo. Hlola likheli, nanobe nguliphi likhasi lekungena lelingaphambi kwalo."
+  },
+  "addressTooLong": {
+    "message": "Likheli lalelikhasi lidze kunaloko lokwemukelwa yi-Postulo, nobe kute incenye lengemuva kwa-“#”, ngako sikhangiso lesibanjiwe asikatfunyelwa. Yengeta sikhangiso ku-Postulo ngesandla esikhundleni saloko."
+  },
+  "reviewHint": {
+    "message": "Loku ngulokufundvwe ekhasini. Lungisa nobe yini lengakalungi. I-Postulo yakho ibutwa kuphela kutsi seyivele inaso yini lesikhangiso, ngelikheli, sihloko nenkampani lokufundziwe; likhasi netilungiso takho kuhamba nawukutfumela."
+  },
+  "notConnected": {
+    "message": "Akukachunyaniswa ne-Postulo okwanyalo: loko lokubambako kugcinwa kulebrawuza."
+  },
+  "keep": {
+    "message": "Gcina kulebrawuza"
+  },
+  "kept": {
+    "message": "Kugcinwe kulebrawuza. Kutfumele ku-Postulo nobe nini nasewulungele."
+  },
+  "storageFull": {
+    "message": "Indzawo yekugcina ye-Postulo kulebrawuza seyigcwele. Tfumela nobe ususe letinye tikhangiso letibanjiwe, bese wetama futsi."
+  },
+  "alreadyKept": {
+    "message": "Sewuvele uligcinile lelikhasi kepha awukalitfumeli: lena yivezhini yakho."
+  },
+  "nothingRead": {
+    "message": "Kute lokufundzekile kulelikhasi. Gcwalisa loko lokwatiko. I-Postulo yakho ibutwa kuphela kutsi seyivele inalo yini likheli lalelikhasi; loko lokugcwalisako kuhamba nawukutfumela."
+  },
+  "waiting": {
+    "message": "Akukhonekanga kufinyelela ku-Postulo nyalo. Kugcinwe kulebrawuza futsi kutawutfunyelwa masinyane nase i-Postulo iphendvula."
+  },
+  "waitingOffline": {
+    "message": "Inkinobho yekuvivinya ivuliwe, ngako kulindza kulebrawuza. Kutawuhamba nase ivaliwe."
+  },
+  "waitingAccount": {
+    "message": "Kugcinwe kulebrawuza futsi kutawutfunyelwa nasekulungisiwe loko."
+  },
+  "sendNeedsSetup": {
+    "message": "Kugcinwe kulebrawuza, kutawutfunyelwa nase i-Postulo yakho isethiwe."
+  },
+  "capturesTitle": {
+    "message": "Tikhangiso letibanjiwe kulebrawuza"
+  },
+  "capturesIntro": {
+    "message": "Tikhangiso lotibambile, letigcinwa lapha kuze kube tifinyelela ku-Postulo yakho. Loko lokutfumelako kuhamba masinyane nase kufinyeleleka ku-Postulo."
+  },
+  "nothingKept": {
+    "message": "Kute lokugcinwe kulebrawuza."
+  },
+  "sendAll": {
+    "message": "Tfumela konkhe lokungakatfunyelwa"
+  },
+  "clearSent": {
+    "message": "Sula letitfunyelwe"
+  },
+  "holdBack": {
+    "message": "Kugcine lapha esikhundleni saloko"
+  },
+  "deleteConfirm": {
+    "message": "Ufuna kususa lesikhangiso lesibanjiwe? Asikafinyeleli ku-Postulo, ngako sikhona lapha kuphela."
+  },
+  "offlineLabel": {
+    "message": "Tiphatse shengatsi akukhoneki kufinyelela ku-Postulo"
+  },
+  "offlineHint": {
+    "message": "Kwekuvivinya. Nangabe loku kuvuliwe, kute lokutfunyelwako: tikhangiso letibanjiwe tilindza kulebrawuza njengobe betitawulindza nangabe i-Postulo ingasebenti, tihambe nasekuvaliwe."
+  },
+  "offlineOn": {
+    "message": "Inkinobho yekuvivinya ivuliwe: kute lokutfunyelwa ku-Postulo."
+  },
+  "offlineOff": {
+    "message": "Inkinobho yekuvivinya ivaliwe: loko lokulindzile kuya ku-Postulo nyalo."
+  },
+  "logCleared": {
+    "message": "Ilogi ite lutfo."
+  },
+  "logHint": {
+    "message": "Loko lokwentiwe sengetelelo, kute kutfolakale kutsi leni lokutsite kungakasebenti. Ayinayo ithokheni futsi ite lutfo lolusuka emakhasini."
+  },
+  "postingsFound": {
+    "message": "Lelikhasi linetikhangiso letingu-$COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "tickHint": {
+    "message": "Faka luphawu kuleto lekufanele tigcinwe. Ngasinye siba sikhangiso lesibanjiwe saso sodvwa, siphindze sifundvwe yi-Postulo."
+  },
+  "keptMany": {
+    "message": "Tikhangiso letibanjiwe letingu-$COUNT$ tigcinwe kulebrawuza.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentMany": {
+    "message": "Tikhangiso letibanjiwe letingu-$COUNT$ titfunyelwe kute tibuyeketwe.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refusedSome": {
+    "message": "Letingu-$COUNT$ taliwe; luhla lwetikhangiso letibanjiwe lusho kutsi leni.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownListing": {
+    "message": "Sibanjwe ngaphambilini: sisematfubeni akho kusukela nga-$WHEN$ njenge-$TITLE$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      },
+      "title": {
+        "content": "$2"
+      }
+    }
+  },
+  "knownCapture": {
+    "message": "Sesivele silindze kubuyeketwa ku-Postulo, kusukela nga-$WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownSimilar": {
+    "message": "Selikhona litfuba lelinalesihloko kulenkampani: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownOpen": {
+    "message": "Kuvule ku-Postulo"
+  },
+  "pictureOffer": {
+    "message": "I-Postulo ingagcina sitfombe selikhasi lonkhe njengobe ulibona, nobe ungenile nobe cha. Ufuna kusitfumela?"
+  },
+  "pictureSent": {
+    "message": "Sitfombe sitfunyelwe."
+  },
+  "pictureNotKept": {
+    "message": "I-Postulo ayikasigcini sitfombe. Sikhangiso lesibanjiwe sona asikatsintseki."
+  },
+  "pictureTooBig": {
+    "message": "Likhasi likhulu kakhulu kutsi lingatfunyelwa njengesitfombe."
+  },
+  "pictureFailed": {
+    "message": "Akukhonekanga kwenta sitfombe selikhasi. Solo ngulelo yini lolibambile?"
+  },
+  "languageHint": {
+    "message": "Tonkhe tilwimi ngaphandle kwesiNgisi tiluhlaka lolungakabuyeketwa ngumuntfu lokhuluma lolo lulwimi. Kusebenta khona manjalo, ngaphandle kwe-“Londvolota”."
+  },
+  "savedOtherAddress": {
+    "message": "Kulondvolotiwe. Tikhangiso letibanjiwe letingu-$COUNT$ betilindze lelinye likheli: titfumele futsi ku-“Tikhangiso letibanjiwe kulebrawuza”.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "forgotten": {
+    "message": "Kukhohliwe. Lebrawuza ayisenalo likheli nobe ithokheni. Tikhangiso letibanjiwe tigciniwe, futsi kute letitawutfunyelwa."
+  },
+  "fillTokenLabel": {
+    "message": "Ithokheni yekugcwalisa emafomu (nawutsandza)"
+  },
+  "fillTokenHint": {
+    "message": "Ithokheni yesibili lengafundza imininingwane yakho, kute kugcwaliswe lifomu lelisekhasini lolibukako. Kushiye kute lutfo, sengetelelo angeke sikhone kugcwalisa emafomu. Isetjentiswa kuphela nawucindzetela inkinobho, futsi igcinwa kulesisetjentiswa kuphela."
+  },
+  "fillHint": {
+    "message": "Ifaka ligama lakho ne-imeyili yakho etindzaweni tekugcwalisa letite lutfo letibonako, itibeke luphawu. Kute lokutfunyelwako: uyakufundza ukutfumele wena."
+  },
+  "filled": {
+    "message": "Kugcwaliswe tindzawo tekugcwalisa letingu-$COUNT$, tabekwa luphawu ngemugca loluhlata sasibhakabhaka. Tifundze, bese utfumela lifomu wena.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filledNothing": {
+    "message": "Kute lapha lokubonwe njengendzawo yekugcwalisa, nobe tonkhe tindzawo tekugcwalisa besetivele tinalokutsite."
+  },
+  "fillLeft": {
+    "message": "Lokushiyelwe wena: $FIELDS$",
+    "placeholders": {
+      "fields": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerOnline": {
+    "message": "I-Postulo iyaphendvula"
+  },
+  "reviewHeading": {
+    "message": "Kudzinga kubuyeketwa"
+  },
+  "settings": {
+    "message": "Tilungiselelo"
+  },
+  "setUp": {
+    "message": "Yilungiselele"
+  },
+  "capture": {
+    "message": "Bamba lesikhangiso"
+  },
+  "addListing": {
+    "message": "Yengeta litfuba"
+  },
+  "review": {
+    "message": "Buyeketa ku-Postulo"
+  },
+  "reading": {
+    "message": "Likhasi liyafundvwa…"
+  },
+  "sending": {
+    "message": "Kutfunyelwa ku-Postulo…"
+  },
+  "readBy": {
+    "message": "Kufundvwe yi-$SOURCE$",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "Sikhangiso lesite sihloko"
+  },
+  "optionsTitle": {
+    "message": "Tilungiselelo te-Postulo"
+  },
+  "instanceLabel": {
+    "message": "I-Postulo yakho"
+  },
+  "tokenLabel": {
+    "message": "Ithokheni ye-API"
+  },
+  "save": {
+    "message": "Londvolota"
+  },
+  "test": {
+    "message": "Vivinya"
+  },
+  "answered": {
+    "message": "I-Postulo iphendvule nge-$STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "Tfumela kute kubuyeketwe"
+  },
+  "stateKept": {
+    "message": "Akukatfunyelwa"
+  },
+  "stateWaiting": {
+    "message": "Kulindzele i-Postulo"
+  },
+  "stateSent": {
+    "message": "Kutfunyelwe"
+  },
+  "stateRefused": {
+    "message": "Kwaliwe"
+  },
+  "tryNow": {
+    "message": "Yetama nyalo"
+  },
+  "troubleshooting": {
+    "message": "Kuvivinya nekusombulula tinkinga"
+  },
+  "downloadLog": {
+    "message": "Dawuniloda ilogi"
+  },
+  "clearLog": {
+    "message": "Sula ilogi"
+  },
+  "delete": {
+    "message": "Susa"
+  },
+  "edit": {
+    "message": "Hlela"
+  },
+  "fieldTitle": {
+    "message": "Sihloko semsebenti"
+  },
+  "fieldCompany": {
+    "message": "Inkampani"
+  },
+  "fieldLocation": {
+    "message": "Indzawo"
+  },
+  "fieldRemote": {
+    "message": "Indlela yekusebenta"
+  },
+  "fieldEmployment": {
+    "message": "Luhlobo lwemsebenti"
+  },
+  "fieldSalaryFrom": {
+    "message": "Umholo kusukela ku"
+  },
+  "fieldSalaryTo": {
+    "message": "Umholo kufika ku"
+  },
+  "fieldCurrency": {
+    "message": "Luhlobo lwemali"
+  },
+  "fieldPeriod": {
+    "message": "Sikhatsi"
+  },
+  "fieldCloses": {
+    "message": "Lusuku lwekuvala"
+  },
+  "fieldDescription": {
+    "message": "Inchazelo"
+  },
+  "remoteOnsite": {
+    "message": "Emsebentini"
+  },
+  "remoteHybrid": {
+    "message": "Lokuhlanganisiwe"
+  },
+  "remoteRemote": {
+    "message": "Khashane"
+  },
+  "employmentFullTime": {
+    "message": "Sikhatsi lesigcwele"
+  },
+  "employmentPartTime": {
+    "message": "Incenye yesikhatsi"
+  },
+  "employmentContract": {
+    "message": "Inkontileka"
+  },
+  "employmentFreelance": {
+    "message": "Kutisebenta"
+  },
+  "employmentInternship": {
+    "message": "Kufundzela umsebenti"
+  },
+  "employmentApprenticeship": {
+    "message": "Kufundzela umsebenti wetandla"
+  },
+  "periodYear": {
+    "message": "Ngemnyaka"
+  },
+  "periodMonth": {
+    "message": "Ngenyanga"
+  },
+  "periodDay": {
+    "message": "Ngelilanga"
+  },
+  "periodHour": {
+    "message": "Nge-awa"
+  },
+  "tickAll": {
+    "message": "Tonkhe"
+  },
+  "tickNone": {
+    "message": "Kute"
+  },
+  "nothingTicked": {
+    "message": "Kute lokufakwe luphawu."
+  },
+  "knownTag": {
+    "message": "sibanjwe phambilini"
+  },
+  "pictureSend": {
+    "message": "Tfumela sitfombe"
+  },
+  "pictureSkip": {
+    "message": "Ngaphandle kwesitfombe"
+  },
+  "pictureDrawing": {
+    "message": "Likhasi liyadvwetjwa…"
+  },
+  "pictureSending": {
+    "message": "Sitfombe siyatfunyelwa…"
+  },
+  "languageLabel": {
+    "message": "Lulwimi"
+  },
+  "languageFollow": {
+    "message": "Landzela ibrawuza"
+  },
+  "reviewPageTitle": {
+    "message": "Buyeketa sikhangiso lesibanjiwe"
+  },
+  "forgetPostulo": {
+    "message": "Khohlwa le-Postulo"
+  },
+  "fillForm": {
+    "message": "Gcwalisa lelifomu"
+  },
+  "filling": {
+    "message": "Lifomu liyagcwaliswa…"
+  }
+}

@@ -1,1 +1,583 @@
-{}
+{
+  "extensionDescription": {
+    "message": "Misambotra ny filazana asa jerenao, mitahiry azy ao amin'ny navigateranao, ary mandefa azy any amin'ny Postulo anao mba hojerena rehefa milaza ianao. Tsy misy mandeha any an-kafa."
+  },
+  "actionTitle": {
+    "message": "Hisambotra ity filazana asa ity ao amin'ny Postulo"
+  },
+  "postuloUnreachable": {
+    "message": "Tsy tratra i Postulo: miandry ao amin'ity navigatera ity izay alefanao mandra-pamaliany."
+  },
+  "footerSlow": {
+    "message": "Miadana mamaly i Postulo"
+  },
+  "waitingInPostulo": {
+    "message": "Miandry hojerena ao amin'ny Postulo"
+  },
+  "nothingWaiting": {
+    "message": "Tsy misy miandry hojerena."
+  },
+  "lastListed": {
+    "message": "Araka ny lisitra farany nomen'i Postulo, tamin'ny $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "capturesOfPosting": {
+    "message": "Voasambotra avy amin'ity filazana asa ity: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "waitingForReview": {
+    "message": "Miandry hojerena: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureHint": {
+    "message": "Vakiana eto ny pejy, ao amin'ny navigateranao. Ny Postulo anao, rehefa voakirana, dia anontaniana fotsiny raha efa manana ny filazana asa ao amin'ny pejy izy, amin'ny adiresiny, ny lohateniny ary ny orinasa; mandeha ny pejy rehefa alefanao."
+  },
+  "allowing": {
+    "message": "Avela hahatratra ny Postulo anao ny fanitarana…"
+  },
+  "noPermission": {
+    "message": "Raha tsy misy fahazoan-dalana hahatratra ny Postulo anao, tsy misy azo alefa."
+  },
+  "captured": {
+    "message": "Nosamborina. Jereo alohan'ny hampidirana azy ho filazana asa."
+  },
+  "instanceHint": {
+    "message": "Ny adiresy anokafanao azy. https, raha tsy mandeha amin'ity milina ity izy."
+  },
+  "tokenHint": {
+    "message": "Natao tao amin'ny $PATH$ ao amin'ny Postulo, miaraka amin'ny faritra fahazoan-dalana $SCOPE$ fa tsy misy hafa. Tehirizina amin'ity fitaovana ity ihany izy, ary tsy ampitoviana amin'ny kaonty navigatera mihitsy.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "scope": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenPath": {
+    "message": "Fikirana → Token API"
+  },
+  "shortcutHint": {
+    "message": "Ny fanindriana ny bokotra, na $SHORTCUT$, dia mamaky ny pejy jerenao, eto amin'ny navigatera. Tsy misy pejy vakiana raha tsy mangataka ianao, ary tsy misy mandeha raha tsy any amin'ny Postulo anao manokana: anontaniana izy raha efa manana ny filazana asa, amin'ny adiresiny, ny lohateniny ary ny orinasa, ary alefa aminy ny pejy rehefa milaza ianao.",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenMissing": {
+    "message": "Apetaho ny token nasehon'i Postulo anao."
+  },
+  "saved": {
+    "message": "Voatahiry. Handefa pejy any amin'ny $HOST$ ny bokotra manomboka izao.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedNoPermission": {
+    "message": "Voatahiry, saingy nandà ny fahazoan-dalana hahatratra azy ny navigatera; avelao izany ao amin'ny fahazoan-dalan'ny fanitarana."
+  },
+  "asking": {
+    "message": "Manontany an'i Postulo hoe an'iza ity token ity…"
+  },
+  "addressRefused": {
+    "message": "Nolavina ny fahazoan-dalana hahatratra io adiresy io."
+  },
+  "tokenIs": {
+    "message": "Token “$NAME$” ho an'ny $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Token “$NAME$” ho an'ny $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "lacksCaptures": {
+    "message": "Tsy manana ny faritra fahazoan-dalana captures izy, ka tsy afaka misambotra."
+  },
+  "noCredentialsInAddress": {
+    "message": "Aza ampidirina ao amin'ny adiresy ny anaran'ny mpisera sy ny tenimiafina: tsy hifandray mihitsy izy, ary haseho ao amin'ny varavarankely kely ny tenimiafina."
+  },
+  "tokenTooWide": {
+    "message": "Afaka manao ireto koa ity token ity: $SCOPES$. Ny faritra fahazoan-dalana captures ihany no ilain'ny fanitarana: mamoaha token manana io faritra io irery ary esory ity iray ity.",
+    "placeholders": {
+      "scopes": {
+        "content": "$1"
+      }
+    }
+  },
+  "permissionRefused": {
+    "message": "Tsy navela ny adiresin'i Postulo, ka tsy nisy nalefa. Tehirizina ary miandry ny voasambotra: avelao ny adiresy ary tsindrio indray ny Handefa."
+  },
+  "enterAddress": {
+    "message": "Ampidiro ny adiresin'ny Postulo anao."
+  },
+  "notAnAddress": {
+    "message": "Toa tsy adiresy an-tranonkala io."
+  },
+  "httpsOnly": {
+    "message": "Ampiasao ny https ho an'izay rehetra tsy ao amin'ny milinao manokana: miaraka amin'ny fangatahana tsirairay ny token."
+  },
+  "tokenRefused": {
+    "message": "Tsy ekein'i Postulo ity token ity. Hamarino ao amin'ny $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Tsy avela hisambotra ity token ity."
+  },
+  "tooMany": {
+    "message": "Voasambotra betsaka loatra tao anatin'ny fotoana fohy. Miandrasa iray minitra dia andramo indray."
+  },
+  "noTab": {
+    "message": "Tsy misy takelaka hovakiana."
+  },
+  "notWebPage": {
+    "message": "Pejin-tranonkala ihany no azo samborina."
+  },
+  "unreadable": {
+    "message": "Tsy voavaky ny pejy. Misy pejy sasany manakana ny fanitarana."
+  },
+  "notPostulo": {
+    "message": "Namaly io adiresy io, saingy tsy toy ny Postulo. Hamarino ny adiresy, sy izay pejy fidirana mety eo alohany."
+  },
+  "addressTooLong": {
+    "message": "Lava noho izay ekein'i Postulo ny adiresin'ity pejy ity, na dia tsy misy ny ampahany aorian'ny “#” aza, ka tsy nalefa ny voasambotra. Ampio amin'ny tanana ao amin'ny Postulo kosa ny filazana asa."
+  },
+  "reviewHint": {
+    "message": "Ity no novakiana tao amin'ny pejy. Ahitsio izay diso. Ny Postulo anao dia anontaniana fotsiny raha efa manana ity filazana asa ity izy, amin'ny adiresy, ny lohateny ary ny orinasa novakiana; mandeha ny pejy sy ny fanitsianao rehefa alefanao."
+  },
+  "notConnected": {
+    "message": "Mbola tsy mifandray amin'ny Postulo: tehirizina ao amin'ity navigatera ity izay samborinao."
+  },
+  "keep": {
+    "message": "Hitahiry ao amin'ity navigatera ity"
+  },
+  "kept": {
+    "message": "Voatahiry ao amin'ity navigatera ity. Alefaso any amin'ny Postulo rehefa vonona ianao."
+  },
+  "storageFull": {
+    "message": "Feno ny toerana fitehirizan'ity navigatera ity ho an'ny Postulo. Alefaso na fafao ny voasambotra sasany, dia andramo indray."
+  },
+  "alreadyKept": {
+    "message": "Efa notehirizinao ity pejy ity ary mbola tsy nalefanao: ity no dikanao."
+  },
+  "nothingRead": {
+    "message": "Tsy nisy azo novakiana tao amin'ity pejy ity. Fenoy izay fantatrao. Ny Postulo anao dia anontaniana fotsiny raha efa manana ny adiresin'ny pejy izy; mandeha izay fenoinao rehefa alefanao."
+  },
+  "waiting": {
+    "message": "Tsy tratra i Postulo amin'izao fotoana izao. Tehirizina ao amin'ity navigatera ity izy ary alefa raha vao mamaly i Postulo."
+  },
+  "waitingOffline": {
+    "message": "Mandeha ny bokotra fitsapana, ka miandry ao amin'ity navigatera ity izy. Handeha izy raha vao tsy mandeha intsony ny bokotra."
+  },
+  "waitingAccount": {
+    "message": "Tehirizina ao amin'ity navigatera ity izy ary alefa raha vao voavaha izany."
+  },
+  "sendNeedsSetup": {
+    "message": "Voatahiry ao amin'ity navigatera ity, halefa rehefa voakirana ny Postulo anao."
+  },
+  "capturesTitle": {
+    "message": "Voasambotra ao amin'ity navigatera ity"
+  },
+  "capturesIntro": {
+    "message": "Filazana asa nosamborinao, tehirizina eto mandra-pahatongany any amin'ny Postulo anao. Mandeha izay alefanao raha vao tratra i Postulo."
+  },
+  "nothingKept": {
+    "message": "Tsy misy voatahiry ao amin'ity navigatera ity."
+  },
+  "sendAll": {
+    "message": "Handefa izay rehetra mbola tsy nalefa"
+  },
+  "clearSent": {
+    "message": "Hanadio ireo efa nalefa"
+  },
+  "holdBack": {
+    "message": "Hitazona azy eto kosa"
+  },
+  "deleteConfirm": {
+    "message": "Hamafa ity voasambotra ity ve? Mbola tsy tonga any amin'ny Postulo izy, ka eto ihany no misy azy."
+  },
+  "offlineLabel": {
+    "message": "Manao ho toy ny tsy tratra i Postulo"
+  },
+  "offlineHint": {
+    "message": "Ho an'ny fitsapana. Raha mandeha ity, tsy misy alefa: miandry ao amin'ity navigatera ity ny voasambotra toy ny hoe maty i Postulo, ary mandeha raha vao tsy mandeha intsony ity."
+  },
+  "offlineOn": {
+    "message": "Mandeha ny bokotra fitsapana: tsy misy alefa any amin'ny Postulo."
+  },
+  "offlineOff": {
+    "message": "Tsy mandeha ny bokotra fitsapana: mandeha any amin'ny Postulo izao izay miandry."
+  },
+  "logCleared": {
+    "message": "Foana ny diarin'ny rafitra."
+  },
+  "logHint": {
+    "message": "Izay nataon'ny fanitarana, mba hahitana ny antony tsy nandehanan'ny zavatra iray. Tsy misy token na zavatra avy amin'ny pejy ao aminy."
+  },
+  "postingsFound": {
+    "message": "Filazana asa $COUNT$ no voatanisa ao amin'ity pejy ity.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "tickHint": {
+    "message": "Marihio izay mendrika hotehirizina. Samy lasa voasambotra manokana avy izy ireo, vakian'i Postulo indray."
+  },
+  "keptMany": {
+    "message": "Voasambotra $COUNT$ no voatahiry ao amin'ity navigatera ity.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentMany": {
+    "message": "Voasambotra $COUNT$ no nalefa hojerena.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refusedSome": {
+    "message": "$COUNT$ no nolavina; ny lisitry ny voasambotra no milaza ny antony.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownListing": {
+    "message": "Efa nosamborina teo aloha: ao amin'ny filazana asanao hatramin'ny $WHEN$ amin'ny anarana hoe $TITLE$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      },
+      "title": {
+        "content": "$2"
+      }
+    }
+  },
+  "knownCapture": {
+    "message": "Efa miandry hojerena ao amin'ny Postulo, hatramin'ny $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownSimilar": {
+    "message": "Misy filazana asa manana ity lohateny ity ao amin'ity orinasa ity: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownOpen": {
+    "message": "Hanokatra azy ao amin'ny Postulo"
+  },
+  "pictureOffer": {
+    "message": "Afaka mitahiry sarin'ny pejy manontolo araka ny hitanao azy i Postulo, na niditra ianao na tsia. Handefa iray ve?"
+  },
+  "pictureSent": {
+    "message": "Nalefa ny sary."
+  },
+  "pictureNotKept": {
+    "message": "Tsy notehirizin'i Postulo ny sary. Tsy voakasika ny voasambotra."
+  },
+  "pictureTooBig": {
+    "message": "Lehibe loatra ny pejy raha halefa ho sary."
+  },
+  "pictureFailed": {
+    "message": "Tsy azo natao sary ny pejy. Mbola ilay nosamborinao ve izy?"
+  },
+  "languageHint": {
+    "message": "Volavolany tsy mbola nojeren'ny mpiteny ny fiteny rehetra ankoatra ny anglisy. Mihatra avy hatrany, tsy mila Hitahiry."
+  },
+  "savedOtherAddress": {
+    "message": "Voatahiry. Voasambotra $COUNT$ no niandry ny adiresy hafa: alefaso indray avy amin'ny Voasambotra ao amin'ity navigatera ity.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "forgotten": {
+    "message": "Hadino. Tsy mitazona adiresy na token intsony ity navigatera ity. Tehirizina ny voasambotra, ary tsy hisy halefa."
+  },
+  "fillTokenLabel": {
+    "message": "Token hamenoana taratasy (tsy voatery)"
+  },
+  "fillTokenHint": {
+    "message": "Token faharoa afaka mamaky ny mombamomba anao, hamenoana ny taratasy fenoina ao amin'ny pejy jerenao. Avelao ho foana dia tsy afaka mameno taratasy ny fanitarana. Ampiasaina rehefa manindry ny bokotra ianao ihany izy, ary tehirizina amin'ity fitaovana ity ihany."
+  },
+  "fillHint": {
+    "message": "Mametraka ny anaranao sy ny mailakao ao amin'ireo saha foana fantany izy, ary manamarika azy ireo. Tsy misy alefa: vakianao ary alefanao ihany."
+  },
+  "filled": {
+    "message": "Saha $COUNT$ no nofenoina, voamarika amin'ny sisiny manga. Vakio, avy eo alefaso ihany ny taratasy.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filledNothing": {
+    "message": "Tsy nisy fantatra ho saha hofenoina teto, na efa nisy votoatiny avokoa ny saha rehetra."
+  },
+  "fillLeft": {
+    "message": "Navela ho anao: $FIELDS$",
+    "placeholders": {
+      "fields": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerOnline": {
+    "message": "Mamaly i Postulo"
+  },
+  "reviewHeading": {
+    "message": "Mila jerena"
+  },
+  "settings": {
+    "message": "Fikirana"
+  },
+  "setUp": {
+    "message": "Handamina azy"
+  },
+  "capture": {
+    "message": "Hisambotra ity filazana asa ity"
+  },
+  "addListing": {
+    "message": "Hanampy filazana asa"
+  },
+  "review": {
+    "message": "Hijery ao amin'ny Postulo"
+  },
+  "reading": {
+    "message": "Mamaky ny pejy…"
+  },
+  "sending": {
+    "message": "Mandefa any amin'ny Postulo…"
+  },
+  "readBy": {
+    "message": "Novakian'ny $SOURCE$",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "Filazana asa tsy misy lohateny"
+  },
+  "optionsTitle": {
+    "message": "Fikirana Postulo"
+  },
+  "instanceLabel": {
+    "message": "Ny Postulo anao"
+  },
+  "tokenLabel": {
+    "message": "Token API"
+  },
+  "save": {
+    "message": "Hitahiry"
+  },
+  "test": {
+    "message": "Hanandrana"
+  },
+  "answered": {
+    "message": "Namaly $STATUS$ i Postulo.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "Handefa hojerena"
+  },
+  "stateKept": {
+    "message": "Tsy nalefa"
+  },
+  "stateWaiting": {
+    "message": "Miandry an'i Postulo"
+  },
+  "stateSent": {
+    "message": "Nalefa"
+  },
+  "stateRefused": {
+    "message": "Nolavina"
+  },
+  "tryNow": {
+    "message": "Hanandrana izao"
+  },
+  "troubleshooting": {
+    "message": "Fitsapana sy famahana olana"
+  },
+  "downloadLog": {
+    "message": "Hisintona ny diarin'ny rafitra"
+  },
+  "clearLog": {
+    "message": "Hamafa ny diarin'ny rafitra"
+  },
+  "delete": {
+    "message": "Hamafa"
+  },
+  "edit": {
+    "message": "Hanitsy"
+  },
+  "fieldTitle": {
+    "message": "Anaran'ny asa"
+  },
+  "fieldCompany": {
+    "message": "Orinasa"
+  },
+  "fieldLocation": {
+    "message": "Toerana"
+  },
+  "fieldRemote": {
+    "message": "Fomba fiasana"
+  },
+  "fieldEmployment": {
+    "message": "Karazana asa"
+  },
+  "fieldSalaryFrom": {
+    "message": "Karama manomboka amin'ny"
+  },
+  "fieldSalaryTo": {
+    "message": "Karama hatramin'ny"
+  },
+  "fieldCurrency": {
+    "message": "Karazam-bola"
+  },
+  "fieldPeriod": {
+    "message": "Vanim-potoana"
+  },
+  "fieldCloses": {
+    "message": "Daty famaranana"
+  },
+  "fieldDescription": {
+    "message": "Famaritana"
+  },
+  "remoteOnsite": {
+    "message": "Eny an-toerana"
+  },
+  "remoteHybrid": {
+    "message": "Mifangaro"
+  },
+  "remoteRemote": {
+    "message": "Lavitra"
+  },
+  "employmentFullTime": {
+    "message": "Ora feno"
+  },
+  "employmentPartTime": {
+    "message": "Ampahan'ora"
+  },
+  "employmentContract": {
+    "message": "Fifanarahana"
+  },
+  "employmentFreelance": {
+    "message": "Mahaleo tena"
+  },
+  "employmentInternship": {
+    "message": "Fiofanana"
+  },
+  "employmentApprenticeship": {
+    "message": "Fianarana asa"
+  },
+  "periodYear": {
+    "message": "Isan-taona"
+  },
+  "periodMonth": {
+    "message": "Isam-bolana"
+  },
+  "periodDay": {
+    "message": "Isan'andro"
+  },
+  "periodHour": {
+    "message": "Isan'ora"
+  },
+  "tickAll": {
+    "message": "Rehetra"
+  },
+  "tickNone": {
+    "message": "Tsy misy"
+  },
+  "nothingTicked": {
+    "message": "Tsy misy voamarika."
+  },
+  "knownTag": {
+    "message": "efa nosamborina teo aloha"
+  },
+  "pictureSend": {
+    "message": "Handefa ny sary"
+  },
+  "pictureSkip": {
+    "message": "Tsy misy sary"
+  },
+  "pictureDrawing": {
+    "message": "Manao sarin'ny pejy…"
+  },
+  "pictureSending": {
+    "message": "Mandefa ny sary…"
+  },
+  "languageLabel": {
+    "message": "Fiteny"
+  },
+  "languageFollow": {
+    "message": "Hanaraka ny navigatera"
+  },
+  "reviewPageTitle": {
+    "message": "Hijery voasambotra"
+  },
+  "forgetPostulo": {
+    "message": "Hanadino ity Postulo ity"
+  },
+  "fillForm": {
+    "message": "Hameno ity taratasy fenoina ity"
+  },
+  "filling": {
+    "message": "Mameno ny taratasy fenoina…"
+  }
+}

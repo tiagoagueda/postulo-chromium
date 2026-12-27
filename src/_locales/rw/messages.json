@@ -1,1 +1,583 @@
-{}
+{
+  "extensionDescription": {
+    "message": "Fata itangazo ry’akazi urimo kureba, uribike muri mushakisha yawe, maze uryohereze muri Postulo yawe bwite kugira ngo risuzumwe igihe ubishakiye. Nta handi hantu na hamwe hagira ikijyayo."
+  },
+  "actionTitle": {
+    "message": "Fata iri tangazo muri Postulo"
+  },
+  "postuloUnreachable": {
+    "message": "Postulo ntishobora kugerwaho: ibyo wohereza bitegereza muri iyi mushakisha kugeza isubije."
+  },
+  "footerSlow": {
+    "message": "Postulo iratinda gusubiza"
+  },
+  "waitingInPostulo": {
+    "message": "Bitegereje gusuzumwa muri Postulo"
+  },
+  "nothingWaiting": {
+    "message": "Nta gitegereje gusuzumwa."
+  },
+  "lastListed": {
+    "message": "Uko Postulo yabigaragaje bwa nyuma, ku wa $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "capturesOfPosting": {
+    "message": "Ibyafashwe by’iri tangazo: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "waitingForReview": {
+    "message": "Bitegereje gusuzumwa: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureHint": {
+    "message": "Ipaji isomerwa hano, muri mushakisha yawe. Postulo yawe, imaze gutegurwa, ibazwa gusa niba isanzwe ifite amatangazo yo kuri iyi paji, hakurikijwe aderesi yayo, umutwe n’ikigo; ipaji igenda iyo uyohereje."
+  },
+  "allowing": {
+    "message": "Birimo kwemerera inyongera ya mushakisha kugera kuri Postulo yawe…"
+  },
+  "noPermission": {
+    "message": "Hatari uruhushya rwo kugera kuri Postulo yawe, nta gishobora koherezwa."
+  },
+  "captured": {
+    "message": "Byafashwe. Bisuzume mbere y’uko bijya mu matangazo yawe."
+  },
+  "instanceHint": {
+    "message": "Aderesi uyifunguriraho. Ni https, keretse ikorera kuri iyi mashini."
+  },
+  "tokenHint": {
+    "message": "Ikorerwa muri $PATH$ muri Postulo, ifite uruhushya rwa $SCOPE$ gusa. Ibikwa kuri iki gikoresho gusa, ntinyuzwa na rimwe muri konti ya mushakisha.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "scope": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenPath": {
+    "message": "Igenamiterere → Tokeni za API"
+  },
+  "shortcutHint": {
+    "message": "Gukanda buto, cyangwa $SHORTCUT$, bisoma ipaji urimo kureba, hano muri mushakisha. Nta paji isomwa utabisabye, kandi nta kijya ahandi uretse muri Postulo yawe bwite: ibazwa niba isanzwe ifite iryo tangazo, hakurikijwe aderesi yaryo, umutwe n’ikigo, kandi yohererezwa ipaji igihe ubishakiye.",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenMissing": {
+    "message": "Omeka tokeni Postulo yakweretse."
+  },
+  "saved": {
+    "message": "Byabitswe. Ubu buto izajya yohereza amapaji kuri $HOST$.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedNoPermission": {
+    "message": "Byabitswe, ariko mushakisha yanze uruhushya rwo kuyigeraho; rwemere mu mpushya z’inyongera ya mushakisha."
+  },
+  "asking": {
+    "message": "Birimo kubaza Postulo nyiri iyi tokeni…"
+  },
+  "addressRefused": {
+    "message": "Uruhushya rwo kugera kuri iyo aderesi rwanzwe."
+  },
+  "tokenIs": {
+    "message": "Tokeni “$NAME$” ya $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Tokeni “$NAME$” ya $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "lacksCaptures": {
+    "message": "Nta ruhushya rwa captures ifite, bityo ntishobora gufata amatangazo."
+  },
+  "noCredentialsInAddress": {
+    "message": "Ntushyire izina ukoresha n’ijambobanga muri aderesi: ntiyahuza na rimwe, kandi ijambobanga ryagaragara mu kadirishya."
+  },
+  "tokenTooWide": {
+    "message": "Iyi tokeni ishobora no gukora ibi: $SCOPES$. Inyongera ya mushakisha ikeneye uruhushya rwa captures gusa: kora tokeni ifite urwo ruhushya rwonyine, maze iyi uyiteshe agaciro.",
+    "placeholders": {
+      "scopes": {
+        "content": "$1"
+      }
+    }
+  },
+  "permissionRefused": {
+    "message": "Aderesi ya Postulo ntiyemewe, bityo nta cyoherejwe. Icyafashwe cyabitswe kandi kirategereje: emera iyo aderesi maze wongere ukande Ohereza."
+  },
+  "enterAddress": {
+    "message": "Andika aderesi ya Postulo yawe."
+  },
+  "notAnAddress": {
+    "message": "Ibyo ntibisa na aderesi yo ku rubuga."
+  },
+  "httpsOnly": {
+    "message": "Koresha https ku kintu cyose kitari ku mashini yawe bwite: tokeni ijyana na buri cyifuzo."
+  },
+  "tokenRefused": {
+    "message": "Postulo ntiyemera iyi tokeni. Yigenzurire muri $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Iyi tokeni ntiyemerewe gufata amatangazo."
+  },
+  "tooMany": {
+    "message": "Hafashwe ibintu byinshi cyane mu gihe gito. Tegereza umunota umwe wongere ugerageze."
+  },
+  "noTab": {
+    "message": "Nta paji ifunguye yo gusoma."
+  },
+  "notWebPage": {
+    "message": "Hashobora gufatwa amapaji yo ku rubuga gusa."
+  },
+  "unreadable": {
+    "message": "Ipaji ntiyashoboye gusomwa. Amapaji amwe akumira inyongera za mushakisha."
+  },
+  "notPostulo": {
+    "message": "Iyo aderesi yasubije, ariko si nka Postulo. Genzura aderesi, n’ipaji yo kwinjira yaba iyiri imbere."
+  },
+  "addressTooLong": {
+    "message": "Aderesi y’iyi paji ni ndende kurusha iyo Postulo yemera, nubwo havanwamo igice gikurikira “#”, bityo icyafashwe nticyoherejwe. Ahubwo ongeraho itangazo muri Postulo wowe ubwawe."
+  },
+  "reviewHint": {
+    "message": "Ibi ni byo byasomwe ku ipaji. Kosora ikitari cyo cyose. Postulo yawe ibazwa gusa niba isanzwe ifite iri tangazo, hakurikijwe aderesi, umutwe n’ikigo byasomwe; ipaji n’ibyo wakosoye bigenda iyo ubyohereje."
+  },
+  "notConnected": {
+    "message": "Ntirahuzwa na Postulo: ibyo ufata bibikwa muri iyi mushakisha."
+  },
+  "keep": {
+    "message": "Bika muri iyi mushakisha"
+  },
+  "kept": {
+    "message": "Byabitswe muri iyi mushakisha. Byohereze muri Postulo igihe cyose witeguye."
+  },
+  "storageFull": {
+    "message": "Umwanya iyi mushakisha igenera Postulo wuzuye. Ohereza cyangwa usibe bimwe mu byafashwe, hanyuma wongere ugerageze."
+  },
+  "alreadyKept": {
+    "message": "Iyi paji wari usanzwe warayibitse ariko nturayohereza: iyi ni verisiyo yawe."
+  },
+  "nothingRead": {
+    "message": "Nta cyashoboye gusomwa kuri iyi paji. Uzuza ibyo uzi. Postulo yawe ibazwa gusa niba isanzwe ifite aderesi y’iyi paji; ibyo wujuje bigenda iyo ubyohereje."
+  },
+  "waiting": {
+    "message": "Postulo ntishobora kugerwaho ubu. Byabitswe muri iyi mushakisha kandi biroherezwa Postulo nikimara gusubiza."
+  },
+  "waitingOffline": {
+    "message": "Buto y’igerageza irakora, bityo bitegereje muri iyi mushakisha. Biragenda iyo buto nimara kuzimywa."
+  },
+  "waitingAccount": {
+    "message": "Byabitswe muri iyi mushakisha kandi bizoherezwa ibyo nibimara gukosorwa."
+  },
+  "sendNeedsSetup": {
+    "message": "Byabitswe muri iyi mushakisha, bizoherezwa Postulo yawe nimara gutegurwa."
+  },
+  "capturesTitle": {
+    "message": "Ibyafashwe biri muri iyi mushakisha"
+  },
+  "capturesIntro": {
+    "message": "Amatangazo wafashe, abikwa hano kugeza ageze muri Postulo yawe. Ibyo wohereza bigenda Postulo ikimara kugerwaho."
+  },
+  "nothingKept": {
+    "message": "Nta kibitswe muri iyi mushakisha."
+  },
+  "sendAll": {
+    "message": "Ohereza ibitaroherejwe byose"
+  },
+  "clearSent": {
+    "message": "Kuraho ibyoherejwe"
+  },
+  "holdBack": {
+    "message": "Ahubwo bigumane hano"
+  },
+  "deleteConfirm": {
+    "message": "Gusiba iki cyafashwe? Ntikiragera muri Postulo, bityo kiri hano honyine."
+  },
+  "offlineLabel": {
+    "message": "Kora nk’aho Postulo idashobora kugerwaho"
+  },
+  "offlineHint": {
+    "message": "Bigenewe igerageza. Igihe ibi byaka, nta cyoherezwa: ibyafashwe bitegereza muri iyi mushakisha nk’uko byagenda Postulo idakora, maze bikagenda bimaze kuzimywa."
+  },
+  "offlineOn": {
+    "message": "Buto y’igerageza irakora: nta cyoherezwa muri Postulo."
+  },
+  "offlineOff": {
+    "message": "Buto y’igerageza irazimye: ibitegereje birajya muri Postulo nonaha."
+  },
+  "logCleared": {
+    "message": "Urutonde rw’ibyakozwe nta kintu ruriho."
+  },
+  "logHint": {
+    "message": "Ibyo inyongera ya mushakisha yakoze, kugira ngo umenye impamvu ikintu kitakunze. Nta tokeni irimo kandi nta kintu cyo ku mapaji kirimo."
+  },
+  "postingsFound": {
+    "message": "Iyi paji iriho amatangazo $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "tickHint": {
+    "message": "Shyira akamenyetso ku yo ushaka kubika. Buri ryose rihinduka icyafashwe cyaryo, Postulo ikongera kurisoma."
+  },
+  "keptMany": {
+    "message": "Ibyafashwe $COUNT$ byabitswe muri iyi mushakisha.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentMany": {
+    "message": "Ibyafashwe $COUNT$ byoherejwe gusuzumwa.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refusedSome": {
+    "message": "Ibyafashwe $COUNT$ byanzwe; urutonde rwabyo ruvuga impamvu.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownListing": {
+    "message": "Ryafashwe mbere: riri mu matangazo yawe kuva ku wa $WHEN$ nka $TITLE$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      },
+      "title": {
+        "content": "$2"
+      }
+    }
+  },
+  "knownCapture": {
+    "message": "Risanzwe ritegereje gusuzumwa muri Postulo, kuva ku wa $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownSimilar": {
+    "message": "Hari itangazo rifite uyu mutwe muri iki kigo: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownOpen": {
+    "message": "Rifungure muri Postulo"
+  },
+  "pictureOffer": {
+    "message": "Postulo ishobora kubika ishusho y’ipaji yose uko uyibona, waba winjiye cyangwa utinjiye. Urayohereza?"
+  },
+  "pictureSent": {
+    "message": "Ishusho yoherejwe."
+  },
+  "pictureNotKept": {
+    "message": "Postulo ntiyabitse ishusho. Icyafashwe cyo nta cyo cyabaye."
+  },
+  "pictureTooBig": {
+    "message": "Ipaji ni nini cyane ku buryo itakoherezwa nk’ishusho."
+  },
+  "pictureFailed": {
+    "message": "Ishusho y’ipaji ntiyashoboye gukorwa. Ese iracyari ya yindi wafashe?"
+  },
+  "languageHint": {
+    "message": "Buri rurimi uretse Icyongereza ni imbanzirizamushinga itarasuzumwa n’umuntu uruvuga. Bihita bikurikizwa, bitabaye ngombwa gukanda Bika."
+  },
+  "savedOtherAddress": {
+    "message": "Byabitswe. Ibyafashwe $COUNT$ byari bitegereje iyindi aderesi: ongera ubyohereze uhereye ku Byafashwe biri muri iyi mushakisha.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "forgotten": {
+    "message": "Byibagiranye. Iyi mushakisha ntigifite aderesi cyangwa tokeni. Ibyafashwe byabitswe, kandi nta na kimwe kizoherezwa."
+  },
+  "fillTokenLabel": {
+    "message": "Tokeni yo kuzuza amafishi (si ngombwa)"
+  },
+  "fillTokenHint": {
+    "message": "Tokeni ya kabiri ishobora gusoma amakuru yawe, kugira ngo yuzuze ifishi iri ku ipaji urimo kureba. Harekere ubusa maze inyongera ya mushakisha ntizashobore kuzuza amafishi. Ikoreshwa gusa iyo ukanze buto, kandi ibikwa kuri iki gikoresho gusa."
+  },
+  "fillHint": {
+    "message": "Ishyira izina ryawe na imeyili yawe mu tuzu turimo ubusa imenye, ikadushyiraho ikimenyetso. Nta cyoherezwa: ni wowe ubisoma ukabyiyoherereza."
+  },
+  "filled": {
+    "message": "Hujujwe utuzu $COUNT$, turiho ikimenyetso cy’umurongo w’ubururu utuzengurutse. Dusome, hanyuma wohereze ifishi wowe ubwawe.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filledNothing": {
+    "message": "Nta kazu ko kuzuza kamenyekanye hano, cyangwa se buri kazu kari gasanzwe karimo ikintu."
+  },
+  "fillLeft": {
+    "message": "Utwo wasigiwe: $FIELDS$",
+    "placeholders": {
+      "fields": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerOnline": {
+    "message": "Postulo irasubiza"
+  },
+  "reviewHeading": {
+    "message": "Bikeneye gusuzumwa"
+  },
+  "settings": {
+    "message": "Igenamiterere"
+  },
+  "setUp": {
+    "message": "Tegura"
+  },
+  "capture": {
+    "message": "Fata iri tangazo"
+  },
+  "addListing": {
+    "message": "Ongeraho itangazo"
+  },
+  "review": {
+    "message": "Suzumira muri Postulo"
+  },
+  "reading": {
+    "message": "Ipaji irimo gusomwa…"
+  },
+  "sending": {
+    "message": "Birimo koherezwa kuri Postulo…"
+  },
+  "readBy": {
+    "message": "Byasomwe na $SOURCE$",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "Itangazo ridafite umutwe"
+  },
+  "optionsTitle": {
+    "message": "Igenamiterere rya Postulo"
+  },
+  "instanceLabel": {
+    "message": "Postulo yawe"
+  },
+  "tokenLabel": {
+    "message": "Tokeni ya API"
+  },
+  "save": {
+    "message": "Bika"
+  },
+  "test": {
+    "message": "Gerageza"
+  },
+  "answered": {
+    "message": "Postulo yashubije $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "Ohereza ngo bisuzumwe"
+  },
+  "stateKept": {
+    "message": "Ntibyoherejwe"
+  },
+  "stateWaiting": {
+    "message": "Bitegereje Postulo"
+  },
+  "stateSent": {
+    "message": "Byoherejwe"
+  },
+  "stateRefused": {
+    "message": "Byanzwe"
+  },
+  "tryNow": {
+    "message": "Gerageza nonaha"
+  },
+  "troubleshooting": {
+    "message": "Igerageza no gukemura ibibazo"
+  },
+  "downloadLog": {
+    "message": "Manura urutonde rw’ibyakozwe"
+  },
+  "clearLog": {
+    "message": "Hanagura urutonde rw’ibyakozwe"
+  },
+  "delete": {
+    "message": "Siba"
+  },
+  "edit": {
+    "message": "Hindura"
+  },
+  "fieldTitle": {
+    "message": "Izina ry’umwanya"
+  },
+  "fieldCompany": {
+    "message": "Ikigo"
+  },
+  "fieldLocation": {
+    "message": "Ahantu"
+  },
+  "fieldRemote": {
+    "message": "Uburyo bwo gukora"
+  },
+  "fieldEmployment": {
+    "message": "Ubwoko bw’akazi"
+  },
+  "fieldSalaryFrom": {
+    "message": "Umushahara uhera kuri"
+  },
+  "fieldSalaryTo": {
+    "message": "Umushahara ugera kuri"
+  },
+  "fieldCurrency": {
+    "message": "Ubwoko bw’ifaranga"
+  },
+  "fieldPeriod": {
+    "message": "Igihe"
+  },
+  "fieldCloses": {
+    "message": "Itariki yo gusoza"
+  },
+  "fieldDescription": {
+    "message": "Ibisobanuro"
+  },
+  "remoteOnsite": {
+    "message": "Gukorera ku kigo"
+  },
+  "remoteHybrid": {
+    "message": "Uburyo buvanze"
+  },
+  "remoteRemote": {
+    "message": "Gukorera kure"
+  },
+  "employmentFullTime": {
+    "message": "Akazi k’igihe cyuzuye"
+  },
+  "employmentPartTime": {
+    "message": "Akazi k’igihe kituzuye"
+  },
+  "employmentContract": {
+    "message": "Amasezerano y’igihe kizwi"
+  },
+  "employmentFreelance": {
+    "message": "Kwikorera"
+  },
+  "employmentInternship": {
+    "message": "Kwimenyereza umwuga"
+  },
+  "employmentApprenticeship": {
+    "message": "Kwigira ku murimo"
+  },
+  "periodYear": {
+    "message": "Ku mwaka"
+  },
+  "periodMonth": {
+    "message": "Ku kwezi"
+  },
+  "periodDay": {
+    "message": "Ku munsi"
+  },
+  "periodHour": {
+    "message": "Ku isaha"
+  },
+  "tickAll": {
+    "message": "Byose"
+  },
+  "tickNone": {
+    "message": "Nta na kimwe"
+  },
+  "nothingTicked": {
+    "message": "Nta kintu cyashyizweho akamenyetso."
+  },
+  "knownTag": {
+    "message": "ryafashwe mbere"
+  },
+  "pictureSend": {
+    "message": "Ohereza ishusho"
+  },
+  "pictureSkip": {
+    "message": "Nta shusho"
+  },
+  "pictureDrawing": {
+    "message": "Ishusho y’ipaji irimo gukorwa…"
+  },
+  "pictureSending": {
+    "message": "Ishusho irimo koherezwa…"
+  },
+  "languageLabel": {
+    "message": "Ururimi"
+  },
+  "languageFollow": {
+    "message": "Kurikiza ururimi rwa mushakisha"
+  },
+  "reviewPageTitle": {
+    "message": "Suzuma icyafashwe"
+  },
+  "forgetPostulo": {
+    "message": "Ibagirwa iyi Postulo"
+  },
+  "fillForm": {
+    "message": "Uzuza iyi fishi"
+  },
+  "filling": {
+    "message": "Ifishi irimo kuzuzwa…"
+  }
+}

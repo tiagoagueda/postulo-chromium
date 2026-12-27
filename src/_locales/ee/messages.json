@@ -1,1 +1,583 @@
-{}
+{
+  "extensionDescription": {
+    "message": "Lé dɔboblododo si nèle kpɔkpɔm, dzrae ɖo ɖe wò browser me, eye nàɖoe ɖe wò ŋutɔ wò Postulo be nàto eme ne ègblɔe. Naneke meyina afi bubu aɖeke o."
+  },
+  "actionTitle": {
+    "message": "Lé dɔboblododo sia ɖe Postulo me"
+  },
+  "postuloUnreachable": {
+    "message": "Womate ŋu aɖo Postulo gbɔ o: nu si nèɖo ɖa la le lalam le browser sia me va se ɖe esime wòaɖo eŋu."
+  },
+  "footerSlow": {
+    "message": "Postulo le blewu le eŋuɖoɖo me"
+  },
+  "waitingInPostulo": {
+    "message": "Ele lalam be nàto eme le Postulo me"
+  },
+  "nothingWaiting": {
+    "message": "Naneke mele lalam be nàto eme o."
+  },
+  "lastListed": {
+    "message": "Abe ale si Postulo ŋlɔ wo ɖe lisia me zi mamlɛtɔ, le $WHEN$ ene.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "capturesOfPosting": {
+    "message": "Zi nenie wolé dɔboblododo sia: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "waitingForReview": {
+    "message": "Esiwo le lalam be nàto eme: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureHint": {
+    "message": "Woxlẽa axaa le afi sia, le wò browser me. Ne èɖo wò Postulo vɔ la, wobianɛ ne axaa ƒe dɔboblododowo le esi xoxo ko, to woƒe adrɛs, tanya kple dɔwɔƒe dzi; axaa yina ne èɖoe ɖa."
+  },
+  "allowing": {
+    "message": "Ele mɔ ɖem na extension la be wòaɖo wò Postulo gbɔ…"
+  },
+  "noPermission": {
+    "message": "Ne womeɖe mɔ be woaɖo wò Postulo gbɔ o la, womate ŋu aɖo naneke ɖa o."
+  },
+  "captured": {
+    "message": "Wolée. To eme hafi wòazu dɔmɔnukpɔkpɔ."
+  },
+  "instanceHint": {
+    "message": "Adrɛs si dzi nèʋunɛ le. Zã https, negbe ele dɔ wɔm le mɔ̃ sia dzi."
+  },
+  "tokenHint": {
+    "message": "Wowɔe le $PATH$ te le Postulo me, kple mɔɖeɖe $SCOPE$ ko, naneke mekpe ɖe eŋu o. Wodzranɛ ɖo ɖe mɔ̃ sia dzi ko, eye womewɔa eƒe sync to browser akɔnta dzi gbeɖe o.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "scope": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenPath": {
+    "message": "Ɖoɖowo → API token-wo"
+  },
+  "shortcutHint": {
+    "message": "Ne èzi buttona alo $SHORTCUT$ dzi la, exlẽa axa si nèle kpɔkpɔm, le browser sia me. Womexlẽa axa aɖeke o va se ɖe esime nàbiae, eye naneke meyina afi aɖeke o negbe wò ŋutɔ wò Postulo gbɔ: wobianɛ ne dɔboblododoa le esi xoxo, to eƒe adrɛs, tanya kple dɔwɔƒe dzi, eye woɖoa axaa ɖee ne ègblɔe.",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenMissing": {
+    "message": "Paste token si Postulo ɖe fia wò."
+  },
+  "saved": {
+    "message": "Wodzrae ɖo. Fifia buttona aɖo axawo ɖe $HOST$.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedNoPermission": {
+    "message": "Wodzrae ɖo, gake browser la gbe mɔɖeɖe be woaɖo egbɔ; ɖe mɔ nɛ le extension la ƒe mɔɖeɖewo me."
+  },
+  "asking": {
+    "message": "Ele Postulo biam be ame ka tɔe nye token sia…"
+  },
+  "addressRefused": {
+    "message": "Wogbe mɔɖeɖe be woaɖo adrɛs ma gbɔ."
+  },
+  "tokenIs": {
+    "message": "Token “$NAME$” na $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Token “$NAME$” na $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "lacksCaptures": {
+    "message": "Mɔɖeɖe captures mele esi o, eya ta mate ŋu alé naneke o."
+  },
+  "noCredentialsInAddress": {
+    "message": "Mègaŋlɔ zãlaŋkɔ kple password ɖe adrɛsa me o: mado ka gbeɖe o, eye password la adze le popup la me."
+  },
+  "tokenTooWide": {
+    "message": "Token sia ate ŋu awɔ esiawo hã: $SCOPES$. Mɔɖeɖe captures koe extension la hiã: wɔ token si si mɔɖeɖe ma ɖeɖe le, eye nàɖe esia ƒe mɔɖeɖe ɖa.",
+    "placeholders": {
+      "scopes": {
+        "content": "$1"
+      }
+    }
+  },
+  "permissionRefused": {
+    "message": "Womeɖe mɔ ɖe Postulo ƒe adrɛsa ŋu o, eya ta womeɖo naneke ɖa o. Wodzra dɔboblododo si wolé la ɖo eye wòle lalam: ɖe mɔ ɖe adrɛsa ŋu eye nàgazi “Ɖoe ɖa” dzi."
+  },
+  "enterAddress": {
+    "message": "Ŋlɔ wò Postulo ƒe adrɛs ɖe eme."
+  },
+  "notAnAddress": {
+    "message": "Ema meɖi web adrɛs o."
+  },
+  "httpsOnly": {
+    "message": "Zã https na nu sia nu si mele wò ŋutɔ wò mɔ̃ dzi o: token la kplɔa biabia ɖe sia ɖe ɖo."
+  },
+  "tokenRefused": {
+    "message": "Postulo melɔ̃ ɖe token sia dzi o. Dzro eme le $PATH$ te.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Womeɖe mɔ na token sia be wòalé nu o."
+  },
+  "tooMany": {
+    "message": "Èlé nu geɖe akpa le ɣeyiɣi kpui aɖe me. Lala miniti ɖeka eye nàgatee kpɔ."
+  },
+  "noTab": {
+    "message": "Tab aɖeke meli woaxlẽ o."
+  },
+  "notWebPage": {
+    "message": "Web axawo koe woate ŋu alé."
+  },
+  "unreadable": {
+    "message": "Womete ŋu xlẽ axaa o. Axa aɖewo xea mɔ na extension-wo."
+  },
+  "notPostulo": {
+    "message": "Adrɛs ma ɖo eŋu, gake menye abe Postulo ene o. Dzro adrɛsa me, kple gege ɖe eme ƒe axa ɖe sia ɖe si ate ŋu anɔ eŋgɔ."
+  },
+  "addressTooLong": {
+    "message": "Axa sia ƒe adrɛs didi wu esi Postulo lɔ̃na ɖe edzi, ne woɖe akpa si kplɔ “#” ɖo ɖa gɔ̃ hã, eya ta womeɖo dɔboblododo si wolé la ɖa o. Wò ŋutɔ tsɔ dɔboblododoa kpe ɖe eŋu le Postulo me boŋ."
+  },
+  "reviewHint": {
+    "message": "Esiae nye nu si woxlẽ tso axaa me. Ɖɔ nu sia nu si mele eteƒe o la ɖo. Wobiaa wò Postulo ne dɔboblododo sia le esi xoxo ko, to adrɛs, tanya kple dɔwɔƒe si woxlẽ dzi; axaa kple wò ɖɔɖɔɖowo yina ne èɖoe ɖa."
+  },
+  "notConnected": {
+    "message": "Womedo ka kple Postulo aɖeke haɖe o: wodzraa nu si nèlé ɖo ɖe browser sia me."
+  },
+  "keep": {
+    "message": "Dzrae ɖo ɖe browser sia me"
+  },
+  "kept": {
+    "message": "Wodzrae ɖo ɖe browser sia me. Ɖoe ɖe Postulo ɣesiaɣi si nèle klalo."
+  },
+  "storageFull": {
+    "message": "Teƒe si browser sia na Postulo la yɔ. Ɖo dɔboblododo siwo wolé dometɔ aɖewo ɖa alo tutu wo, eye nàgatee kpɔ."
+  },
+  "alreadyKept": {
+    "message": "Èdzra axa sia ɖo xoxo eye mèɖoe ɖa haɖe o: esiae nye wò version."
+  },
+  "nothingRead": {
+    "message": "Womete ŋu xlẽ naneke tso axa sia me o. Ŋlɔ nu si nènya ɖe eme. Wobiaa wò Postulo ne axaa ƒe adrɛs le esi xoxo ko; nu si nèŋlɔ ɖe eme yina ne èɖoe ɖa."
+  },
+  "waiting": {
+    "message": "Womate ŋu aɖo Postulo gbɔ fifia o. Wodzrae ɖo ɖe browser sia me eye woaɖoe ɖa enumake si Postulo aɖo eŋu."
+  },
+  "waitingOffline": {
+    "message": "Dodokpɔ ƒe switch la ʋu ɖi, eya ta ele lalam le browser sia me. Ayi ne wotsi switch la."
+  },
+  "waitingAccount": {
+    "message": "Wodzrae ɖo ɖe browser sia me eye woaɖoe ɖa ne woɖɔ ema ɖo."
+  },
+  "sendNeedsSetup": {
+    "message": "Wodzrae ɖo ɖe browser sia me, be woaɖoe ɖa ne èɖo wò Postulo vɔ."
+  },
+  "capturesTitle": {
+    "message": "Dɔboblododo siwo wolé le browser sia me"
+  },
+  "capturesIntro": {
+    "message": "Dɔboblododo siwo nèlé, siwo wodzra ɖo ɖe afi sia va se ɖe esime woaɖo wò Postulo gbɔ. Nu siwo nèɖo ɖa la yina enumake si woate ŋu aɖo Postulo gbɔ."
+  },
+  "nothingKept": {
+    "message": "Womedzra naneke ɖo ɖe browser sia me o."
+  },
+  "sendAll": {
+    "message": "Ɖo nu siwo katã womeɖo ɖa o la ɖa"
+  },
+  "clearSent": {
+    "message": "Ɖe esiwo woɖo ɖa la ɖa"
+  },
+  "holdBack": {
+    "message": "Dzrae ɖo ɖe afi sia boŋ"
+  },
+  "deleteConfirm": {
+    "message": "Matutu dɔboblododo si wolé sia? Meɖo Postulo gbɔ o, eya ta afi sia koe wòle."
+  },
+  "offlineLabel": {
+    "message": "Wɔ nu abe womate ŋu aɖo Postulo gbɔ o ene"
+  },
+  "offlineHint": {
+    "message": "Na dodokpɔ. Ne esia ʋu ɖi la, womeɖoa naneke ɖa o: dɔboblododo siwo wolé la lalana le browser sia me abe ale si woawɔ ne Postulo mele dɔ wɔm o ene, eye woyina ne wotsii."
+  },
+  "offlineOn": {
+    "message": "Dodokpɔ ƒe switch la ʋu ɖi: womeɖoa naneke ɖe Postulo o."
+  },
+  "offlineOff": {
+    "message": "Wotsi dodokpɔ ƒe switch la: nu si le lalam yina ɖe Postulo fifia."
+  },
+  "logCleared": {
+    "message": "Naneke mele log la me o."
+  },
+  "logHint": {
+    "message": "Nu siwo extension la wɔ, be woakpɔ nu si ta nane mewɔ dɔ o. Token mele eme o eye naneke si tso axawo me hã mele eme o."
+  },
+  "postingsFound": {
+    "message": "Dɔboblododo $COUNT$ le axa sia dzi.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "tickHint": {
+    "message": "De dzesi esiwo dze be woadzra ɖo. Wo dometɔ ɖe sia ɖe zua dɔboblododo si wolé ɖe eɖokui si, si Postulo gaxlẽna."
+  },
+  "keptMany": {
+    "message": "Wodzra dɔboblododo $COUNT$ siwo wolé la ɖo ɖe browser sia me.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentMany": {
+    "message": "Woɖo dɔboblododo $COUNT$ siwo wolé la ɖa be nàto eme.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refusedSome": {
+    "message": "Wogbe $COUNT$; dɔboblododo siwo wolé ƒe lisia gblɔ nu si ta.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownListing": {
+    "message": "Wolée kpɔ: ele wò dɔmɔnukpɔkpɔwo me tso $WHEN$ abe $TITLE$ ene.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      },
+      "title": {
+        "content": "$2"
+      }
+    }
+  },
+  "knownCapture": {
+    "message": "Ele lalam be nàto eme le Postulo me xoxo, tso $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownSimilar": {
+    "message": "Dɔmɔnukpɔkpɔ aɖe li si si tanya sia le le dɔwɔƒe sia: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownOpen": {
+    "message": "Ʋui le Postulo me"
+  },
+  "pictureOffer": {
+    "message": "Postulo ate ŋu adzra axa bliboa ƒe nɔnɔmetata ɖo abe ale si nèle ekpɔm ene, ne ège ɖe eme alo mège ɖe eme o. Maɖo ɖeka ɖa?"
+  },
+  "pictureSent": {
+    "message": "Woɖo nɔnɔmetataa ɖa."
+  },
+  "pictureNotKept": {
+    "message": "Postulo medzra nɔnɔmetataa ɖo o. Esia megblẽ naneke le dɔboblododo si wolé la ŋutɔ ŋu o."
+  },
+  "pictureTooBig": {
+    "message": "Axaa lolo akpa be woaɖoe ɖa abe nɔnɔmetata ene."
+  },
+  "pictureFailed": {
+    "message": "Womete ŋu ta axaa o. Ɖe wògale axa si nèlé la dzi?"
+  },
+  "languageHint": {
+    "message": "Gbegbɔgblɔ ɖe sia ɖe, negbe Iŋlisigbe ko, nye ŋɔŋlɔ gbãtɔ si gbea gblɔla aɖeke meto eme haɖe o. Edzea dɔwɔwɔ gɔme enumake, evɔ mèzi “Dzrae ɖo” dzi o."
+  },
+  "savedOtherAddress": {
+    "message": "Wodzrae ɖo. Dɔboblododo $COUNT$ siwo wolé la nɔ adrɛs bubu la lalam: gaɖo wo ɖa tso “Dɔboblododo siwo wolé le browser sia me”.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "forgotten": {
+    "message": "Woŋlɔe be. Adrɛs alo token aɖeke megale browser sia si o. Wodzra dɔboblododo siwo wolé la ɖo, eye womaɖo wo dometɔ aɖeke ɖa o."
+  },
+  "fillTokenLabel": {
+    "message": "Token si woatsɔ aŋlɔ nu ɖe fɔmwo me (menye dzizizi o)"
+  },
+  "fillTokenHint": {
+    "message": "Token evelia si ate ŋu axlẽ ŋuwò nyatakakawo, be wòaŋlɔ nu ɖe fɔm si le axa si nèle kpɔkpɔm dzi la me. Ne ègblẽe ɖi ƒuƒlu la, extension la mate ŋu aŋlɔ nu ɖe fɔmwo me o. Wozãnɛ ne èzi buttona dzi ko, eye wodzranɛ ɖo ɖe mɔ̃ sia dzi ko."
+  },
+  "fillHint": {
+    "message": "Eŋlɔa wò ŋkɔ kple email ɖe ŋɔŋlɔƒe ƒuƒlu siwo wòde dzesii me, eye wòdea dzesi wo. Womeɖoa naneke ɖa o: wò ŋutɔ nàxlẽe ahaɖoe ɖa."
+  },
+  "filled": {
+    "message": "Woŋlɔ nu ɖe ŋɔŋlɔƒe $COUNT$ me, eye wotsɔ fli blɔ ƒo xlã wo. Xlẽ wo, eye emegbe wò ŋutɔ nàɖo fɔma ɖa.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filledNothing": {
+    "message": "Womede dzesi naneke le afi sia abe ŋɔŋlɔƒe si me woaŋlɔ nu ɖo ene o, alo nane le ŋɔŋlɔƒe ɖe sia ɖe me xoxo."
+  },
+  "fillLeft": {
+    "message": "Esiwo wogblẽ ɖi na wò: $FIELDS$",
+    "placeholders": {
+      "fields": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerOnline": {
+    "message": "Postulo le eŋu ɖom"
+  },
+  "reviewHeading": {
+    "message": "Ehiã be nàto eme"
+  },
+  "settings": {
+    "message": "Ɖoɖowo"
+  },
+  "setUp": {
+    "message": "Wɔ eƒe ɖoɖowo"
+  },
+  "capture": {
+    "message": "Lé dɔboblododo sia"
+  },
+  "addListing": {
+    "message": "Tsɔ dɔmɔnukpɔkpɔ kpe ɖe eŋu"
+  },
+  "review": {
+    "message": "To eme le Postulo me"
+  },
+  "reading": {
+    "message": "Ele axaa xlẽm…"
+  },
+  "sending": {
+    "message": "Ele eɖom ɖe Postulo…"
+  },
+  "readBy": {
+    "message": "$SOURCE$ ye xlẽe",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "Dɔboblododo si si tanya mele o"
+  },
+  "optionsTitle": {
+    "message": "Postulo ƒe ɖoɖowo"
+  },
+  "instanceLabel": {
+    "message": "Wò Postulo"
+  },
+  "tokenLabel": {
+    "message": "API token"
+  },
+  "save": {
+    "message": "Dzrae ɖo"
+  },
+  "test": {
+    "message": "Doe kpɔ"
+  },
+  "answered": {
+    "message": "Postulo ɖo eŋu kple $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "Ɖoe ɖa be woato eme"
+  },
+  "stateKept": {
+    "message": "Womeɖoe ɖa o"
+  },
+  "stateWaiting": {
+    "message": "Ele Postulo lalam"
+  },
+  "stateSent": {
+    "message": "Woɖoe ɖa"
+  },
+  "stateRefused": {
+    "message": "Wogbe"
+  },
+  "tryNow": {
+    "message": "Tee kpɔ fifia"
+  },
+  "troubleshooting": {
+    "message": "Dodokpɔ kple kuxiwo gbɔ kpɔkpɔ"
+  },
+  "downloadLog": {
+    "message": "Download log la"
+  },
+  "clearLog": {
+    "message": "Tutu log la me"
+  },
+  "delete": {
+    "message": "Tutui"
+  },
+  "edit": {
+    "message": "Ɖɔe ɖo"
+  },
+  "fieldTitle": {
+    "message": "Dɔƒe ƒe ŋkɔ"
+  },
+  "fieldCompany": {
+    "message": "Dɔwɔƒe"
+  },
+  "fieldLocation": {
+    "message": "Teƒe"
+  },
+  "fieldRemote": {
+    "message": "Dɔwɔwɔ ƒe ɖoɖo"
+  },
+  "fieldEmployment": {
+    "message": "Dɔa ƒomevi"
+  },
+  "fieldSalaryFrom": {
+    "message": "Fetu tso"
+  },
+  "fieldSalaryTo": {
+    "message": "Fetu va ɖo"
+  },
+  "fieldCurrency": {
+    "message": "Ga ƒomevi"
+  },
+  "fieldPeriod": {
+    "message": "Ɣeyiɣi"
+  },
+  "fieldCloses": {
+    "message": "Ŋkeke si dzi woatui"
+  },
+  "fieldDescription": {
+    "message": "Numeɖeɖe"
+  },
+  "remoteOnsite": {
+    "message": "Le dɔwɔƒea"
+  },
+  "remoteHybrid": {
+    "message": "Wo ame evea"
+  },
+  "remoteRemote": {
+    "message": "Tso adzɔge"
+  },
+  "employmentFullTime": {
+    "message": "Ɣeyiɣi blibo"
+  },
+  "employmentPartTime": {
+    "message": "Ɣeyiɣi ƒe akpa aɖe"
+  },
+  "employmentContract": {
+    "message": "Nubabla"
+  },
+  "employmentFreelance": {
+    "message": "Dɔwɔwɔ na ame ɖokui"
+  },
+  "employmentInternship": {
+    "message": "Dɔwɔwɔ hena nusɔsrɔ̃"
+  },
+  "employmentApprenticeship": {
+    "message": "Dɔsɔsrɔ̃"
+  },
+  "periodYear": {
+    "message": "Ƒe ɖeka"
+  },
+  "periodMonth": {
+    "message": "Ɣleti ɖeka"
+  },
+  "periodDay": {
+    "message": "Ŋkeke ɖeka"
+  },
+  "periodHour": {
+    "message": "Gaƒoƒo ɖeka"
+  },
+  "tickAll": {
+    "message": "Wo katã"
+  },
+  "tickNone": {
+    "message": "Ɖeke o"
+  },
+  "nothingTicked": {
+    "message": "Womede dzesi naneke o."
+  },
+  "knownTag": {
+    "message": "wolée va yi"
+  },
+  "pictureSend": {
+    "message": "Ɖo nɔnɔmetataa ɖa"
+  },
+  "pictureSkip": {
+    "message": "Nɔnɔmetata aɖeke o"
+  },
+  "pictureDrawing": {
+    "message": "Ele axaa ƒe nɔnɔmetata wɔm…"
+  },
+  "pictureSending": {
+    "message": "Ele nɔnɔmetataa ɖom ɖa…"
+  },
+  "languageLabel": {
+    "message": "Gbegbɔgblɔ"
+  },
+  "languageFollow": {
+    "message": "Zɔ ɖe browser la ƒe gbegbɔgblɔ nu"
+  },
+  "reviewPageTitle": {
+    "message": "To dɔboblododo si wolé me"
+  },
+  "forgetPostulo": {
+    "message": "Ŋlɔ Postulo sia be"
+  },
+  "fillForm": {
+    "message": "Ŋlɔ nu ɖe fɔm sia me"
+  },
+  "filling": {
+    "message": "Ele nu ŋlɔm ɖe fɔm la me…"
+  }
+}

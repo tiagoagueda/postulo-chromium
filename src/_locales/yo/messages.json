@@ -1,1 +1,583 @@
-{}
+{
+  "extensionDescription": {
+    "message": "Ẹ mú ìkéde iṣẹ́ tí ẹ ń wò wọlé, ẹ tọ́jú rẹ̀ sínú aṣàwákiri yín, kí ẹ sì fi í ránṣẹ́ sí Postulo tiyín fún àyẹ̀wò nígbà tí ẹ bá sọ bẹ́ẹ̀. Kò sí nǹkan kan tó ń lọ sí ibòmíràn."
+  },
+  "actionTitle": {
+    "message": "Mú ìkéde iṣẹ́ yìí wọlé sínú Postulo"
+  },
+  "postuloUnreachable": {
+    "message": "A kò lè dé ọ̀dọ̀ Postulo: ohun tí ẹ bá fi ránṣẹ́ yóò dúró nínú aṣàwákiri yìí títí yóò fi dáhùn."
+  },
+  "footerSlow": {
+    "message": "Postulo ń pẹ́ kí ó tó dáhùn"
+  },
+  "waitingInPostulo": {
+    "message": "Ń dúró de àyẹ̀wò nínú Postulo"
+  },
+  "nothingWaiting": {
+    "message": "Kò sí ohun tó ń dúró de àyẹ̀wò."
+  },
+  "lastListed": {
+    "message": "Bí Postulo ṣe tò wọ́n kẹ́yìn, ní $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "capturesOfPosting": {
+    "message": "Àwọn ìmúwọlé ìkéde iṣẹ́ yìí: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "waitingForReview": {
+    "message": "Ń dúró de àyẹ̀wò: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureHint": {
+    "message": "A ń ka ojú-ìwé náà níbí, nínú aṣàwákiri yín. Postulo yín, ní kété tí a bá ti ṣètò rẹ̀, ni a ó béèrè lọ́wọ́ rẹ̀ nìkan bóyá ó ti ní àwọn ìkéde iṣẹ́ ojú-ìwé náà, nípasẹ̀ àdírẹ́sì wọn, àkọlé wọn àti ilé-iṣẹ́ wọn; ojú-ìwé náà yóò lọ nígbà tí ẹ bá fi í ránṣẹ́."
+  },
+  "allowing": {
+    "message": "Ń fún àfikún aṣàwákiri náà ní àṣẹ láti dé ọ̀dọ̀ Postulo yín…"
+  },
+  "noPermission": {
+    "message": "Láìsí àṣẹ láti dé ọ̀dọ̀ Postulo yín, a kò lè fi nǹkan kan ránṣẹ́."
+  },
+  "captured": {
+    "message": "Ti mú wọlé. Ẹ ṣàyẹ̀wò rẹ̀ kí ó tó di ìkéde iṣẹ́ yín."
+  },
+  "instanceHint": {
+    "message": "Àdírẹ́sì tí ẹ fi ń ṣí i. https, àyàfi tí ó bá ń ṣiṣẹ́ lórí ẹ̀rọ yìí."
+  },
+  "tokenHint": {
+    "message": "A ṣe é lábẹ́ $PATH$ nínú Postulo, pẹ̀lú ààlà àṣẹ $SCOPE$ àti nǹkan mìíràn kankan. A ń tọ́jú rẹ̀ sórí ẹ̀rọ yìí nìkan, a kì í mú un ṣiṣẹ́pọ̀ nípasẹ̀ àkáǹtì aṣàwákiri láéláé.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "scope": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenPath": {
+    "message": "Ètò → Àwọn token API"
+  },
+  "shortcutHint": {
+    "message": "Títẹ bọ́tìnnì náà, tàbí $SHORTCUT$, ń ka ojú-ìwé tí ẹ ń wò, níbí nínú aṣàwákiri. A kò ní ka ojú-ìwé kankan títí ẹ ó fi béèrè, kò sì sí nǹkan kan tí yóò lọ sí ibòmíràn àfi Postulo tiyín: a ó béèrè lọ́wọ́ rẹ̀ bóyá ó ti ní ìkéde iṣẹ́ náà, nípasẹ̀ àdírẹ́sì rẹ̀, àkọlé rẹ̀ àti ilé-iṣẹ́ rẹ̀, a ó sì fi ojú-ìwé náà ránṣẹ́ sí i nígbà tí ẹ bá sọ bẹ́ẹ̀.",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenMissing": {
+    "message": "Ẹ lẹ token tí Postulo fi hàn yín."
+  },
+  "saved": {
+    "message": "Ti fi pamọ́. Bọ́tìnnì náà yóò máa fi àwọn ojú-ìwé ránṣẹ́ sí $HOST$ báyìí.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedNoPermission": {
+    "message": "Ti fi pamọ́, ṣùgbọ́n aṣàwákiri kọ̀ láti fúnni ní àṣẹ láti dé ọ̀dọ̀ rẹ̀; ẹ fàyè gbà á nínú àwọn àṣẹ àfikún aṣàwákiri náà."
+  },
+  "asking": {
+    "message": "Ń béèrè lọ́wọ́ Postulo ẹni tí token yìí jẹ́…"
+  },
+  "addressRefused": {
+    "message": "Wọ́n kọ àṣẹ láti dé àdírẹ́sì yẹn."
+  },
+  "tokenIs": {
+    "message": "Token “$NAME$” fún $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Token “$NAME$” fún $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "lacksCaptures": {
+    "message": "Kò ní ààlà àṣẹ captures, nítorí náà kò lè mú nǹkan wọlé."
+  },
+  "noCredentialsInAddress": {
+    "message": "Ẹ yọ orúkọ aṣàmúlò àti ọ̀rọ̀ aṣínà kúrò nínú àdírẹ́sì náà: kò ní sopọ̀ láéláé, a ó sì fi ọ̀rọ̀ aṣínà náà hàn nínú fèrèsé kékeré náà."
+  },
+  "tokenTooWide": {
+    "message": "Token yìí tún lè: $SCOPES$. Àfikún aṣàwákiri náà nílò ààlà àṣẹ captures nìkan: ẹ ṣe token tí ó ní ààlà àṣẹ yẹn nìkan, kí ẹ sì gba èyí padà.",
+    "placeholders": {
+      "scopes": {
+        "content": "$1"
+      }
+    }
+  },
+  "permissionRefused": {
+    "message": "A kò fàyè gba àdírẹ́sì Postulo, nítorí náà a kò fi nǹkan kan ránṣẹ́. A tọ́jú ìmúwọlé náà, ó sì ń dúró: ẹ fàyè gba àdírẹ́sì náà kí ẹ sì tún tẹ Fi ránṣẹ́."
+  },
+  "enterAddress": {
+    "message": "Ẹ tẹ àdírẹ́sì Postulo yín."
+  },
+  "notAnAddress": {
+    "message": "Ìyẹn kò jọ àdírẹ́sì wẹ́ẹ̀bù."
+  },
+  "httpsOnly": {
+    "message": "Ẹ lo https fún ohunkóhun tí kò sí lórí ẹ̀rọ tiyín: token náà ń bá ìbéèrè kọ̀ọ̀kan rìn."
+  },
+  "tokenRefused": {
+    "message": "Postulo kò gba token yìí. Ẹ ṣàyẹ̀wò rẹ̀ lábẹ́ $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Token yìí kò ní àṣẹ láti mú nǹkan wọlé."
+  },
+  "tooMany": {
+    "message": "Ìmúwọlé ti pọ̀ jù láàárín àkókò kúkúrú. Ẹ dúró fún ìṣẹ́jú kan kí ẹ sì tún gbìyànjú."
+  },
+  "noTab": {
+    "message": "Kò sí táàbù láti kà."
+  },
+  "notWebPage": {
+    "message": "Àwọn ojú-ìwé wẹ́ẹ̀bù nìkan ni a lè mú wọlé."
+  },
+  "unreadable": {
+    "message": "A kò lè ka ojú-ìwé náà. Àwọn ojú-ìwé kan máa ń dí àwọn àfikún aṣàwákiri lọ́wọ́."
+  },
+  "notPostulo": {
+    "message": "Àdírẹ́sì yẹn dáhùn, ṣùgbọ́n kì í ṣe bí Postulo. Ẹ ṣàyẹ̀wò àdírẹ́sì náà, àti ojú-ìwé ìwọlé èyíkéyìí tó wà níwájú rẹ̀."
+  },
+  "addressTooLong": {
+    "message": "Àdírẹ́sì ojú-ìwé yìí gùn ju ohun tí Postulo ń gbà lọ, kódà láìsí apá tó wà lẹ́yìn “#”, nítorí náà a kò fi ìmúwọlé náà ránṣẹ́. Ẹ ṣàfikún ìkéde iṣẹ́ náà sínú Postulo fúnra yín dípò."
+  },
+  "reviewHint": {
+    "message": "Èyí ni ohun tí a kà láti ojú-ìwé náà. Ẹ ṣàtúnṣe ohunkóhun tí kò tọ̀nà. Postulo yín ni a ó béèrè lọ́wọ́ rẹ̀ nìkan bóyá ó ti ní ìkéde iṣẹ́ yìí, nípasẹ̀ àdírẹ́sì, àkọlé àti ilé-iṣẹ́ tí a kà; ojú-ìwé náà àti àwọn àtúnṣe yín yóò lọ nígbà tí ẹ bá fi í ránṣẹ́."
+  },
+  "notConnected": {
+    "message": "A kò tíì so mọ́ Postulo kankan: a ń tọ́jú ohun tí ẹ bá mú wọlé sínú aṣàwákiri yìí."
+  },
+  "keep": {
+    "message": "Tọ́jú sínú aṣàwákiri yìí"
+  },
+  "kept": {
+    "message": "Ti tọ́jú rẹ̀ sínú aṣàwákiri yìí. Ẹ fi í ránṣẹ́ sí Postulo nígbàkigbà tí ẹ bá ti ṣetán."
+  },
+  "storageFull": {
+    "message": "Ibi ìpamọ́ aṣàwákiri yìí fún Postulo ti kún. Ẹ fi àwọn ìmúwọlé kan ránṣẹ́ tàbí kí ẹ pa wọ́n rẹ́, lẹ́yìn náà ẹ tún gbìyànjú."
+  },
+  "alreadyKept": {
+    "message": "Ẹ ti tọ́jú ojú-ìwé yìí tẹ́lẹ̀, ẹ kò sì tíì fi í ránṣẹ́: èyí ni ẹ̀dà tiyín."
+  },
+  "nothingRead": {
+    "message": "A kò lè ka nǹkan kan láti ojú-ìwé yìí. Ẹ kún ohun tí ẹ mọ̀. Postulo yín ni a ó béèrè lọ́wọ́ rẹ̀ nìkan bóyá ó ti ní àdírẹ́sì ojú-ìwé náà; ohun tí ẹ bá kún yóò lọ nígbà tí ẹ bá fi í ránṣẹ́."
+  },
+  "waiting": {
+    "message": "A kò lè dé ọ̀dọ̀ Postulo báyìí. A ti tọ́jú rẹ̀ sínú aṣàwákiri yìí, a ó sì fi í ránṣẹ́ ní kété tí Postulo bá dáhùn."
+  },
+  "waitingOffline": {
+    "message": "Bọ́tìnnì ìdánwò wà ní títàn, nítorí náà ó ń dúró nínú aṣàwákiri yìí. Yóò lọ ní kété tí a bá pa bọ́tìnnì náà."
+  },
+  "waitingAccount": {
+    "message": "A ti tọ́jú rẹ̀ sínú aṣàwákiri yìí, a ó sì fi í ránṣẹ́ ní kété tí a bá ti ṣàtúnṣe ìyẹn."
+  },
+  "sendNeedsSetup": {
+    "message": "Ti tọ́jú rẹ̀ sínú aṣàwákiri yìí, a ó fi í ránṣẹ́ ní kété tí a bá ti ṣètò Postulo yín."
+  },
+  "capturesTitle": {
+    "message": "Àwọn ìmúwọlé nínú aṣàwákiri yìí"
+  },
+  "capturesIntro": {
+    "message": "Àwọn ìkéde iṣẹ́ tí ẹ mú wọlé, tí a tọ́jú síbí títí wọn yóò fi dé ọ̀dọ̀ Postulo yín. Ohun tí ẹ bá fi ránṣẹ́ yóò lọ ní kété tí a bá lè dé ọ̀dọ̀ Postulo."
+  },
+  "nothingKept": {
+    "message": "Kò sí ohun tí a tọ́jú sínú aṣàwákiri yìí."
+  },
+  "sendAll": {
+    "message": "Fi gbogbo ohun tí a kò tíì fi ránṣẹ́ ránṣẹ́"
+  },
+  "clearSent": {
+    "message": "Pa àwọn tí a ti fi ránṣẹ́ rẹ́"
+  },
+  "holdBack": {
+    "message": "Tọ́jú rẹ̀ síbí dípò"
+  },
+  "deleteConfirm": {
+    "message": "Ṣé ẹ fẹ́ pa ìmúwọlé yìí rẹ́? Kò tíì dé ọ̀dọ̀ Postulo, nítorí náà ibí nìkan ló wà."
+  },
+  "offlineLabel": {
+    "message": "Ṣe bí ẹni pé a kò lè dé ọ̀dọ̀ Postulo"
+  },
+  "offlineHint": {
+    "message": "Fún ìdánwò. Nígbà tí èyí bá wà ní títàn, a kò ní fi nǹkan kan ránṣẹ́: àwọn ìmúwọlé yóò dúró nínú aṣàwákiri yìí gẹ́gẹ́ bí wọn ì bá ṣe dúró tí Postulo kò bá ṣiṣẹ́, wọn yóò sì lọ ní kété tí a bá pa á."
+  },
+  "offlineOn": {
+    "message": "Bọ́tìnnì ìdánwò wà ní títàn: a kò fi nǹkan kan ránṣẹ́ sí Postulo."
+  },
+  "offlineOff": {
+    "message": "Bọ́tìnnì ìdánwò wà ní pípa: ohun tó ń dúró ń lọ sí Postulo báyìí."
+  },
+  "logCleared": {
+    "message": "Àkọsílẹ̀ ìṣẹ̀lẹ̀ ṣófo."
+  },
+  "logHint": {
+    "message": "Ohun tí àfikún aṣàwákiri náà ṣe, láti mọ ìdí tí nǹkan kan kò fi ṣiṣẹ́. Kò ní token kankan tàbí nǹkan kan láti inú àwọn ojú-ìwé."
+  },
+  "postingsFound": {
+    "message": "Ojú-ìwé yìí ń to ìkéde iṣẹ́ $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "tickHint": {
+    "message": "Ẹ sàmì sí àwọn tó yẹ láti tọ́jú. Ọ̀kọ̀ọ̀kan yóò di ìmúwọlé tirẹ̀, tí Postulo yóò tún kà."
+  },
+  "keptMany": {
+    "message": "Ìmúwọlé $COUNT$ ni a tọ́jú sínú aṣàwákiri yìí.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentMany": {
+    "message": "Ìmúwọlé $COUNT$ ni a fi ránṣẹ́ fún àyẹ̀wò.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refusedSome": {
+    "message": "Wọ́n kọ $COUNT$; àtòjọ àwọn ìmúwọlé sọ ìdí.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownListing": {
+    "message": "Ti mú wọlé tẹ́lẹ̀: ó wà nínú àwọn ìkéde iṣẹ́ yín láti $WHEN$ gẹ́gẹ́ bí $TITLE$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      },
+      "title": {
+        "content": "$2"
+      }
+    }
+  },
+  "knownCapture": {
+    "message": "Ó ti ń dúró de àyẹ̀wò nínú Postulo, láti $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownSimilar": {
+    "message": "Ìkéde iṣẹ́ tí ó ní àkọlé yìí ní ilé-iṣẹ́ yìí ti wà: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownOpen": {
+    "message": "Ṣí i nínú Postulo"
+  },
+  "pictureOffer": {
+    "message": "Postulo lè tọ́jú àwòrán gbogbo ojú-ìwé náà bí ẹ ṣe ń rí i, bóyá ẹ ti wọlé tàbí ẹ kò tíì wọlé. Ṣé kí a fi ọ̀kan ránṣẹ́?"
+  },
+  "pictureSent": {
+    "message": "A ti fi àwòrán náà ránṣẹ́."
+  },
+  "pictureNotKept": {
+    "message": "Postulo kò tọ́jú àwòrán náà. Ìmúwọlé náà fúnra rẹ̀ kò yí padà."
+  },
+  "pictureTooBig": {
+    "message": "Ojú-ìwé náà tóbi jù láti fi ránṣẹ́ gẹ́gẹ́ bí àwòrán."
+  },
+  "pictureFailed": {
+    "message": "A kò lè ya ojú-ìwé náà. Ṣé òun ṣì ni èyí tí ẹ mú wọlé?"
+  },
+  "languageHint": {
+    "message": "Gbogbo èdè àfi Gẹ̀ẹ́sì jẹ́ àkọsílẹ̀ àìpé tí olùsọ èdè kankan kò tíì ṣàyẹ̀wò. Ó ń ṣiṣẹ́ lẹ́sẹ̀kẹsẹ̀, láìsí Fi pamọ́."
+  },
+  "savedOtherAddress": {
+    "message": "Ti fi pamọ́. Ìmúwọlé $COUNT$ ń dúró de àdírẹ́sì mìíràn náà: ẹ tún fi wọ́n ránṣẹ́ láti Àwọn ìmúwọlé nínú aṣàwákiri yìí.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "forgotten": {
+    "message": "Ti gbàgbé. Aṣàwákiri yìí kò ní àdírẹ́sì tàbí token mọ́. A ti tọ́jú àwọn ìmúwọlé náà, a kò sì ní fi ìkankan ránṣẹ́."
+  },
+  "fillTokenLabel": {
+    "message": "Token fún kíkún fọ́ọ̀mù (kò pọndandan)"
+  },
+  "fillTokenHint": {
+    "message": "Token kejì tí ó lè ka àlàyé yín, láti kún fọ́ọ̀mù tó wà lórí ojú-ìwé tí ẹ ń wò. Tí ẹ bá fi í sílẹ̀ ní òfo, àfikún aṣàwákiri náà kò ní lè kún fọ́ọ̀mù. A ń lò ó nígbà tí ẹ bá tẹ bọ́tìnnì náà nìkan, a sì ń tọ́jú rẹ̀ sórí ẹ̀rọ yìí nìkan."
+  },
+  "fillHint": {
+    "message": "Ó ń fi orúkọ àti ímeèlì yín sínú àwọn àyè òfo tí ó dá mọ̀, ó sì ń sàmì sí wọn. A kò fi nǹkan kan ránṣẹ́: ẹ̀yin ni yóò kà á tí ẹ ó sì fi í ránṣẹ́ fúnra yín."
+  },
+  "filled": {
+    "message": "Ti kún àyè $COUNT$, tí a sàmì sí pẹ̀lú ìlà búlúù yíká. Ẹ kà wọ́n, lẹ́yìn náà ẹ fi fọ́ọ̀mù náà ránṣẹ́ fúnra yín.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filledNothing": {
+    "message": "A kò dá nǹkan kan mọ̀ níbí gẹ́gẹ́ bí àyè láti kún, tàbí gbogbo àyè ti ní nǹkan nínú tẹ́lẹ̀."
+  },
+  "fillLeft": {
+    "message": "Ohun tí a fi sílẹ̀ fún yín: $FIELDS$",
+    "placeholders": {
+      "fields": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerOnline": {
+    "message": "Postulo ń dáhùn"
+  },
+  "reviewHeading": {
+    "message": "Ó nílò àyẹ̀wò"
+  },
+  "settings": {
+    "message": "Ètò"
+  },
+  "setUp": {
+    "message": "Ṣètò rẹ̀"
+  },
+  "capture": {
+    "message": "Mú ìkéde iṣẹ́ yìí wọlé"
+  },
+  "addListing": {
+    "message": "Ṣàfikún ìkéde iṣẹ́"
+  },
+  "review": {
+    "message": "Ṣàyẹ̀wò nínú Postulo"
+  },
+  "reading": {
+    "message": "Ń ka ojú-ìwé náà…"
+  },
+  "sending": {
+    "message": "Ń fi ránṣẹ́ sí Postulo…"
+  },
+  "readBy": {
+    "message": "$SOURCE$ ló kà á",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "Ìkéde iṣẹ́ aláìní àkọlé"
+  },
+  "optionsTitle": {
+    "message": "Ètò Postulo"
+  },
+  "instanceLabel": {
+    "message": "Postulo yín"
+  },
+  "tokenLabel": {
+    "message": "Token API"
+  },
+  "save": {
+    "message": "Fi pamọ́"
+  },
+  "test": {
+    "message": "Dánwò"
+  },
+  "answered": {
+    "message": "Postulo dáhùn pẹ̀lú $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "Fi ránṣẹ́ fún àyẹ̀wò"
+  },
+  "stateKept": {
+    "message": "Kò tíì ránṣẹ́"
+  },
+  "stateWaiting": {
+    "message": "Ń dúró de Postulo"
+  },
+  "stateSent": {
+    "message": "Ti fi ránṣẹ́"
+  },
+  "stateRefused": {
+    "message": "Postulo kọ̀ ọ́"
+  },
+  "tryNow": {
+    "message": "Gbìyànjú báyìí"
+  },
+  "troubleshooting": {
+    "message": "Ìdánwò àti ìyanjú ìṣòro"
+  },
+  "downloadLog": {
+    "message": "Ṣe ìgbàsílẹ̀ àkọsílẹ̀ ìṣẹ̀lẹ̀"
+  },
+  "clearLog": {
+    "message": "Pa àkọsílẹ̀ ìṣẹ̀lẹ̀ rẹ́ pátá"
+  },
+  "delete": {
+    "message": "Pa rẹ́"
+  },
+  "edit": {
+    "message": "Ṣàtúnṣe"
+  },
+  "fieldTitle": {
+    "message": "Orúkọ ipò iṣẹ́"
+  },
+  "fieldCompany": {
+    "message": "Ilé-iṣẹ́"
+  },
+  "fieldLocation": {
+    "message": "Ibi"
+  },
+  "fieldRemote": {
+    "message": "Ètò ibi iṣẹ́"
+  },
+  "fieldEmployment": {
+    "message": "Irú iṣẹ́"
+  },
+  "fieldSalaryFrom": {
+    "message": "Owó oṣù láti"
+  },
+  "fieldSalaryTo": {
+    "message": "Owó oṣù títí dé"
+  },
+  "fieldCurrency": {
+    "message": "Irú owó"
+  },
+  "fieldPeriod": {
+    "message": "Àkókò"
+  },
+  "fieldCloses": {
+    "message": "Ọjọ́ ìparí"
+  },
+  "fieldDescription": {
+    "message": "Àpèjúwe"
+  },
+  "remoteOnsite": {
+    "message": "Ní ibi iṣẹ́"
+  },
+  "remoteHybrid": {
+    "message": "Àdàpọ̀"
+  },
+  "remoteRemote": {
+    "message": "Láti ọ̀nà jíjìn"
+  },
+  "employmentFullTime": {
+    "message": "Àkókò kíkún"
+  },
+  "employmentPartTime": {
+    "message": "Àbọ̀ àkókò"
+  },
+  "employmentContract": {
+    "message": "Àdéhùn iṣẹ́"
+  },
+  "employmentFreelance": {
+    "message": "Iṣẹ́ àdáni"
+  },
+  "employmentInternship": {
+    "message": "Ìdánilẹ́kọ̀ọ́ iṣẹ́"
+  },
+  "employmentApprenticeship": {
+    "message": "Ìkọ́ṣẹ́"
+  },
+  "periodYear": {
+    "message": "Lọ́dọọdún"
+  },
+  "periodMonth": {
+    "message": "Lóṣooṣù"
+  },
+  "periodDay": {
+    "message": "Lójoojúmọ́"
+  },
+  "periodHour": {
+    "message": "Ní wákàtí kan"
+  },
+  "tickAll": {
+    "message": "Gbogbo"
+  },
+  "tickNone": {
+    "message": "Kò sí"
+  },
+  "nothingTicked": {
+    "message": "Kò sí èyí tí a sàmì sí."
+  },
+  "knownTag": {
+    "message": "ti mú wọlé tẹ́lẹ̀"
+  },
+  "pictureSend": {
+    "message": "Fi àwòrán náà ránṣẹ́"
+  },
+  "pictureSkip": {
+    "message": "Láìsí àwòrán"
+  },
+  "pictureDrawing": {
+    "message": "Ń ya ojú-ìwé náà…"
+  },
+  "pictureSending": {
+    "message": "Ń fi àwòrán náà ránṣẹ́…"
+  },
+  "languageLabel": {
+    "message": "Èdè"
+  },
+  "languageFollow": {
+    "message": "Tẹ̀lé aṣàwákiri"
+  },
+  "reviewPageTitle": {
+    "message": "Ṣàyẹ̀wò ìmúwọlé kan"
+  },
+  "forgetPostulo": {
+    "message": "Gbàgbé Postulo yìí"
+  },
+  "fillForm": {
+    "message": "Kún fọ́ọ̀mù yìí"
+  },
+  "filling": {
+    "message": "Ń kún fọ́ọ̀mù náà…"
+  }
+}

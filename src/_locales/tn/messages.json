@@ -1,1 +1,583 @@
-{}
+{
+  "extensionDescription": {
+    "message": "Gapa papatso ya tiro e o e lebileng, e tshole mo sebatling sa gago, mme o e romele kwa Postulo ya gago gore e sekasekwe fa o rata. Ga go sepe se se yang kwa go sele."
+  },
+  "actionTitle": {
+    "message": "Gapa papatso e mo Postulo"
+  },
+  "postuloUnreachable": {
+    "message": "Postulo ga e fitlhelelwe: se o se romelang se leta mo sebatling se go fitlha e araba."
+  },
+  "footerSlow": {
+    "message": "Postulo e araba ka bonya"
+  },
+  "waitingInPostulo": {
+    "message": "E letetse go sekasekwa mo Postulo"
+  },
+  "nothingWaiting": {
+    "message": "Ga go na sepe se se letetseng go sekasekwa."
+  },
+  "lastListed": {
+    "message": "Jaaka Postulo e di bontshitse la bofelo, ka $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "capturesOfPosting": {
+    "message": "Dikgapo tsa papatso e: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "waitingForReview": {
+    "message": "Tse di letetseng go sekasekwa: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureHint": {
+    "message": "Tsebe e balwa fano, mo sebatling sa gago. Fa Postulo ya gago e baakantswe, e botswa fela gore a e setse e na le dipapatso tsa tsebe, ka aterese, setlhogo le setlamo sa tsone; tsebe e a tsamaya fa o e romela."
+  },
+  "allowing": {
+    "message": "Go letlelelwa katoloso go fitlhelela Postulo ya gago…"
+  },
+  "noPermission": {
+    "message": "Kwa ntle ga tetla ya go fitlhelela Postulo ya gago, ga go na sepe se se ka romelwang."
+  },
+  "captured": {
+    "message": "E gapilwe. E sekaseke pele e nna nngwe ya dipapatso tsa gago."
+  },
+  "instanceHint": {
+    "message": "Aterese e o e bulang ka yone. https, fa e se fa e dira mo motšhineng o."
+  },
+  "tokenHint": {
+    "message": "E dirwa mo $PATH$ mo Postulo, ka tetla ya $SCOPE$ fela. E tsholwa mo sedirisweng se fela, mme ga e ke e tsamaisanngwa ka akhaonto ya sebatli.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "scope": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenPath": {
+    "message": "Dipeakanyo → Dithokene tsa API"
+  },
+  "shortcutHint": {
+    "message": "Go tobetsa konopo, kgotsa $SHORTCUT$, go bala tsebe e o e lebileng, fano mo sebatling. Ga go balwe tsebe epe go fitlha o kopa, mme ga go sepe se se yang kwa go sele fa e se kwa Postulo ya gago: e botswa gore a e setse e na le papatso, ka aterese, setlhogo le setlamo sa yone, mme e romelelwa tsebe fa o re go nne jalo.",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenMissing": {
+    "message": "Kgomaretsa thokene e Postulo e go e bontshitseng."
+  },
+  "saved": {
+    "message": "Go bolokilwe. Jaanong konopo e tla romela ditsebe kwa $HOST$.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedNoPermission": {
+    "message": "Go bolokilwe, mme sebatli se ganne ka tetla ya go e fitlhelela; e letle mo ditetleng tsa katoloso."
+  },
+  "asking": {
+    "message": "Go botswa Postulo gore thokene e ke ya ga mang…"
+  },
+  "addressRefused": {
+    "message": "Tetla ya go fitlhelela aterese eo e gannwe."
+  },
+  "tokenIs": {
+    "message": "Thokene “$NAME$” ya ga $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Thokene “$NAME$” ya ga $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "lacksCaptures": {
+    "message": "Ga e na tetla ya captures, ka jalo ga e kgone go gapa."
+  },
+  "noCredentialsInAddress": {
+    "message": "Tlogela leina la modirisi le phasewete kwa ntle ga aterese: e ne e ka se ke ya golagana, mme phasewete e ne e tla bontshiwa mo fensetereng e e tlhagang."
+  },
+  "tokenTooWide": {
+    "message": "Thokene e gape e ka kgona: $SCOPES$. Katoloso e tlhoka tetla ya captures fela: dira thokene e e nang le tetla eo fela mme o fedise e.",
+    "placeholders": {
+      "scopes": {
+        "content": "$1"
+      }
+    }
+  },
+  "permissionRefused": {
+    "message": "Aterese ya Postulo ga e a letlelelwa, ka jalo ga go a romelwa sepe. Kgapo e tshotswe mme e letile: letla aterese o bo o tobetsa Romela gape."
+  },
+  "enterAddress": {
+    "message": "Tsenya aterese ya Postulo ya gago."
+  },
+  "notAnAddress": {
+    "message": "Seo ga se lebege jaaka aterese ya webo."
+  },
+  "httpsOnly": {
+    "message": "Dirisa https mo go sengwe le sengwe se se seyong mo motšhineng wa gago: thokene e tsamaya le topo nngwe le nngwe."
+  },
+  "tokenRefused": {
+    "message": "Postulo ga e amogele thokene e. E tlhatlhobe mo $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Thokene e ga e a letlelelwa go gapa."
+  },
+  "tooMany": {
+    "message": "Dikgapo di dintsi thata ka nako e khutshwane. Leta motsotso o bo o leka gape."
+  },
+  "noTab": {
+    "message": "Ga go na thebo e e ka balwang."
+  },
+  "notWebPage": {
+    "message": "Go ka gapiwa ditsebe tsa webo fela."
+  },
+  "unreadable": {
+    "message": "Tsebe ga e a kgona go balwa. Ditsebe dingwe di thibela dikatoloso."
+  },
+  "notPostulo": {
+    "message": "Aterese eo e arabile, mme e seng jaaka Postulo. Tlhatlhoba aterese, le tsebe nngwe le nngwe ya go tsena e e fa pele ga yone."
+  },
+  "addressTooLong": {
+    "message": "Aterese ya tsebe e e telele go feta e Postulo e e amogelang, le fa karolo e e morago ga “#” e ntshitswe, ka jalo kgapo ga e a romelwa. Mo boemong jwa moo, tsenya papatso mo Postulo ka seatla."
+  },
+  "reviewHint": {
+    "message": "Se ke se se balilweng go tswa mo tsebeng. Baakanya sengwe le sengwe se se phoso. Postulo ya gago e botswa fela gore a e setse e na le papatso e, ka aterese, setlhogo le setlamo tse di balilweng; tsebe le dipaakanyo tsa gago di a tsamaya fa o e romela."
+  },
+  "notConnected": {
+    "message": "Ga e ise e golaganngwe le Postulo epe: se o se gapang se tsholwa mo sebatling se."
+  },
+  "keep": {
+    "message": "Tshola mo sebatling se"
+  },
+  "kept": {
+    "message": "E tshotswe mo sebatling se. E romele kwa Postulo nako nngwe le nngwe fa o siame."
+  },
+  "storageFull": {
+    "message": "Polokelo ya sebatli se ya Postulo e tletse. Romela kgotsa phimola dikgapo dingwe, o bo o leka gape."
+  },
+  "alreadyKept": {
+    "message": "O setse o tshotse tsebe e mme ga o ise o e romele: e ke vešene ya gago."
+  },
+  "nothingRead": {
+    "message": "Ga go na sepe se se kgonneng go balwa mo tsebeng e. Tlatsa se o se itseng. Postulo ya gago e botswa fela gore a e setse e na le aterese ya tsebe; se o se tlatsang se a tsamaya fa o e romela."
+  },
+  "waiting": {
+    "message": "Postulo ga e fitlhelelwe jaanong. E tshotswe mo sebatling se mme e tla romelwa fa fela Postulo e araba."
+  },
+  "waitingOffline": {
+    "message": "Konopo ya teko e tshubilwe, ka jalo e leta mo sebatling se. E tla tsamaya fa konopo e timilwe."
+  },
+  "waitingAccount": {
+    "message": "E tshotswe mo sebatling se mme e tla romelwa fa seo se baakantswe."
+  },
+  "sendNeedsSetup": {
+    "message": "E tshotswe mo sebatling se, go romelwa fa Postulo ya gago e baakantswe."
+  },
+  "capturesTitle": {
+    "message": "Dikgapo mo sebatling se"
+  },
+  "capturesIntro": {
+    "message": "Dipapatso tse o di gapileng, di tshotswe fano go fitlha di goroga kwa Postulo ya gago. Se o se romelang se tsamaya fa fela Postulo e ka fitlhelelwa."
+  },
+  "nothingKept": {
+    "message": "Ga go na sepe se se tshotsweng mo sebatling se."
+  },
+  "sendAll": {
+    "message": "Romela tsotlhe tse di sa romelwang"
+  },
+  "clearSent": {
+    "message": "Phepafatsa tse di rometsweng"
+  },
+  "holdBack": {
+    "message": "E tshole fano mo boemong jwa moo"
+  },
+  "deleteConfirm": {
+    "message": "A o batla go phimola kgapo e? Ga e a goroga kwa Postulo, ka jalo e teng fano fela."
+  },
+  "offlineLabel": {
+    "message": "Dira jaaka e kete Postulo ga e fitlhelelwe"
+  },
+  "offlineHint": {
+    "message": "Ya teko. Fa e ntse e tshubilwe, ga go romelwe sepe: dikgapo di leta mo sebatling se jaaka di ne di tla dira fa Postulo e sa dire, mme di a tsamaya fa e timilwe."
+  },
+  "offlineOn": {
+    "message": "Konopo ya teko e tshubilwe: ga go romelwe sepe kwa Postulo."
+  },
+  "offlineOff": {
+    "message": "Konopo ya teko e timilwe: se se letileng se ya kwa Postulo jaanong."
+  },
+  "logCleared": {
+    "message": "Rekoto ya ditiragalo tsa tsamaiso ga e na sepe."
+  },
+  "logHint": {
+    "message": "Se katoloso e se dirileng, go bona gore ke eng sengwe se sa dira. Ga e na thokene epe le sepe se se tswang mo ditsebeng."
+  },
+  "postingsFound": {
+    "message": "Tsebe e e na le dipapatso di le $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "tickHint": {
+    "message": "Tshwaya tse di tshwanelwang ke go tsholwa. Nngwe le nngwe e nna kgapo ya yone, e balwa gape ke Postulo."
+  },
+  "keptMany": {
+    "message": "Dikgapo di le $COUNT$ di tshotswe mo sebatling se.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentMany": {
+    "message": "Dikgapo di le $COUNT$ di rometswe gore di sekasekwe.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refusedSome": {
+    "message": "Di le $COUNT$ di ganetswe; lenaane la dikgapo le bolela gore ke ka ntlha yang.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownListing": {
+    "message": "E kile ya gapiwa: e mo dipapatsong tsa gago go tloga ka $WHEN$ jaaka $TITLE$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      },
+      "title": {
+        "content": "$2"
+      }
+    }
+  },
+  "knownCapture": {
+    "message": "E setse e letetse go sekasekwa mo Postulo, go tloga ka $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownSimilar": {
+    "message": "Go na le papatso ya setlhogo se kwa setlamong se: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownOpen": {
+    "message": "E bule mo Postulo"
+  },
+  "pictureOffer": {
+    "message": "Postulo e ka tshola setshwantsho sa tsebe yotlhe jaaka o e bona, o tsene kgotsa o sa tsena. A go romelwe se le sengwe?"
+  },
+  "pictureSent": {
+    "message": "Setshwantsho se rometswe."
+  },
+  "pictureNotKept": {
+    "message": "Postulo ga e a tshola setshwantsho. Kgapo ka boyone ga e a amiwa."
+  },
+  "pictureTooBig": {
+    "message": "Tsebe e kgolo thata gore e ka romelwa jaaka setshwantsho."
+  },
+  "pictureFailed": {
+    "message": "Tsebe ga e a kgona go thalwa. A e sa ntse e le yone e o e gapileng?"
+  },
+  "languageHint": {
+    "message": "Puo nngwe le nngwe ntle le Seesimane ke terafote e go iseng go nne sebui sepe se se e sekasekileng. E simolola go dira ka bonako, go sa tlhokege Boloka."
+  },
+  "savedOtherAddress": {
+    "message": "Go bolokilwe. Dikgapo di le $COUNT$ di ne di letetse aterese e nngwe: di romele gape go tswa mo Dikgapo mo sebatling se.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "forgotten": {
+    "message": "Go lebetswe. Sebatli se ga se tlhole se na le aterese kgotsa thokene. Dikgapo di tshotswe, mme ga go epe e e tla romelwang."
+  },
+  "fillTokenLabel": {
+    "message": "Thokene ya go tlatsa diforomo (ga e patelediwe)"
+  },
+  "fillTokenHint": {
+    "message": "Thokene ya bobedi e e ka balang dintlha tsa gago, go tlatsa foromo e e mo tsebeng e o e lebileng. Le tlogele le se na sepe mme katoloso ga e na go kgona go tlatsa diforomo. E dirisiwa fela fa o tobetsa konopo, mme e tsholwa mo sedirisweng se fela."
+  },
+  "fillHint": {
+    "message": "E tsenya leina la gago le imeile mo mabokosong a a se nang sepe a e a lemogang, mme e a a tshwaya. Ga go romelwe sepe: wena o a e bala mme o a ithomelela."
+  },
+  "filled": {
+    "message": "Go tladitswe mabokoso a le $COUNT$, a a tshwailweng ka molelwane o mobotala jwa legodimo. A bale, o bo o ithomelela foromo.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filledNothing": {
+    "message": "Ga go na sepe fano se se lemogilweng jaaka lebokoso le le ka tladiwang, kgotsa lebokoso lengwe le lengwe le ne le setse le na le sengwe."
+  },
+  "fillLeft": {
+    "message": "Tse o di tlogeletsweng: $FIELDS$",
+    "placeholders": {
+      "fields": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerOnline": {
+    "message": "Postulo e a araba"
+  },
+  "reviewHeading": {
+    "message": "E tlhoka go sekasekwa"
+  },
+  "settings": {
+    "message": "Dipeakanyo"
+  },
+  "setUp": {
+    "message": "E baakanye"
+  },
+  "capture": {
+    "message": "Gapa papatso e"
+  },
+  "addListing": {
+    "message": "Tsenya papatso"
+  },
+  "review": {
+    "message": "Sekaseka mo Postulo"
+  },
+  "reading": {
+    "message": "Go balwa tsebe…"
+  },
+  "sending": {
+    "message": "Go romelwa kwa Postulo…"
+  },
+  "readBy": {
+    "message": "E badilwe ke $SOURCE$",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "Papatso e e se nang setlhogo"
+  },
+  "optionsTitle": {
+    "message": "Dipeakanyo tsa Postulo"
+  },
+  "instanceLabel": {
+    "message": "Postulo ya gago"
+  },
+  "tokenLabel": {
+    "message": "Thokene ya API"
+  },
+  "save": {
+    "message": "Boloka"
+  },
+  "test": {
+    "message": "Leka"
+  },
+  "answered": {
+    "message": "Postulo e arabile ka $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "Romela gore e sekasekwe"
+  },
+  "stateKept": {
+    "message": "Ga e a romelwa"
+  },
+  "stateWaiting": {
+    "message": "E letetse Postulo"
+  },
+  "stateSent": {
+    "message": "E rometswe"
+  },
+  "stateRefused": {
+    "message": "E ganetswe"
+  },
+  "tryNow": {
+    "message": "Leka jaanong"
+  },
+  "troubleshooting": {
+    "message": "Go leka le go rarabolola mathata"
+  },
+  "downloadLog": {
+    "message": "Laisolola rekoto ya ditiragalo tsa tsamaiso"
+  },
+  "clearLog": {
+    "message": "Phepafatsa rekoto ya ditiragalo tsa tsamaiso"
+  },
+  "delete": {
+    "message": "Phimola"
+  },
+  "edit": {
+    "message": "Tseleganya"
+  },
+  "fieldTitle": {
+    "message": "Leina la tiro"
+  },
+  "fieldCompany": {
+    "message": "Setlamo"
+  },
+  "fieldLocation": {
+    "message": "Lefelo"
+  },
+  "fieldRemote": {
+    "message": "Mokgwa wa go dira"
+  },
+  "fieldEmployment": {
+    "message": "Mofuta wa thapo"
+  },
+  "fieldSalaryFrom": {
+    "message": "Mogolo go tloga go"
+  },
+  "fieldSalaryTo": {
+    "message": "Mogolo go fitlha go"
+  },
+  "fieldCurrency": {
+    "message": "Mofuta wa madi"
+  },
+  "fieldPeriod": {
+    "message": "Paka"
+  },
+  "fieldCloses": {
+    "message": "Letlha la go tswala"
+  },
+  "fieldDescription": {
+    "message": "Tlhaloso"
+  },
+  "remoteOnsite": {
+    "message": "Kwa tirong"
+  },
+  "remoteHybrid": {
+    "message": "Go tswakantswe"
+  },
+  "remoteRemote": {
+    "message": "Kgakala"
+  },
+  "employmentFullTime": {
+    "message": "Nako e e tletseng"
+  },
+  "employmentPartTime": {
+    "message": "Nako e e sa tlalang"
+  },
+  "employmentContract": {
+    "message": "Konteraka"
+  },
+  "employmentFreelance": {
+    "message": "Go itirela"
+  },
+  "employmentInternship": {
+    "message": "Katiso ya tiro"
+  },
+  "employmentApprenticeship": {
+    "message": "Borutwana jwa tiro"
+  },
+  "periodYear": {
+    "message": "Ka ngwaga"
+  },
+  "periodMonth": {
+    "message": "Ka kgwedi"
+  },
+  "periodDay": {
+    "message": "Ka letsatsi"
+  },
+  "periodHour": {
+    "message": "Ka ura"
+  },
+  "tickAll": {
+    "message": "Tsotlhe"
+  },
+  "tickNone": {
+    "message": "Ga go epe"
+  },
+  "nothingTicked": {
+    "message": "Ga go sepe se se tshwailweng."
+  },
+  "knownTag": {
+    "message": "e kile ya gapiwa"
+  },
+  "pictureSend": {
+    "message": "Romela setshwantsho"
+  },
+  "pictureSkip": {
+    "message": "Se romele setshwantsho"
+  },
+  "pictureDrawing": {
+    "message": "Go thalwa tsebe…"
+  },
+  "pictureSending": {
+    "message": "Go romelwa setshwantsho…"
+  },
+  "languageLabel": {
+    "message": "Puo"
+  },
+  "languageFollow": {
+    "message": "Latela sebatli"
+  },
+  "reviewPageTitle": {
+    "message": "Sekaseka kgapo"
+  },
+  "forgetPostulo": {
+    "message": "Lebala Postulo e"
+  },
+  "fillForm": {
+    "message": "Tlatsa foromo e"
+  },
+  "filling": {
+    "message": "Go tladiwa foromo…"
+  }
+}

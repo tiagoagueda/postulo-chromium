@@ -1,1 +1,583 @@
-{}
+{
+  "extensionDescription": {
+    "message": "Tshwara papatso ya mosebetsi eo o e shebileng, e boloke ho boraosara ya hao, mme o e romele ho Postulo ya hao bakeng sa tekolo ha o re e romelwe. Ha ho letho le yang kae kapa kae."
+  },
+  "actionTitle": {
+    "message": "Tshwara papatso ena ho Postulo"
+  },
+  "postuloUnreachable": {
+    "message": "Postulo e ke ke ya fihlellwa: seo o se romelang se emela ho boraosara ena ho fihlela e araba."
+  },
+  "footerSlow": {
+    "message": "Postulo e dieha ho araba"
+  },
+  "waitingInPostulo": {
+    "message": "E emetse tekolo ho Postulo"
+  },
+  "nothingWaiting": {
+    "message": "Ha ho letho le emetseng tekolo."
+  },
+  "lastListed": {
+    "message": "Jwalokaha Postulo e di thathamisitse la ho qetela, ka $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "capturesOfPosting": {
+    "message": "Makgetlo ao papatso ena e tshwerweng ka ona: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "waitingForReview": {
+    "message": "Tse emetseng tekolo: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "captureHint": {
+    "message": "Leqephe le balwa mona, ho boraosara ya hao. Postulo ya hao, ha e se e hlophisitswe, e botswa feela hore na e se e ntse e na le dipapatso tsa leqephe leo, ka aterese, sehlooho le khamphani ya tsona; leqephe le romelwa ha o le romela."
+  },
+  "allowing": {
+    "message": "E ntse e dumella katoloso ho fihlella Postulo ya hao…"
+  },
+  "noPermission": {
+    "message": "Ntle le tumello ya ho fihlella Postulo ya hao, ha ho letho le ka romelwang."
+  },
+  "captured": {
+    "message": "E tshwerwe. E lekole pele e fetoha monyetla."
+  },
+  "instanceHint": {
+    "message": "Aterese eo o e bulang ho yona. https, ntle le ha e sebetsa mochineng ona."
+  },
+  "tokenHint": {
+    "message": "E thehwa tlasa $PATH$ ho Postulo, ka boholo ba tumello ba $SCOPE$ mme e seng ho feta moo. E bolokwa sesebedisweng sena feela, mme ha e lomahanngwe le ka mohla ka akhaonto ya boraosara.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      },
+      "scope": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenPath": {
+    "message": "Ditlhophiso → Dithokene tsa API"
+  },
+  "shortcutHint": {
+    "message": "Ho tobetsa konopo, kapa $SHORTCUT$, ho bala leqephe leo o le shebileng, mona ho boraosara. Ha ho leqephe le balwang ho fihlela o kopa, mme ha ho letho le yang kae kapa kae ntle le ho Postulo ya hao: e botswa hore na e se e ntse e na le papatso eo, ka aterese, sehlooho le khamphani ya yona, mme e romelwa leqephe ha o re le romelwe.",
+    "placeholders": {
+      "shortcut": {
+        "content": "$1"
+      }
+    }
+  },
+  "tokenMissing": {
+    "message": "Beha mona thokene eo Postulo e o bontshitseng yona."
+  },
+  "saved": {
+    "message": "Ho bolokilwe. Jwale konopo e tla romela maqephe ho $HOST$.",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "savedNoPermission": {
+    "message": "Ho bolokilwe, empa boraosara e hanne ka tumello ya ho e fihlella; e dumelle ditumellong tsa katoloso."
+  },
+  "asking": {
+    "message": "E ntse e botsa Postulo hore na thokene ena ke ya mang…"
+  },
+  "addressRefused": {
+    "message": "Tumello ya ho fihlella aterese eo e hannwe."
+  },
+  "tokenIs": {
+    "message": "Thokene “$NAME$” ya $OWNER$.",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      }
+    }
+  },
+  "tokenIsScoped": {
+    "message": "Thokene “$NAME$” ya $OWNER$ ($SCOPES$).",
+    "placeholders": {
+      "name": {
+        "content": "$1"
+      },
+      "owner": {
+        "content": "$2"
+      },
+      "scopes": {
+        "content": "$3"
+      }
+    }
+  },
+  "lacksCaptures": {
+    "message": "Ha e na boholo ba tumello ba captures, kahoo e ke ke ya tshwara dipapatso."
+  },
+  "noCredentialsInAddress": {
+    "message": "Tlosa lebitso la mosebedisi le phasewete atereseng: e ke ke ya hokela le ka mohla, mme phasewete e ne e tla bontshwa fensetereng e nyane."
+  },
+  "tokenTooWide": {
+    "message": "Thokene ena hape e na le: $SCOPES$. Katoloso e hloka boholo ba tumello ba captures feela: theha thokene e nang le bona feela mme o hlakole tumello ya ena.",
+    "placeholders": {
+      "scopes": {
+        "content": "$1"
+      }
+    }
+  },
+  "permissionRefused": {
+    "message": "Aterese ya Postulo ha e a dumellwa, kahoo ha ho letho le rometsweng. Papatso e tshwerweng e bolokilwe mme e emetse: dumella aterese mme o tobetse Romela hape."
+  },
+  "enterAddress": {
+    "message": "Kenya aterese ya Postulo ya hao."
+  },
+  "notAnAddress": {
+    "message": "Seo ha se shebahale e le aterese ya inthanete."
+  },
+  "httpsOnly": {
+    "message": "Sebedisa https bakeng sa eng kapa eng e seng mochineng wa hao: thokene e tsamaya le kopo e nngwe le e nngwe ya seva."
+  },
+  "tokenRefused": {
+    "message": "Postulo ha e amohele thokene ena. E hlahlobe tlasa $PATH$.",
+    "placeholders": {
+      "path": {
+        "content": "$1"
+      }
+    }
+  },
+  "notAllowed": {
+    "message": "Thokene ena ha e a dumellwa ho tshwara dipapatso."
+  },
+  "tooMany": {
+    "message": "Dipapatso tse ngata haholo di tshwerwe ka nako e kgutshwane. Ema motsotso mme o leke hape."
+  },
+  "noTab": {
+    "message": "Ha ho thebo e ka balwang."
+  },
+  "notWebPage": {
+    "message": "Ho ka tshwarwa maqephe a inthanete feela."
+  },
+  "unreadable": {
+    "message": "Leqephe ha le a kgona ho balwa. Maqephe a mang a thibela dikatoloso."
+  },
+  "notPostulo": {
+    "message": "Aterese eo e arabile, empa e seng jwaloka Postulo. Hlahloba aterese, le leqephe lefe kapa lefe la ho kena le ka pele ho yona."
+  },
+  "addressTooLong": {
+    "message": "Aterese ya leqephe lena e telele ho feta eo Postulo e e amohelang, le ntle le karolo e ka mora “#”, kahoo papatso e tshwerweng ha e a romelwa. Ho ena le moo, eketsa papatso ho Postulo ka letsoho."
+  },
+  "reviewHint": {
+    "message": "Sena ke se badilweng leqepheng. Lokisa eng kapa eng e fosahetseng. Postulo ya hao e botswa feela hore na e se e ntse e na le papatso ena, ka aterese, sehlooho le khamphani tse badilweng; leqephe le ditokiso tsa hao di romelwa ha o e romela."
+  },
+  "notConnected": {
+    "message": "Ha e eso hokelwe ho Postulo: seo o se tshwarang se bolokwa ho boraosara ena."
+  },
+  "keep": {
+    "message": "Boloka ho boraosara ena"
+  },
+  "kept": {
+    "message": "E bolokilwe ho boraosara ena. E romele ho Postulo neng kapa neng ha o se o itokisitse."
+  },
+  "storageFull": {
+    "message": "Sebaka sa polokelo sa Postulo ho boraosara ena se tletse. Romela kapa hlakola dipapatso tse ding tse tshwerweng, ebe o leka hape."
+  },
+  "alreadyKept": {
+    "message": "O se o ntse o bolokile leqephe lena mme ha o eso le romele: ena ke vershene ya hao."
+  },
+  "nothingRead": {
+    "message": "Ha ho letho le ka balwang leqepheng lena. Tlatsa seo o se tsebang. Postulo ya hao e botswa feela hore na e se e ntse e na le aterese ya leqephe; seo o se tlatsang se romelwa ha o se romela."
+  },
+  "waiting": {
+    "message": "Postulo e ke ke ya fihlellwa hona jwale. Papatso e bolokilwe ho boraosara ena mme e tla romelwa hang ha Postulo e araba."
+  },
+  "waitingOffline": {
+    "message": "Tlhophiso ya teko e buletswe, kahoo papatso e emetse ho boraosara ena. E tla romelwa hang ha tlhophiso eo e timilwe."
+  },
+  "waitingAccount": {
+    "message": "E bolokilwe ho boraosara ena mme e tla romelwa hang ha seo se lokisitswe."
+  },
+  "sendNeedsSetup": {
+    "message": "E bolokilwe ho boraosara ena, mme e tla romelwa hang ha Postulo ya hao e se e hlophisitswe."
+  },
+  "capturesTitle": {
+    "message": "Dipapatso tse tshwerweng ho boraosara ena"
+  },
+  "capturesIntro": {
+    "message": "Dipapatso tseo o di tshwereng, tse bolokilweng mona ho fihlela di fihla ho Postulo ya hao. Seo o se romelang se tsamaya hang ha Postulo e ka fihlellwa."
+  },
+  "nothingKept": {
+    "message": "Ha ho letho le bolokilweng ho boraosara ena."
+  },
+  "sendAll": {
+    "message": "Romela tsohle tse sa romelwang"
+  },
+  "clearSent": {
+    "message": "Tlosa tse rometsweng"
+  },
+  "holdBack": {
+    "message": "E boloke mona ho ena le moo"
+  },
+  "deleteConfirm": {
+    "message": "Na o batla ho hlakola papatso ena e tshwerweng? Ha e eso fihle ho Postulo, kahoo e teng mona feela."
+  },
+  "offlineLabel": {
+    "message": "Etsa jwalokaha eka Postulo e ke ke ya fihlellwa"
+  },
+  "offlineHint": {
+    "message": "Bakeng sa teko. Ha sena se buletswe, ha ho letho le romelwang: dipapatso tse tshwerweng di emela ho boraosara ena jwalokaha di ne di tla etsa ha Postulo e sa sebetse, mme di romelwa hang ha se timilwe."
+  },
+  "offlineOn": {
+    "message": "Tlhophiso ya teko e buletswe: ha ho letho le romelwang ho Postulo."
+  },
+  "offlineOff": {
+    "message": "Tlhophiso ya teko e timilwe: tse emetseng di ya ho Postulo hona jwale."
+  },
+  "logCleared": {
+    "message": "Log ha e na letho."
+  },
+  "logHint": {
+    "message": "Seo katoloso e se entseng, ho fumana hore na ke hobaneng ha ntho e itseng e sa ka ya sebetsa. Ha e na thokene kapa letho le tswang maqepheng."
+  },
+  "postingsFound": {
+    "message": "Leqephe lena le thathamisa dipapatso tse $COUNT$.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "tickHint": {
+    "message": "Tshwaya tse lokelang ho bolokwa. E nngwe le e nngwe e tshwarwa ka boyona, mme e balwa hape ke Postulo."
+  },
+  "keptMany": {
+    "message": "Dipapatso tse tshwerweng tse $COUNT$ di bolokilwe ho boraosara ena.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentMany": {
+    "message": "Dipapatso tse tshwerweng tse $COUNT$ di rometswe bakeng sa tekolo.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refusedSome": {
+    "message": "Tse $COUNT$ di hannwe; lenane la dipapatso tse tshwerweng le bolela lebaka.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownListing": {
+    "message": "E kile ya tshwarwa: e menyetleng ya hao ho tloha ka $WHEN$ e le $TITLE$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      },
+      "title": {
+        "content": "$2"
+      }
+    }
+  },
+  "knownCapture": {
+    "message": "E se e ntse e emetse tekolo ho Postulo, ho tloha ka $WHEN$.",
+    "placeholders": {
+      "when": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownSimilar": {
+    "message": "Ho na le monyetla o nang le sehlooho sena khamphaning ena: $TITLE$.",
+    "placeholders": {
+      "title": {
+        "content": "$1"
+      }
+    }
+  },
+  "knownOpen": {
+    "message": "E bule ho Postulo"
+  },
+  "pictureOffer": {
+    "message": "Postulo e ka boloka setshwantsho sa leqephe lohle jwalokaha o le bona, ebang o kene kapa tjhe. Na o batla ho se romela?"
+  },
+  "pictureSent": {
+    "message": "Setshwantsho se rometswe."
+  },
+  "pictureNotKept": {
+    "message": "Postulo ha e a boloka setshwantsho. Papatso e tshwerweng ka boyona ha e amehe."
+  },
+  "pictureTooBig": {
+    "message": "Leqephe le leholo haholo hore le ka romelwa e le setshwantsho."
+  },
+  "pictureFailed": {
+    "message": "Setshwantsho sa leqephe ha se a kgona ho etswa. Na e ntse e le lona leqephe leo o le tshwereng?"
+  },
+  "languageHint": {
+    "message": "Puo e nngwe le e nngwe ntle le Senyesemane ke mokgwaro o eso lekolwe ke mmui wa yona. E sebetsa hanghang, ntle le Boloka."
+  },
+  "savedOtherAddress": {
+    "message": "Ho bolokilwe. Dipapatso tse tshwerweng tse $COUNT$ di ne di emetse aterese e nngwe: di romele hape ho tswa ho Dipapatso tse tshwerweng ho boraosara ena.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "forgotten": {
+    "message": "E lebetswe. Boraosara ena ha e sa na aterese kapa thokene. Dipapatso tse tshwerweng di bolokilwe, mme ha ho e tla romelwa."
+  },
+  "fillTokenLabel": {
+    "message": "Thokene ya ho tlatsa diforomo (ha e qobelle)"
+  },
+  "fillTokenHint": {
+    "message": "Thokene ya bobedi e ka balang dintlha tsa hao, ho tlatsa foromo e leqepheng leo o le shebileng. E siye e se na letho mme katoloso e ke ke ya tlatsa diforomo. E sebediswa feela ha o tobetsa konopo, mme e bolokwa sesebedisweng sena feela."
+  },
+  "fillHint": {
+    "message": "E kenya lebitso la hao le imeile ya hao mabaleng a se nang letho ao e a tsebang, mme e a a tshwaya. Ha ho letho le romelwang: wena o a e bala mme o a e romela ka bowena."
+  },
+  "filled": {
+    "message": "Ho tladitswe mabala a $COUNT$, a tshwailweng ka moedi o moputswa. A bale, ebe o romela foromo ka bowena.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "filledNothing": {
+    "message": "Ha ho letho mona le lemohilweng e le lebala le ka tlatswang, kapa lebala le leng le le leng le ne le se le ntse le na le ho hong."
+  },
+  "fillLeft": {
+    "message": "Tseo o di siyetsweng: $FIELDS$",
+    "placeholders": {
+      "fields": {
+        "content": "$1"
+      }
+    }
+  },
+  "footerOnline": {
+    "message": "Postulo e a araba"
+  },
+  "reviewHeading": {
+    "message": "E hloka tekolo"
+  },
+  "settings": {
+    "message": "Ditlhophiso"
+  },
+  "setUp": {
+    "message": "E hlophise"
+  },
+  "capture": {
+    "message": "Tshwara papatso ena"
+  },
+  "addListing": {
+    "message": "Eketsa monyetla"
+  },
+  "review": {
+    "message": "Lekola ho Postulo"
+  },
+  "reading": {
+    "message": "E ntse e bala leqephe…"
+  },
+  "sending": {
+    "message": "E ntse e romela ho Postulo…"
+  },
+  "readBy": {
+    "message": "E badilwe ke $SOURCE$",
+    "placeholders": {
+      "source": {
+        "content": "$1"
+      }
+    }
+  },
+  "untitled": {
+    "message": "Papatso e se nang sehlooho"
+  },
+  "optionsTitle": {
+    "message": "Ditlhophiso tsa Postulo"
+  },
+  "instanceLabel": {
+    "message": "Postulo ya hao"
+  },
+  "tokenLabel": {
+    "message": "Thokene ya API"
+  },
+  "save": {
+    "message": "Boloka"
+  },
+  "test": {
+    "message": "Leka"
+  },
+  "answered": {
+    "message": "Postulo e arabile ka $STATUS$.",
+    "placeholders": {
+      "status": {
+        "content": "$1"
+      }
+    }
+  },
+  "sendForReview": {
+    "message": "Romela bakeng sa tekolo"
+  },
+  "stateKept": {
+    "message": "Ha e a romelwa"
+  },
+  "stateWaiting": {
+    "message": "E emetse Postulo"
+  },
+  "stateSent": {
+    "message": "E rometswe"
+  },
+  "stateRefused": {
+    "message": "E hannwe"
+  },
+  "tryNow": {
+    "message": "Leka hona jwale"
+  },
+  "troubleshooting": {
+    "message": "Ho leka le ho rarolla mathata"
+  },
+  "downloadLog": {
+    "message": "Daonelouda log"
+  },
+  "clearLog": {
+    "message": "Phumola log"
+  },
+  "delete": {
+    "message": "Hlakola"
+  },
+  "edit": {
+    "message": "Lokisa"
+  },
+  "fieldTitle": {
+    "message": "Sehlooho sa mosebetsi"
+  },
+  "fieldCompany": {
+    "message": "Khamphani"
+  },
+  "fieldLocation": {
+    "message": "Sebaka"
+  },
+  "fieldRemote": {
+    "message": "Mokgwa wa ho sebetsa"
+  },
+  "fieldEmployment": {
+    "message": "Mofuta wa khiro"
+  },
+  "fieldSalaryFrom": {
+    "message": "Moputso ho tloha ho"
+  },
+  "fieldSalaryTo": {
+    "message": "Moputso ho fihla ho"
+  },
+  "fieldCurrency": {
+    "message": "Mofuta wa tjhelete"
+  },
+  "fieldPeriod": {
+    "message": "Sebaka sa nako"
+  },
+  "fieldCloses": {
+    "message": "Letsatsi la ho kwala"
+  },
+  "fieldDescription": {
+    "message": "Tlhaloso"
+  },
+  "remoteOnsite": {
+    "message": "Setsing sa mosebetsi"
+  },
+  "remoteHybrid": {
+    "message": "Motswako"
+  },
+  "remoteRemote": {
+    "message": "Hole"
+  },
+  "employmentFullTime": {
+    "message": "Nako e tletseng"
+  },
+  "employmentPartTime": {
+    "message": "Nako e sa tlalang"
+  },
+  "employmentContract": {
+    "message": "Konteraka"
+  },
+  "employmentFreelance": {
+    "message": "Mosebetsi wa boikemelo"
+  },
+  "employmentInternship": {
+    "message": "Koetliso ya mosebetsing"
+  },
+  "employmentApprenticeship": {
+    "message": "Boithutelo ba mosebetsi wa matsoho"
+  },
+  "periodYear": {
+    "message": "Ka selemo"
+  },
+  "periodMonth": {
+    "message": "Ka kgwedi"
+  },
+  "periodDay": {
+    "message": "Ka letsatsi"
+  },
+  "periodHour": {
+    "message": "Ka hora"
+  },
+  "tickAll": {
+    "message": "Kaofela"
+  },
+  "tickNone": {
+    "message": "Ha ho letho"
+  },
+  "nothingTicked": {
+    "message": "Ha ho letho le tshwailweng."
+  },
+  "knownTag": {
+    "message": "e se e tshwerwe"
+  },
+  "pictureSend": {
+    "message": "Romela setshwantsho"
+  },
+  "pictureSkip": {
+    "message": "Ntle le setshwantsho"
+  },
+  "pictureDrawing": {
+    "message": "E ntse e taka leqephe…"
+  },
+  "pictureSending": {
+    "message": "E ntse e romela setshwantsho…"
+  },
+  "languageLabel": {
+    "message": "Puo"
+  },
+  "languageFollow": {
+    "message": "Latela boraosara"
+  },
+  "reviewPageTitle": {
+    "message": "Lekola papatso e tshwerweng"
+  },
+  "forgetPostulo": {
+    "message": "Lebala Postulo ena"
+  },
+  "fillForm": {
+    "message": "Tlatsa foromo ena"
+  },
+  "filling": {
+    "message": "E ntse e tlatsa foromo…"
+  }
+}
