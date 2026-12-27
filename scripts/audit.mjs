@@ -18,6 +18,9 @@ import { fileURLToPath } from "node:url";
 export const ALLOWED = {
   // An advisory with no fixed release, and why it cannot reach the extension:
   // "GHSA-…": "reason; look again YYYY-MM-DD".
+  "GHSA-42h4-gpjh-8xhf": "cheerio, which web-ext's linter reads the extension's own pages with, still asks for the affected domutils 3; no release of it takes the fixed one. Look again 2027-01-31",
+  "GHSA-67qx-9g9r-35qr": "cheerio, which web-ext's linter reads the extension's own pages with, still asks for the affected domutils 3; no release of it takes the fixed one. Look again 2027-01-31",
+  "GHSA-wp8c-jm64-5g84": "cheerio, which web-ext's linter reads the extension's own pages with, still asks for the affected parse5 7; no release of it takes the fixed one. Look again 2027-01-31",
 };
 
 // The report npm printed, or an Error saying why it is not one. When the advisory endpoint
